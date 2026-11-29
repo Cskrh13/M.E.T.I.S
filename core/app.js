@@ -87,9 +87,11 @@ curriculumEl.addEventListener("change",async e=>{
       if(!course.id)course.id=e.target.dataset.courseId;
       if(!course.titre && !course.nom)throw new Error("Le JSON doit contenir un cours avec un titre.");
       course.titre=course.titre||course.nom;
+      if(!Array.isArray(course.parties))throw new Error("Le cours doit contenir un tableau parties[].");
       const idx=ec.cours.findIndex(c=>c.id===course.id);
       if(idx>=0)ec.cours[idx]=course;else ec.cours.push(course);
-      render();showNotice("Cours importé. Les validations déjà enregistrées sont conservées lorsque les identifiants des connaissances sont identiques.");
+      await setCourseOverride(course.id,{...course,ecId:ec.id});
+      render();showNotice("Cours importé et enregistré. Les validations déjà enregistrées sont conservées lorsque les identifiants des connaissances sont identiques.");
     }catch(err){showNotice("Import impossible : "+err.message);}
     e.target.value="";
   }
@@ -99,4 +101,26 @@ document.querySelector("#importProgress").addEventListener("change",async e=>{tr
 document.querySelector("#expandAll").addEventListener("click",()=>{curriculumEl.querySelectorAll(".tree-node").forEach(n=>{n.classList.add("is-open");n.querySelector(":scope > button")?.setAttribute("aria-expanded","true");});});
 document.querySelector("#collapseAll").addEventListener("click",()=>{curriculumEl.querySelectorAll(".tree-node").forEach(n=>{n.classList.remove("is-open");n.querySelector(":scope > button")?.setAttribute("aria-expanded","false");});});
 
-try{curriculum=await loadCurriculum();\n  const overrides=getCourseOverrides();\n  for(const ue of curriculum) for(const ec of ue.ecs||[]) for(const course of ec.cours||[]){\n    const saved=overrides[course.id]; if(saved){const i=ec.cours.findIndex(c=>c.id===course.id);ec.cours[i]=saved;}\n  }\n  render();}catch(err){curriculumEl.innerHTML=`<div class="empty-state">Impossible de charger le référentiel. Ouvre le site via GitHub Pages ou un serveur local, puis vérifie les fichiers du dossier <strong>data</strong>.<br>${esc(err.message)}</div>`;}
+try {
+  curriculum = await loadCurriculum();
+  const overrides = getCourseOverrides();
+  // Restaurer les cours importés, y compris ceux ajoutés après la création
+  // du référentiel initial.
+  for (const ue of curriculum) {
+    for (const ec of ue.ecs || []) {
+      for (const [courseId, savedCourse] of Object.entries(overrides)) {
+        if (!savedCourse || (savedCourse.ecId && savedCourse.ecId !== ec.id)) continue;
+        const index = (ec.cours || []).findIndex(course => course.id === courseId);
+        if (index >= 0) {
+          ec.cours[index] = savedCourse;
+        } else if (savedCourse.ecId === ec.id) {
+          ec.cours.push(savedCourse);
+        }
+      }
+    }
+  }
+  render();
+} catch (err) {
+  console.error("Erreur de chargement du référentiel :", err);
+  curriculumEl.innerHTML = `<div class="empty-state"><strong>Impossible de charger le référentiel.</strong><br>${esc(err.message)}<br>Vérifie que les dossiers <strong>core</strong> et <strong>data</strong> sont tous deux présents à la racine du site GitHub Pages, puis actualise la page.</div>`;
+}

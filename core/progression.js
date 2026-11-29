@@ -17,3 +17,5 @@ export async function importProgress(file){
   for(const [id,status] of Object.entries(incoming)){if(["acquise","non_acquise"].includes(status))data.progression[id]=status;}
   write(data);
 }
+
+export function clearProgress(){localStorage.removeItem(STORAGE_KEY);}

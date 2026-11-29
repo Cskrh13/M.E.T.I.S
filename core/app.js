@@ -1,7 +1,24 @@
 import { loadCurriculum } from "./data.js";
-import { getProgress, setKnowledgeStatus, exportProgress, importProgress } from "./progression.js";
+import { getProgress, setKnowledgeStatus, exportProgress, importProgress, clearProgress } from "./progression.js";
 
 const curriculumEl = document.querySelector("#curriculum");
+
+const tabTracking = document.querySelector("#tabTracking");
+const tabGuide = document.querySelector("#tabGuide");
+const trackingPanel = document.querySelector("#trackingPanel");
+const guidePanel = document.querySelector("#guidePanel");
+function activateTab(which) {
+  const showGuide = which === "guide";
+  tabTracking.setAttribute("aria-selected", String(!showGuide));
+  tabGuide.setAttribute("aria-selected", String(showGuide));
+  tabTracking.tabIndex = showGuide ? -1 : 0;
+  tabGuide.tabIndex = showGuide ? 0 : -1;
+  trackingPanel.hidden = showGuide;
+  guidePanel.hidden = !showGuide;
+}
+tabTracking.addEventListener("click", () => activateTab("tracking"));
+tabGuide.addEventListener("click", () => activateTab("guide"));
+document.querySelector("#goToTracking").addEventListener("click", () => activateTab("tracking"));
 const noticeEl = document.querySelector("#notice");
 let curriculum = [];
 
@@ -76,8 +93,15 @@ curriculumEl.addEventListener("change",async e=>{
   }
 
 });
-document.querySelector("#exportProgress").addEventListener("click",exportProgress);
-document.querySelector("#importProgress").addEventListener("change",async e=>{try{await importProgress(e.target.files[0]);render();showNotice("Progression restaurée.");}catch(err){showNotice("Import impossible : "+err.message);}e.target.value="";});
+document.querySelector("#exportProgress").addEventListener("click",()=>{exportProgress();showNotice("Sauvegarde téléchargée. Conserve le fichier sauvegarde-master.json pour ta prochaine connexion.");});
+document.querySelector("#importProgress").addEventListener("change",async e=>{try{await importProgress(e.target.files[0]);render();showNotice("Progression rechargée. Ton avancement est restauré dans ce navigateur.");}catch(err){showNotice("Import impossible : "+err.message);}e.target.value="";});
+document.querySelector("#clearBuffer").addEventListener("click",()=>{
+  const ok=window.confirm("As-tu bien téléchargé ta progression avec le bouton « Télécharger ma progression » ?\n\nLe vidage du buffer effacera toutes les cases cochées dans ce navigateur. Sans fichier JSON de sauvegarde, elles ne pourront pas être récupérées.\n\nVeux-tu vraiment vider le buffer ?");
+  if(!ok)return;
+  clearProgress();
+  render();
+  showNotice("Buffer vidé. Pour retrouver ton avancement lors d’une prochaine visite, charge ton fichier de sauvegarde JSON.");
+});
 document.querySelector("#expandAll").addEventListener("click",()=>{curriculumEl.querySelectorAll(".tree-node").forEach(n=>{n.classList.add("is-open");n.querySelector(":scope > button")?.setAttribute("aria-expanded","true");});});
 document.querySelector("#collapseAll").addEventListener("click",()=>{curriculumEl.querySelectorAll(".tree-node").forEach(n=>{n.classList.remove("is-open");n.querySelector(":scope > button")?.setAttribute("aria-expanded","false");});});
 

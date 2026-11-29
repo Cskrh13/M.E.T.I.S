@@ -1,5 +1,540 @@
 {
   "id": "EC22",
   "nom": "Troubles et difficultés en apprentissage en mathématiques",
-  "cours": []
+  "cours": [
+    {
+      "id": "EC22_C01",
+      "titre": "Partie 1 — Spécificités liées aux troubles des apprentissages en mathématique",
+      "source": "Diaporama_EC22.pdf — Florence Peteers, M2 PREI UE2-EC22",
+      "parties": [
+        {
+          "titre": "1. La didactique des mathématiques et l’étude des troubles",
+          "connaissances": [
+            {
+              "id": "EC22_C01_P01_01",
+              "intitule": "La didactique des mathématiques étudie la construction des savoirs mathématiques, le fonctionnement et les conditions de l’apprentissage dans cette discipline."
+            },
+            {
+              "id": "EC22_C01_P01_02",
+              "intitule": "Elle cherche à clarifier les conditions et les contraintes de l’enseignement et de l’apprentissage des mathématiques ; elle ne vise pas à désigner une méthode d’enseignement universellement meilleure."
+            },
+            {
+              "id": "EC22_C01_P01_03",
+              "intitule": "Dans une approche didactique, les mathématiques et les spécificités des savoirs mathématiques restent centrales pour analyser les difficultés d’apprentissage."
+            },
+            {
+              "id": "EC22_C01_P01_04",
+              "intitule": "Le cours aborde les troubles des apprentissages en mathématiques du point de vue des recherches en didactique, et non principalement sous l’angle des neurosciences ou des sciences cognitives."
+            },
+            {
+              "id": "EC22_C01_P01_05",
+              "intitule": "Les recherches présentées sont en cours et conduisent à formuler des questions de recherche autant qu’à établir des résultats."
+            },
+            {
+              "id": "EC22_C01_P01_06",
+              "intitule": "Le terme « trouble des apprentissages en mathématiques » est privilégié dans le cours par rapport au terme plus restreint de « dyscalculie »."
+            },
+            {
+              "id": "EC22_C01_P01_07",
+              "intitule": "L’acalculie désigne historiquement des troubles du calcul observés chez des adultes ayant subi des lésions cérébrales ; Henschen introduit le terme en 1919."
+            },
+            {
+              "id": "EC22_C01_P01_08",
+              "intitule": "Kosc définit en 1974 la dyscalculie développementale comme un trouble structurel des habiletés mathématiques, d’origine génétique ou congénitale, sans trouble simultané des fonctions mentales plus générales."
+            },
+            {
+              "id": "EC22_C01_P01_09",
+              "intitule": "Le cours présente le trouble des apprentissages en mathématiques comme un trouble neurodéveloppemental associé à un dysfonctionnement cognitif, sans déficit neurologique acquis."
+            },
+            {
+              "id": "EC22_C01_P01_10",
+              "intitule": "Le DSM-5 retient notamment des difficultés persistantes concernant le sens des nombres, les faits numériques, le calcul ou le raisonnement mathématique."
+            }
+          ]
+        },
+        {
+          "titre": "2. Définition, diagnostic et hétérogénéité",
+          "connaissances": [
+            {
+              "id": "EC22_C01_P02_01",
+              "intitule": "Les difficultés doivent persister depuis au moins six mois malgré des interventions ciblées pour répondre au critère de persistance présenté dans le DSM-5."
+            },
+            {
+              "id": "EC22_C01_P02_02",
+              "intitule": "Les compétences scolaires perturbées doivent être nettement inférieures au niveau attendu pour l’âge et avoir des conséquences significatives sur les activités scolaires, universitaires, professionnelles ou quotidiennes."
+            },
+            {
+              "id": "EC22_C01_P02_03",
+              "intitule": "Les difficultés commencent durant les années d’école, mais peuvent ne devenir manifestes que lorsque les exigences dépassent les capacités de la personne."
+            },
+            {
+              "id": "EC22_C01_P02_04",
+              "intitule": "Les difficultés ne doivent pas être mieux expliquées par une déficience intellectuelle, une déficience auditive ou visuelle non corrigée, un autre trouble neurologique ou mental ou une adversité psychosociale."
+            },
+            {
+              "id": "EC22_C01_P02_05",
+              "intitule": "Les tests diagnostiques disponibles n’évaluent pas tous les mêmes compétences ni les mêmes connaissances."
+            },
+            {
+              "id": "EC22_C01_P02_06",
+              "intitule": "Le diagnostic peut varier selon le test utilisé."
+            },
+            {
+              "id": "EC22_C01_P02_07",
+              "intitule": "Des besoins différents peuvent se trouver derrière une même catégorie diagnostique."
+            },
+            {
+              "id": "EC22_C01_P02_08",
+              "intitule": "Les recherches rencontrent des limites liées à la discussion des outils diagnostiques, à l’accès parfois impossible aux diagnostics et à la fréquence des comorbidités."
+            },
+            {
+              "id": "EC22_C01_P02_09",
+              "intitule": "Un trouble des apprentissages en mathématiques isolé est présenté comme rare dans les situations étudiées."
+            },
+            {
+              "id": "EC22_C01_P02_10",
+              "intitule": "Les critères opérationnels de constitution des groupes de recherche peuvent combiner des résultats à des tests standardisés, des performances scolaires et des indices de difficultés dans des domaines mathématiques précis."
+            },
+            {
+              "id": "EC22_C01_P02_11",
+              "intitule": "Une catégorie diagnostique ne suffit donc pas à décrire finement les connaissances, les procédures et les besoins d’un élève."
+            }
+          ]
+        },
+        {
+          "titre": "3. Difficultés décrites dans la littérature",
+          "connaissances": [
+            {
+              "id": "EC22_C01_P03_01",
+              "intitule": "La littérature évoque des difficultés possibles dans la représentation non symbolique des nombres."
+            },
+            {
+              "id": "EC22_C01_P03_02",
+              "intitule": "Des difficultés peuvent concerner l’écriture des nombres et le transcodage entre les formes verbales et chiffrées."
+            },
+            {
+              "id": "EC22_C01_P03_03",
+              "intitule": "Les élèves avec trouble des apprentissages en mathématiques peuvent rencontrer des difficultés d’automatisation des faits arithmétiques."
+            },
+            {
+              "id": "EC22_C01_P03_04",
+              "intitule": "Les procédures de résolution des opérations peuvent rester immatures, comporter davantage d’erreurs et nécessiter davantage de temps."
+            },
+            {
+              "id": "EC22_C01_P03_05",
+              "intitule": "Les faits arithmétiques peuvent être moins facilement mémorisés puis récupérés en mémoire."
+            },
+            {
+              "id": "EC22_C01_P03_06",
+              "intitule": "Les élèves peuvent éprouver des difficultés à passer d’une représentation iconique d’une fraction à une représentation symbolique plus abstraite."
+            },
+            {
+              "id": "EC22_C01_P03_07",
+              "intitule": "Des difficultés d’addition de fractions sont rapportées dans la littérature et peuvent persister à l’âge adulte."
+            },
+            {
+              "id": "EC22_C01_P03_08",
+              "intitule": "Les travaux de Lewis (2016) rapportés dans le cours décrivent, chez deux étudiantes avec MLD, des interprétations atypiques des fractions."
+            },
+            {
+              "id": "EC22_C01_P03_09",
+              "intitule": "Les représentations usuelles des fractions, comme les rectangles découpés, ne soutiennent pas nécessairement tous les élèves de la même manière."
+            },
+            {
+              "id": "EC22_C01_P03_10",
+              "intitule": "Les erreurs qualifiées de spécifiques ne sont pas nécessairement associées à un diagnostic médical précis."
+            },
+            {
+              "id": "EC22_C01_P03_11",
+              "intitule": "Une spécificité des erreurs peut n’apparaître qu’à travers une analyse fine de l’activité mathématique de l’élève et des interactions avec le tuteur ou la tutrice."
+            }
+          ]
+        },
+        {
+          "titre": "4. Étude des connaissances sur les fractions : méthode",
+          "connaissances": [
+            {
+              "id": "EC22_C01_P04_01",
+              "intitule": "La question de recherche porte sur les connaissances préservées et les difficultés spécifiques des élèves avec MLD dans l’apprentissage des fractions."
+            },
+            {
+              "id": "EC22_C01_P04_02",
+              "intitule": "L’outil de recueil de données comprend 28 questions correspondant à 54 items et est présenté comme non limité dans le diaporama."
+            },
+            {
+              "id": "EC22_C01_P04_03",
+              "intitule": "Le modèle de référence pour analyser les tâches sur les fractions s’inspire notamment d’Adjiage (1996) et de T4TEL (Chaachoua, 2020)."
+            },
+            {
+              "id": "EC22_C01_P04_04",
+              "intitule": "La catégorie CONVERTIR comprend la conversion d’une fraction en grandeur et inversement, ainsi que la conversion en graduation et en langage naturel."
+            },
+            {
+              "id": "EC22_C01_P04_05",
+              "intitule": "La catégorie ASSOCIER comprend notamment l’association d’une fraction à une écriture décimale, à une fraction équivalente, à une écriture mixte ou à l’unité."
+            },
+            {
+              "id": "EC22_C01_P04_06",
+              "intitule": "La catégorie COMPARER comprend la comparaison de deux fractions, l’ordonnancement de fractions et l’intercalation de fractions."
+            },
+            {
+              "id": "EC22_C01_P04_07",
+              "intitule": "La catégorie CALCULER comprend l’addition et la soustraction de fractions."
+            },
+            {
+              "id": "EC22_C01_P04_08",
+              "intitule": "Une dernière catégorie porte sur la résolution de problèmes arithmétiques."
+            },
+            {
+              "id": "EC22_C01_P04_09",
+              "intitule": "Le codage quantitatif distingue une bonne réponse (1), une erreur (0), une absence de réponse ou un point d’interrogation (na), une réponse correcte mais non conforme à la réponse demandée (i, invalide) et une réponse illisible ou non interprétable (pl)."
+            },
+            {
+              "id": "EC22_C01_P04_10",
+              "intitule": "Un codage qualitatif est ajouté afin de recueillir des informations plus fines sur certaines réponses."
+            },
+            {
+              "id": "EC22_C01_P04_11",
+              "intitule": "Le tableau de données présenté comporte 715 lignes et 180 colonnes."
+            }
+          ]
+        },
+        {
+          "titre": "5. Résultats sur les fractions et prolongements",
+          "connaissances": [
+            {
+              "id": "EC22_C01_P05_01",
+              "intitule": "L’étude cherche à distinguer les connaissances préservées, les difficultés spécifiques aux élèves avec MLD et les difficultés rencontrées par l’ensemble des élèves."
+            },
+            {
+              "id": "EC22_C01_P05_02",
+              "intitule": "Les résultats présentés indiquent que certaines connaissances relatives à l’association d’une fraction à une fraction équivalente ou au langage naturel peuvent être préservées chez les élèves avec MLD."
+            },
+            {
+              "id": "EC22_C01_P05_03",
+              "intitule": "Les conversions d’une fraction en grandeur constituent une difficulté mise en évidence chez les élèves avec MLD dans les résultats présentés."
+            },
+            {
+              "id": "EC22_C01_P05_04",
+              "intitule": "Les résultats font apparaître des difficultés de comparaison de fractions, notamment la comparaison d’une fraction à 1 et la comparaison de deux fractions."
+            },
+            {
+              "id": "EC22_C01_P05_05",
+              "intitule": "Certaines tâches, comme convertir une fraction en graduation, associer une fraction à une écriture décimale ou mixte, intercaler des fractions, additionner ou soustraire des fractions et résoudre des problèmes, apparaissent difficiles pour l’ensemble des élèves dans les résultats présentés."
+            },
+            {
+              "id": "EC22_C01_P05_06",
+              "intitule": "Les analyses qualitatives cherchent à déterminer si certaines erreurs sont propres aux élèves avec MLD ou très majoritairement présentes chez eux."
+            },
+            {
+              "id": "EC22_C01_P05_07",
+              "intitule": "Le codage qualitatif a été repris en deux versions : une première version anticipait certaines erreurs et une deuxième a enrichi les catégories à partir des productions réellement observées."
+            },
+            {
+              "id": "EC22_C01_P05_08",
+              "intitule": "Les résultats rapportés indiquent qu’aucun type d’erreur ne semble spécifique aux élèves avec MLD dans les tâches analysées."
+            },
+            {
+              "id": "EC22_C01_P05_09",
+              "intitule": "Les chercheurs proposent de déplacer le questionnement vers l’étude d’incohérences dans les procédures et de conceptions instables."
+            },
+            {
+              "id": "EC22_C01_P05_10",
+              "intitule": "Les résultats invitent à ne pas déduire mécaniquement une difficulté précise d’un diagnostic et à étudier les procédures effectives des élèves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC22_C02",
+      "titre": "Partie 2 — L’accessibilité dans la recherche en didactique",
+      "source": "Millon-Fauré et Gombert (2021) ; Degonde, Peteers et Ramecourt (communication COPIRELEM 2024, publiée/identifiée 2025 dans le fichier fourni) ; Peteers et Lesnes (Processus de conception itérative de ressources inclusives pour l’enseignement de la symétrie axiale en CM1-CM2).",
+      "parties": [
+        {
+          "titre": "1. Millon-Fauré et Gombert (2021) — Concevoir des adaptations didactiques en contexte inclusif",
+          "connaissances": [
+            {
+              "id": "EC22_C02_P01_01",
+              "intitule": "L’article étudie la conception d’adaptations d’une situation d’enseignement-apprentissage pour une élève de CM1 présentant une dyscalculie."
+            },
+            {
+              "id": "EC22_C02_P01_02",
+              "intitule": "La démarche reprend la logique de l’adaptation en contexte inclusif et l’enrichit à l’aide de concepts issus de la didactique des mathématiques."
+            },
+            {
+              "id": "EC22_C02_P01_03",
+              "intitule": "L’inclusion ne consiste pas seulement à accueillir un élève dans une classe ordinaire : elle suppose de lui permettre de prendre une position d’élève et d’accéder aux savoirs scolaires."
+            },
+            {
+              "id": "EC22_C02_P01_04",
+              "intitule": "L’accessibilité des apprentissages dépend notamment de l’adaptation des situations d’enseignement et d’apprentissage."
+            },
+            {
+              "id": "EC22_C02_P01_05",
+              "intitule": "Les adaptations peuvent présenter un risque d’appauvrissement des enjeux de savoir lorsque les aménagements transforment excessivement la tâche initiale."
+            },
+            {
+              "id": "EC22_C02_P01_06",
+              "intitule": "La cécité didactique désigne la difficulté à identifier les paramètres didactiques et situationnels sur lesquels l’enseignant peut agir pour aider les élèves."
+            },
+            {
+              "id": "EC22_C02_P01_07",
+              "intitule": "L’article distingue les difficultés d’apprentissage, les besoins éducatifs particuliers et les troubles spécifiques des apprentissages, tout en rappelant que ces catégories sont discutées."
+            },
+            {
+              "id": "EC22_C02_P01_08",
+              "intitule": "Le trouble spécifique des apprentissages en mathématiques peut concerner le sens des nombres, les faits numériques, le calcul et le raisonnement mathématique."
+            },
+            {
+              "id": "EC22_C02_P01_09",
+              "intitule": "Le point de vue systémique invite à analyser conjointement l’élève, le savoir, la situation et l’environnement d’enseignement plutôt qu’à attribuer toute difficulté à l’élève seul."
+            },
+            {
+              "id": "EC22_C02_P01_10",
+              "intitule": "La praxéologie permet d’analyser les tâches mathématiques, les techniques mobilisées pour les réaliser, les technologies qui les justifient et les théories qui les fondent."
+            },
+            {
+              "id": "EC22_C02_P01_11",
+              "intitule": "L’analyse a priori sert à identifier les savoirs visés, les procédures possibles, les variables de la situation et les obstacles susceptibles d’apparaître."
+            },
+            {
+              "id": "EC22_C02_P01_12",
+              "intitule": "L’analyse des besoins situés articule les points d’appui et les difficultés de l’élève avec l’analyse a priori de la situation ; ces deux analyses s’enrichissent réciproquement."
+            },
+            {
+              "id": "EC22_C02_P01_13",
+              "intitule": "La démarche combine une analyse a priori descendante, attentive aux attentes institutionnelles et aux enjeux de savoir, et une analyse ascendante, attentive aux techniques que les élèves peuvent mobiliser."
+            },
+            {
+              "id": "EC22_C02_P01_14",
+              "intitule": "Les adaptations doivent être pensées en fonction de leur effet sur la tâche et sur les praxéologies effectivement accessibles à l’élève."
+            },
+            {
+              "id": "EC22_C02_P01_15",
+              "intitule": "L’article distingue les adaptations qui maintiennent la tâche et ses enjeux de celles qui modifient davantage les tâches ou les savoirs accessibles."
+            },
+            {
+              "id": "EC22_C02_P01_16",
+              "intitule": "Le niveau d’adaptation doit être déterminé en connaissance de cause, en examinant les transformations de la tâche et leurs conséquences sur les apprentissages."
+            },
+            {
+              "id": "EC22_C02_P01_17",
+              "intitule": "Les adaptations individuelles ne doivent pas être privilégiées automatiquement : les accommodements ou ajustements permettant de maintenir l’élève dans une situation commune sont à examiner en premier."
+            },
+            {
+              "id": "EC22_C02_P01_18",
+              "intitule": "L’objectif est de viser un niveau de développement et d’acquisition ambitieux pour l’élève tout en conservant autant que possible les liens avec les apprentissages du groupe classe."
+            },
+            {
+              "id": "EC22_C02_P01_19",
+              "intitule": "Le cas étudié porte sur la conception d’une situation de calcul pour une élève de CM1 présentant une dyscalculie."
+            },
+            {
+              "id": "EC22_C02_P01_20",
+              "intitule": "Les adaptations conçues doivent ensuite être examinées pour déterminer si elles peuvent être diffusées aux autres élèves de la classe ou si elles répondent à des besoins trop spécifiques."
+            }
+          ]
+        },
+        {
+          "titre": "2. Degonde, Peteers et Ramecourt (2025) — Accessibilité d’une tâche complexe de proportionnalité",
+          "connaissances": [
+            {
+              "id": "EC22_C02_P02_01",
+              "intitule": "Le groupe IREM Accès ô Maths analyse des tâches complexes existantes et les expérimente auprès d’élèves à besoins éducatifs particuliers afin d’identifier des leviers d’accessibilité."
+            },
+            {
+              "id": "EC22_C02_P02_02",
+              "intitule": "L’étude porte sur une tâche complexe de proportionnalité, « Le radar tronçon », menée dans une classe de 4e d’un EREA."
+            },
+            {
+              "id": "EC22_C02_P02_03",
+              "intitule": "L’EREA étudié accueille des élèves présentant des situations variées, notamment des handicaps moteurs, des troubles cognitifs, des troubles du langage et des difficultés scolaires."
+            },
+            {
+              "id": "EC22_C02_P02_04",
+              "intitule": "Les effectifs réduits et l’absence d’AESH en classe s’inscrivent dans un contexte où les cours sont adaptés pour développer l’autonomie des élèves."
+            },
+            {
+              "id": "EC22_C02_P02_05",
+              "intitule": "La tâche « Le radar tronçon » s’appuie sur une zone de contrôle de 9 km limitée à 90 km/h et sur le calcul d’une vitesse moyenne sur plusieurs kilomètres."
+            },
+            {
+              "id": "EC22_C02_P02_06",
+              "intitule": "La tâche demande notamment de déterminer si un automobiliste ayant parcouru les cinq premiers kilomètres à 110 km/h sera verbalisé et quelle vitesse moyenne maximale lui permettrait de ne pas l’être sur les quatre derniers kilomètres."
+            },
+            {
+              "id": "EC22_C02_P02_07",
+              "intitule": "L’analyse cherche à comprendre les choix effectués par l’enseignante, en particulier en amont de la séance, pour rendre la tâche accessible à tous les élèves."
+            },
+            {
+              "id": "EC22_C02_P02_08",
+              "intitule": "L’accessibilité est pensée à partir du continuum des besoins et d’une conception écologique, non médicalisée et située des difficultés d’apprentissage."
+            },
+            {
+              "id": "EC22_C02_P02_09",
+              "intitule": "La notion de rampe cognitive désigne la possibilité de rendre l’entrée dans une activité compréhensible en supprimant en amont les obstacles inutiles."
+            },
+            {
+              "id": "EC22_C02_P02_10",
+              "intitule": "Rendre une tâche accessible ne signifie pas la simplifier ni supprimer les savoirs mathématiques visés."
+            },
+            {
+              "id": "EC22_C02_P02_11",
+              "intitule": "Les leviers d’accessibilité peuvent être didactiques, pédagogiques et environnementaux : choix de la tâche, objectifs, supports, temporalité, modalités de travail, aides, rendus et organisation de l’espace."
+            },
+            {
+              "id": "EC22_C02_P02_12",
+              "intitule": "L’objectif d’une tâche collective accessible est que tous les élèves puissent s’engager cognitivement, participer, partager et restituer leurs démarches."
+            },
+            {
+              "id": "EC22_C02_P02_13",
+              "intitule": "L’étude mobilise la double approche de Robert et Rogalski pour analyser les pratiques enseignantes."
+            },
+            {
+              "id": "EC22_C02_P02_14",
+              "intitule": "Elle mobilise également la cible de Benoit catégorisée pour caractériser les leviers d’accessibilité."
+            },
+            {
+              "id": "EC22_C02_P02_15",
+              "intitule": "Avant la tâche complexe, l’enseignante construit une séquence sur la proportionnalité en tenant compte des difficultés signalées par le professeur de physique et des représentations recueillies auprès des élèves et de professeurs."
+            },
+            {
+              "id": "EC22_C02_P02_16",
+              "intitule": "La progression reprend la définition de grandeurs proportionnelles, le coefficient de proportionnalité, la quatrième proportionnelle, le produit en croix, les pourcentages, les échelles, la représentation graphique et des applications en physique."
+            },
+            {
+              "id": "EC22_C02_P02_17",
+              "intitule": "Les conversions entre heures et minutes servent à illustrer le coefficient de proportionnalité."
+            },
+            {
+              "id": "EC22_C02_P02_18",
+              "intitule": "Le travail sur les vitesses moyennes en sciences est utilisé comme appui pour préparer la tâche du radar tronçon."
+            },
+            {
+              "id": "EC22_C02_P02_19",
+              "intitule": "L’enseignante considère la proportionnalité comme une connaissance en cours de construction, dont les rythmes d’acquisition varient selon les élèves."
+            },
+            {
+              "id": "EC22_C02_P02_20",
+              "intitule": "L’analyse met en évidence une logique d’aplanissement des obstacles liés aux compétences périphériques et spécifiques, pilotée par les besoins des élèves et pensée sur un temps long."
+            },
+            {
+              "id": "EC22_C02_P02_21",
+              "intitule": "Les choix d’accessibilité ne se limitent donc pas à l’aménagement ponctuel de l’énoncé : ils se construisent dans la progression, les habitudes de classe et les liens entre disciplines."
+            }
+          ]
+        },
+        {
+          "titre": "3. Peteers et Lesnes — Conception itérative de ressources inclusives pour la symétrie axiale",
+          "connaissances": [
+            {
+              "id": "EC22_C02_P03_01",
+              "intitule": "L’article présente une démarche de conception de ressources inclusives pour enseigner la symétrie axiale en CM1-CM2 dans des classes ordinaires."
+            },
+            {
+              "id": "EC22_C02_P03_02",
+              "intitule": "Le projet CRIEM vise à concevoir des ressources destinées aux enseignants, prenant en compte la diversité des élèves, l’environnement pédagogique et l’accessibilité didactique des concepts mathématiques."
+            },
+            {
+              "id": "EC22_C02_P03_03",
+              "intitule": "Des manuels ou cahiers présentés comme adaptés aux élèves « dys » proposent souvent surtout des adaptations de forme, comme des pages aérées ou des consignes surlignées, sans transformer suffisamment l’accès au contenu mathématique."
+            },
+            {
+              "id": "EC22_C02_P03_04",
+              "intitule": "L’accessibilité didactique concerne l’ensemble des conditions qui permettent aux élèves d’accéder à l’étude des savoirs : formes d’étude, situations, ressources, accompagnements et aides."
+            },
+            {
+              "id": "EC22_C02_P03_05",
+              "intitule": "La ressource étudiée s’appuie sur une situation adidactique existante, la situation des napperons, pour travailler la symétrie axiale."
+            },
+            {
+              "id": "EC22_C02_P03_06",
+              "intitule": "Dans une situation adidactique, la connaissance visée est justifiée par la logique interne de la situation et l’élève peut la construire sans s’appuyer sur des raisons didactiques données par l’enseignant."
+            },
+            {
+              "id": "EC22_C02_P03_07",
+              "intitule": "Pour qu’une situation soit vécue comme adidactique, l’élève doit pouvoir entrer dans le problème, sa procédure initiale doit être insuffisante, la connaissance visée doit être nécessaire, le milieu doit fournir des rétroactions et le problème doit pouvoir être repris plusieurs fois."
+            },
+            {
+              "id": "EC22_C02_P03_08",
+              "intitule": "L’enseignant doit dévoluer le problème, c’est-à-dire faire en sorte que les élèves en prennent la responsabilité, puis organiser l’institutionnalisation des connaissances construites."
+            },
+            {
+              "id": "EC22_C02_P03_09",
+              "intitule": "Les auteurs s’inscrivent dans un paradigme universaliste qui vise à lever en amont les obstacles de l’environnement pédagogique et didactique pour le rendre accessible au plus grand nombre."
+            },
+            {
+              "id": "EC22_C02_P03_10",
+              "intitule": "L’Universal Design for Learning (UDL) mobilisé dans l’article repose sur trois principes : diversifier les moyens de représentation, les moyens d’action et les moyens d’engagement."
+            },
+            {
+              "id": "EC22_C02_P03_11",
+              "intitule": "Les critères de l’UDL enrichissent l’analyse a priori en prenant en compte la multimodalité et des obstacles qui ne sont pas uniquement didactiques, notamment certains obstacles ontogéniques."
+            },
+            {
+              "id": "EC22_C02_P03_12",
+              "intitule": "La conception des ressources doit également favoriser leur appropriation par les enseignants : une ressource trop peu explicitée peut être transformée de manière inadéquate, tandis qu’une ressource trop chargée risque de ne pas être lue."
+            },
+            {
+              "id": "EC22_C02_P03_13",
+              "intitule": "Les ressources sont conçues puis testées en classe ; l’observation des activités réelles des élèves permet de repérer les obstacles non anticipés et les leviers d’accessibilité."
+            },
+            {
+              "id": "EC22_C02_P03_14",
+              "intitule": "Le processus de conception est itératif : les analyses des mises en œuvre conduisent à modifier les ressources, qui sont ensuite expérimentées à nouveau."
+            },
+            {
+              "id": "EC22_C02_P03_15",
+              "intitule": "Les analyses portent à la fois sur l’accessibilité des savoirs mathématiques pour les élèves et sur l’appropriation des ressources par les enseignants."
+            },
+            {
+              "id": "EC22_C02_P03_16",
+              "intitule": "Les auteurs examinent les écarts entre les intentions de conception et les pratiques effectives des enseignantes."
+            },
+            {
+              "id": "EC22_C02_P03_17",
+              "intitule": "Les observations conduisent à préciser les consignes, les supports, les étapes de la séance et les éléments que l’enseignant doit faire émerger."
+            },
+            {
+              "id": "EC22_C02_P03_18",
+              "intitule": "Une version ultérieure de la ressource propose une fiche de préparation en pas-à-pas et des pictogrammes distinguant les consignes, les actions de l’enseignant, les activités des élèves et les pistes de différenciation."
+            },
+            {
+              "id": "EC22_C02_P03_19",
+              "intitule": "Les consignes écrites sont intégrées aux supports projetés afin de limiter la navigation entre plusieurs documents et d’alléger la charge de préparation."
+            },
+            {
+              "id": "EC22_C02_P03_20",
+              "intitule": "La notion de conformité est introduite progressivement : les élèves valident d’abord les productions, puis le terme « conforme » est défini explicitement."
+            },
+            {
+              "id": "EC22_C02_P03_21",
+              "intitule": "L’institutionnalisation de la procédure de fabrication du napperon et du repérage de l’axe de symétrie est avancée pour mieux stabiliser les savoirs visés."
+            },
+            {
+              "id": "EC22_C02_P03_22",
+              "intitule": "Des modèles supplémentaires sont prévus pour les élèves qui terminent rapidement, afin de prendre en compte l’hétérogénéité de l’ensemble de la classe."
+            },
+            {
+              "id": "EC22_C02_P03_23",
+              "intitule": "Le rôle de l’AESH est explicité : elle peut réaliser matériellement certains gestes si nécessaire, mais l’élève doit rester décisionnaire en indiquant où plier ou découper."
+            },
+            {
+              "id": "EC22_C02_P03_24",
+              "intitule": "Les ressources sont examinées selon leur utilité, leur utilisabilité et leur acceptabilité pour les enseignants."
+            },
+            {
+              "id": "EC22_C02_P03_25",
+              "intitule": "Les auteurs soulignent qu’une ressource conçue comme inclusive ne garantit pas à elle seule l’inclusion effective de tous les élèves ; le contexte et les pratiques professionnelles interviennent également."
+            },
+            {
+              "id": "EC22_C02_P03_26",
+              "intitule": "Les cycles ultérieurs de conception intègrent notamment une évaluation des apprentissages avant et après la séquence et des entretiens avec les enseignants sur l’utilité, l’utilisabilité et l’acceptabilité des ressources."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

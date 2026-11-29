@@ -14,10 +14,11 @@
       <div><strong>Mon master</strong><span>Tableau de progression · 2026–2027</span></div>
     </div>
     <div class="top-actions">
-      <button id="exportProgress" class="button button-quiet" type="button">Exporter ma progression</button>
-      <label class="button button-primary file-button">Importer une progression
+      <button id="exportProgress" class="button button-quiet" type="button">Télécharger ma progression</button>
+      <label class="button button-primary file-button">Charger ma progression
         <input id="importProgress" type="file" accept=".json,application/json" hidden>
       </label>
+      <button id="clearBuffer" class="button button-danger" type="button">Déconnexion / vider le buffer</button>
     </div>
   </header>
 
@@ -33,6 +34,22 @@
         <div class="overall-line"><strong id="overallPercent">0 %</strong><span id="overallCount">0 / 0 connaissance</span></div>
         <div class="progress-track"><div id="overallBar" class="progress-fill"></div></div>
       </div>
+    </section>
+
+    <section class="guide-card" aria-labelledby="guideTitle">
+      <div class="guide-heading">
+        <div><p class="eyebrow">MODE D’EMPLOI</p><h2 id="guideTitle">Comment suivre mon avancement ?</h2>
+          <p>Cette page sert à savoir où tu en es dans le master, pas à remplacer les cours.</p></div>
+        <span class="guide-tag">À lire avant la première utilisation</span>
+      </div>
+      <div class="guide-steps">
+        <article class="guide-step"><span class="guide-number">1</span><div><h3>Je repère où j’en suis</h3><p>Ouvre une UE, puis un EC, un cours et une partie. Les pourcentages indiquent la part des connaissances que tu as cochées comme acquises. La progression se recalcule automatiquement à chaque coche ou décoche.</p></div></article>
+        <article class="guide-step"><span class="guide-number">2</span><div><h3>Je coche uniquement ce que je maîtrise</h3><p>Une case cochée signifie que tu considères cette connaissance comme acquise. Les indicateurs de chaque partie, cours, EC, UE et du master donnent une vue d’ensemble de ton avancement.</p></div></article>
+        <article class="guide-step"><span class="guide-number">3</span><div><h3>Avant de partir : je télécharge ma progression</h3><p>Clique sur <strong>« Télécharger ma progression »</strong>. Un fichier <code>sauvegarde-master.json</code> est enregistré sur ton ordinateur. Conserve-le dans un endroit que tu retrouveras. C’est ta sauvegarde personnelle.</p></div></article>
+        <article class="guide-step"><span class="guide-number">4</span><div><h3>À la prochaine connexion : je recharge ma progression</h3><p>Clique sur <strong>« Charger ma progression »</strong> et sélectionne le fichier JSON sauvegardé précédemment. Tes connaissances acquises seront réaffichées et les pourcentages recalculés.</p></div></article>
+        <article class="guide-step guide-warning"><span class="guide-number">!</span><div><h3>Vider le buffer à la déconnexion</h3><p>Après avoir téléchargé ta sauvegarde, clique sur <strong>« Déconnexion / vider le buffer »</strong>. Cela efface les validations conservées dans ce navigateur. Lors de ta prochaine visite, recharge ton fichier JSON pour retrouver ton avancement. <strong>Sans sauvegarde téléchargée, le vidage du buffer entraîne la perte de la progression locale.</strong></p></div></article>
+      </div>
+      <p class="guide-footnote"><strong>À retenir :</strong> le site ne transmet pas ta progression à un compte personnel. Elle est stockée dans le navigateur de l’appareil utilisé. Le fichier téléchargé est donc indispensable si tu changes d’ordinateur, de navigateur ou si tu vides le buffer.</p>
     </section>
 
     <section class="summary-grid" aria-label="Résumé">
@@ -57,7 +74,7 @@
 
     <footer class="footer-note">
       <span class="status-dot"></span>
-      Ta progression est enregistrée dans ce navigateur. Les fichiers du référentiel restent inchangés.
+      Les coches sont conservées dans le navigateur jusqu’au vidage du buffer. Pense à télécharger ta sauvegarde JSON. Le référentiel commun reste inchangé.
     </footer>
   </main>
 

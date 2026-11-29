@@ -1,5 +1,469 @@
 {
   "id": "EC11",
   "nom": "Les conduites violentes : du normal au pathologique",
-  "cours": []
+  "cours": [
+    {
+      "id": "EC11_C01",
+      "titre": "Cours 1 — Les conduites violentes : du normal au pathologique",
+      "source": "Diaporama Complet.pdf — Mathieu Garcia, M2 APRIBEP/REI",
+      "parties": [
+        {
+          "titre": "1. Définir l’agressivité et la violence",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P01_01",
+              "intitule": "L’agressivité peut être observée dans un comportement ou envisagée comme une potentialité et un état de tension."
+            },
+            {
+              "id": "EC11_C01_P01_02",
+              "intitule": "L’analyse de l’agressivité distingue l’intentionnalité de la pulsionnalité."
+            },
+            {
+              "id": "EC11_C01_P01_03",
+              "intitule": "L’agressivité peut avoir une fonction adaptative ou prendre une forme pathologique."
+            },
+            {
+              "id": "EC11_C01_P01_04",
+              "intitule": "Les fonctions de l’agressivité peuvent notamment être défensives, prédatrices ou sublimatoires."
+            },
+            {
+              "id": "EC11_C01_P01_05",
+              "intitule": "Les manifestations agressives peuvent être physiques, verbales ou relationnelles et sociales."
+            },
+            {
+              "id": "EC11_C01_P01_06",
+              "intitule": "L’agressivité peut être directe ou indirecte, dirigée contre soi-même ou adressée à autrui."
+            },
+            {
+              "id": "EC11_C01_P01_07",
+              "intitule": "Les conduites agressives sont associées à des notions telles que l’opposition, la provocation, l’impulsivité, les comportements antisociaux, le harcèlement et les actes délictueux."
+            },
+            {
+              "id": "EC11_C01_P01_08",
+              "intitule": "L’agressivité s’inscrit dans le concept plus large de violence, auquel le cours associe notamment la définition de l’OMS."
+            },
+            {
+              "id": "EC11_C01_P01_09",
+              "intitule": "L’agressivité est présentée comme une donnée universelle de la nature humaine inscrite dans l’histoire évolutive de l’espèce."
+            },
+            {
+              "id": "EC11_C01_P01_10",
+              "intitule": "L’enquête citée auprès de 2 000 élèves de 7 à 12 ans rapporte qu’environ quatre sur dix déclarent avoir subi des violences à l’école, trois sur dix avoir été violents eux-mêmes et quatre sur dix estiment qu’il existe beaucoup de violences dans leur établissement."
+            }
+          ]
+        },
+        {
+          "titre": "2. Développement et trajectoires de l’agressivité",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P02_01",
+              "intitule": "Le cours confronte les conceptions de Hobbes et de Rousseau sur la nature humaine et l’origine des conduites agressives."
+            },
+            {
+              "id": "EC11_C01_P02_02",
+              "intitule": "Les manifestations agressives apparaissent précocement dans le développement de l’enfant, notamment sous forme de colères, de coups, de morsures et de comportements de domination."
+            },
+            {
+              "id": "EC11_C01_P02_03",
+              "intitule": "Le regard éthologique considère qu’une dose minimale d’agressivité peut être adaptative et participer à l’individuation."
+            },
+            {
+              "id": "EC11_C01_P02_04",
+              "intitule": "Le modèle hydraulique ou énergétique-cathartique conçoit l’agressivité comme une énergie dont l’expression permettrait une décharge."
+            },
+            {
+              "id": "EC11_C01_P02_05",
+              "intitule": "Les trajectoires développementales de l’agressivité ne sont pas identiques pour tous les enfants et peuvent évoluer au cours de l’enfance et de l’adolescence."
+            },
+            {
+              "id": "EC11_C01_P02_06",
+              "intitule": "Le cours distingue notamment l’agressivité proactive de l’agressivité réactive."
+            },
+            {
+              "id": "EC11_C01_P02_07",
+              "intitule": "L’agressivité proactive correspond à une conduite instrumentale orientée vers un but, tandis que l’agressivité réactive répond à une provocation ou à une menace perçue."
+            },
+            {
+              "id": "EC11_C01_P02_08",
+              "intitule": "Les profils d’agressivité réactive peuvent être associés à une dysrégulation émotionnelle et comportementale, à une irritabilité importante et à des ruminations."
+            },
+            {
+              "id": "EC11_C01_P02_09",
+              "intitule": "Un biais d’attribution hostile peut conduire un enfant à interpréter comme intentionnellement hostiles des comportements ambigus d’autrui."
+            },
+            {
+              "id": "EC11_C01_P02_10",
+              "intitule": "Les difficultés des fonctions cognitives, notamment attentionnelles, peuvent contribuer aux conduites agressives réactives."
+            },
+            {
+              "id": "EC11_C01_P02_11",
+              "intitule": "Le cours distingue également les manifestations d’agressivité physique et les formes indirectes ou relationnelles."
+            }
+          ]
+        },
+        {
+          "titre": "3. Facteurs de risque, déterminants et chronicisation",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P03_01",
+              "intitule": "Les conduites violentes résultent de l’interaction de facteurs individuels, développementaux, familiaux et environnementaux."
+            },
+            {
+              "id": "EC11_C01_P03_02",
+              "intitule": "Les facteurs individuels évoqués comprennent les facultés cognitives, les caractéristiques tempéramentales et certains paramètres endocrinologiques."
+            },
+            {
+              "id": "EC11_C01_P03_03",
+              "intitule": "Le cours évoque des contributions génétiques et neurobiologiques possibles, notamment autour des gènes MAOA, HTR2B et CDH13, sans présenter ces facteurs comme un destin individuel."
+            },
+            {
+              "id": "EC11_C01_P03_04",
+              "intitule": "Héritabilité ne signifie pas inévitabilité : les facteurs génétiques interagissent avec les expériences et les environnements."
+            },
+            {
+              "id": "EC11_C01_P03_05",
+              "intitule": "L’épigénétique étudie notamment les mécanismes qui modulent l’expression des gènes et les relations entre génotype et phénotype."
+            },
+            {
+              "id": "EC11_C01_P03_06",
+              "intitule": "La transmission intergénérationnelle de vulnérabilités ne se réduit pas à une transmission génétique et peut impliquer des mécanismes épigénétiques et des expériences familiales."
+            },
+            {
+              "id": "EC11_C01_P03_07",
+              "intitule": "Les facteurs prénataux évoqués comprennent notamment l’exposition à des toxiques et le stress intense pendant la grossesse."
+            },
+            {
+              "id": "EC11_C01_P03_08",
+              "intitule": "Les complications néonatales et certaines difficultés de santé mentale parentale peuvent constituer des facteurs de vulnérabilité."
+            },
+            {
+              "id": "EC11_C01_P03_09",
+              "intitule": "La structure et le fonctionnement familial, les pratiques éducatives, la maltraitance, la négligence et l’exposition à des modèles délinquants sont des facteurs environnementaux étudiés."
+            },
+            {
+              "id": "EC11_C01_P03_10",
+              "intitule": "La précarité, l’accès à la culture et le niveau d’éducation des parents peuvent participer au contexte de développement des conduites."
+            },
+            {
+              "id": "EC11_C01_P03_11",
+              "intitule": "L’ostracisme, l’étiquetage et l’affiliation à des groupes de pairs déviants peuvent amplifier les difficultés comportementales."
+            },
+            {
+              "id": "EC11_C01_P03_12",
+              "intitule": "À l’échelle macrosociale, le cours évoque la compétition sociale, la diffusion d’idéologies violentes, la densité populationnelle et le délabrement de l’environnement."
+            },
+            {
+              "id": "EC11_C01_P03_13",
+              "intitule": "L’apprentissage vicariant décrit l’acquisition de conduites par observation et imitation de modèles, comme dans les travaux de Bandura, Ross et Ross."
+            }
+          ]
+        },
+        {
+          "titre": "4. Troubles disruptifs et trouble des conduites",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P04_01",
+              "intitule": "Le DSM et la CIM sont des systèmes de classification des troubles mentaux ; le cours mentionne également la CFTMEA pour l’enfant et l’adolescent."
+            },
+            {
+              "id": "EC11_C01_P04_02",
+              "intitule": "Les troubles du comportement constituent un motif fréquent de consultation dans le champ pédopsychiatrique."
+            },
+            {
+              "id": "EC11_C01_P04_03",
+              "intitule": "L’école fait partie des lieux susceptibles de repérer des difficultés et d’orienter un enfant vers une consultation ou un accompagnement."
+            },
+            {
+              "id": "EC11_C01_P04_04",
+              "intitule": "La notion de trouble ne se confond pas avec un comportement ponctuellement difficile : elle suppose d’examiner la souffrance, le préjudice et le dysfonctionnement."
+            },
+            {
+              "id": "EC11_C01_P04_05",
+              "intitule": "Le modèle du « dysfonctionnement préjudiciable » de Wakefield associe un critère évaluatif de préjudice à un dysfonctionnement d’un mécanisme mental."
+            },
+            {
+              "id": "EC11_C01_P04_06",
+              "intitule": "Le trouble des conduites doit être distingué des manifestations agressives isolées en tenant compte de leur répétition, de leur intensité et de leur retentissement."
+            },
+            {
+              "id": "EC11_C01_P04_07",
+              "intitule": "Le cours oppose les formes de trouble des conduites à début pendant l’enfance à celles dont le début survient à l’adolescence."
+            },
+            {
+              "id": "EC11_C01_P04_08",
+              "intitule": "Un début pendant l’enfance est associé dans les études présentées à un risque accru de persistance, de sévérité et de difficultés ultérieures."
+            },
+            {
+              "id": "EC11_C01_P04_09",
+              "intitule": "Les trajectoires précoces de trouble des conduites sont associées à des risques plus élevés de délinquance, d’agirs violents, d’addictions et de difficultés scolaires ou psychosociales."
+            },
+            {
+              "id": "EC11_C01_P04_10",
+              "intitule": "Le cours présente plusieurs étiopathogénies possibles et souligne l’hétérogénéité des profils de trouble des conduites."
+            },
+            {
+              "id": "EC11_C01_P04_11",
+              "intitule": "Certains profils précoces peuvent associer difficultés des fonctions exécutives, impulsivité, difficultés attentionnelles et régulation émotionnelle fragile."
+            }
+          ]
+        },
+        {
+          "titre": "5. Traits d’insensibilité et émotions prosociales limitées",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P05_01",
+              "intitule": "Le spécificateur « émotions prosociales limitées » est associé aux traits d’insensibilité, également désignés par l’expression anglaise Callous-Unemotional (CU)."
+            },
+            {
+              "id": "EC11_C01_P05_02",
+              "intitule": "Les traits CU peuvent inclure un manque de remords et de culpabilité, une faible empathie, une froideur émotionnelle et des affects exprimés de manière superficielle."
+            },
+            {
+              "id": "EC11_C01_P05_03",
+              "intitule": "Les traits CU peuvent s’accompagner de détachement relationnel et d’une faible préoccupation pour les performances ou les objectifs."
+            },
+            {
+              "id": "EC11_C01_P05_04",
+              "intitule": "Le repérage des traits CU peut aider à distinguer des profils cliniques et à réfléchir à des modalités d’accompagnement adaptées."
+            },
+            {
+              "id": "EC11_C01_P05_05",
+              "intitule": "Le cours rapporte des prévalences variables des profils CU selon les populations étudiées, plus élevées dans certains échantillons cliniques et chez les jeunes présentant un trouble des conduites."
+            },
+            {
+              "id": "EC11_C01_P05_06",
+              "intitule": "Chez certains enfants présentant des traits CU, la punition et le renforcement négatif ont un effet limité sur les conduites."
+            },
+            {
+              "id": "EC11_C01_P05_07",
+              "intitule": "Une faible sensibilité aux signaux de menace ou de détresse peut limiter l’apprentissage par conditionnement aversif et l’évitement de situations dangereuses."
+            },
+            {
+              "id": "EC11_C01_P05_08",
+              "intitule": "Le cours propose notamment l’hypothèse d’un encodage émotionnel insuffisant de certaines situations et celle d’une modulation attentionnelle atypique."
+            },
+            {
+              "id": "EC11_C01_P05_09",
+              "intitule": "Certains enfants présentant des traits CU peuvent avoir des difficultés à reconnaître ou discriminer les expressions émotionnelles, particulièrement les émotions négatives et complexes."
+            },
+            {
+              "id": "EC11_C01_P05_10",
+              "intitule": "Le Violence Inhibition Model met en relation la perception de la détresse d’autrui et l’inhibition des comportements susceptibles de lui nuire."
+            },
+            {
+              "id": "EC11_C01_P05_11",
+              "intitule": "Une réactivité psychophysiologique réduite à la douleur ou à la détresse d’autrui peut contribuer à une moindre inhibition des conduites agressives."
+            },
+            {
+              "id": "EC11_C01_P05_12",
+              "intitule": "Les particularités de traitement émotionnel peuvent aussi concerner les mots à valence positive ou négative, et pas seulement les expressions faciales."
+            },
+            {
+              "id": "EC11_C01_P05_13",
+              "intitule": "Le cours évoque des corrélats neurophysiologiques possibles des traits CU, notamment une activation amygdalienne et des réponses autonomes réduites."
+            },
+            {
+              "id": "EC11_C01_P05_14",
+              "intitule": "Des signes précoces étudiés comprennent un faible intérêt pour les visages et l’affiliation sociale, une sensibilité réduite à la douleur et une faible expression de l’inconfort."
+            },
+            {
+              "id": "EC11_C01_P05_15",
+              "intitule": "Certaines caractéristiques tempéramentales évoquées sont la recherche de sensations, la désinhibition, une faible sensibilité à la menace et un faible niveau d’activation autonome."
+            },
+            {
+              "id": "EC11_C01_P05_16",
+              "intitule": "Le cours distingue des traits CU primaires, davantage associés à des facteurs neurobiologiques et à une faible anxiété, et des traits secondaires, plus souvent associés à des expériences adverses et à des affects négatifs."
+            },
+            {
+              "id": "EC11_C01_P05_17",
+              "intitule": "Les profils CU secondaires peuvent présenter davantage d’anxiété, de stress, de labilité émotionnelle et de symptômes post-traumatiques."
+            },
+            {
+              "id": "EC11_C01_P05_18",
+              "intitule": "L’empathie doit être distinguée selon ses dimensions cognitive et affective, ainsi qu’entre reconnaissance de l’état d’autrui et préoccupation empathique."
+            }
+          ]
+        },
+        {
+          "titre": "6. Attachement, parentalité et psychopathie",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P06_01",
+              "intitule": "Les pratiques parentales sévères, rigides, intrusives ou incohérentes sont présentées comme des facteurs familiaux associés au développement ou à l’aggravation de difficultés comportementales."
+            },
+            {
+              "id": "EC11_C01_P06_02",
+              "intitule": "Le manque de chaleur affective, de disponibilité parentale et d’accordage émotionnel peut fragiliser les relations parent-enfant."
+            },
+            {
+              "id": "EC11_C01_P06_03",
+              "intitule": "La qualité des liens d’attachement constitue une dimension importante dans l’étude des trajectoires de conduites violentes."
+            },
+            {
+              "id": "EC11_C01_P06_04",
+              "intitule": "Les troubles réactionnels de l’attachement peuvent être associés à un retrait relationnel et à une inhibition importante."
+            },
+            {
+              "id": "EC11_C01_P06_05",
+              "intitule": "Le cours rapporte une association possible entre troubles réactionnels de l’attachement et traits CU, tout en précisant que la relation inverse n’est pas systématique."
+            },
+            {
+              "id": "EC11_C01_P06_06",
+              "intitule": "Les profils CU peuvent être associés à des formes d’attachement insécure ou désorganisé."
+            },
+            {
+              "id": "EC11_C01_P06_07",
+              "intitule": "Le cours présente deux voies causales possibles dans la pathogenèse des traits CU : une voie pouvant impliquer une hyperréactivité initiale puis un émoussement, et une voie davantage liée à des prédispositions."
+            },
+            {
+              "id": "EC11_C01_P06_08",
+              "intitule": "La psychopathie est présentée comme une configuration de dimensions pouvant inclure grandiosité-manipulation, insensibilité émotionnelle et impulsivité-irresponsabilité."
+            },
+            {
+              "id": "EC11_C01_P06_09",
+              "intitule": "Les traits CU chez l’enfant ne suffisent pas à poser une identité diagnostique de « psychopathie infantile »."
+            }
+          ]
+        },
+        {
+          "titre": "7. Développement moral et rapport aux émotions",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P07_01",
+              "intitule": "La conception rationaliste du développement moral accorde une place centrale au raisonnement et aux principes moraux abstraits."
+            },
+            {
+              "id": "EC11_C01_P07_02",
+              "intitule": "Piaget et Kohlberg sont présentés comme des références majeures des approches du développement du raisonnement moral."
+            },
+            {
+              "id": "EC11_C01_P07_03",
+              "intitule": "Dans le modèle de Kohlberg, le développement moral est décrit par des stades successifs de raisonnement."
+            },
+            {
+              "id": "EC11_C01_P07_04",
+              "intitule": "Les approches néo-sentimentalistes contestent l’idée que le raisonnement conscient suffise à expliquer les jugements moraux."
+            },
+            {
+              "id": "EC11_C01_P07_05",
+              "intitule": "La théorie de la socialisation morale de Hoffman accorde une place déterminante aux émotions morales dans la motivation à agir."
+            },
+            {
+              "id": "EC11_C01_P07_06",
+              "intitule": "Le sentimentalisme de Hume considère que les sentiments d’approbation et de désapprobation contribuent à fonder les évaluations morales."
+            },
+            {
+              "id": "EC11_C01_P07_07",
+              "intitule": "Le cours interroge la possibilité que certains jeunes présentant des traits psychopathiques connaissent les règles morales sans éprouver les émotions qui leur donnent une force motivationnelle."
+            },
+            {
+              "id": "EC11_C01_P07_08",
+              "intitule": "Il est important de distinguer la compréhension des normes morales de la sensibilité émotionnelle qui peut soutenir leur respect."
+            },
+            {
+              "id": "EC11_C01_P07_09",
+              "intitule": "Le cours distingue les transgressions de normes morales des transgressions de normes conventionnelles."
+            }
+          ]
+        },
+        {
+          "titre": "8. Prévention, soutien à la parentalité et interventions à l’école",
+          "connaissances": [
+            {
+              "id": "EC11_C01_P08_01",
+              "intitule": "Les dispositifs de prévention peuvent s’appuyer sur des approches comportementales, systémiques, humanistes ou psychodynamiques."
+            },
+            {
+              "id": "EC11_C01_P08_02",
+              "intitule": "Les interventions préventives peuvent cibler la communication parent-enfant, la discipline, la résolution de problèmes et le sentiment d’efficacité parentale."
+            },
+            {
+              "id": "EC11_C01_P08_03",
+              "intitule": "Les modalités d’intervention peuvent inclure jeux de rôle, mises en situation, transmission de connaissances et groupes de discussion."
+            },
+            {
+              "id": "EC11_C01_P08_04",
+              "intitule": "Le cours cite notamment les thérapies cognitivo-comportementales centrées sur le trauma, les interventions sur les interactions parent-enfant, les interventions multisystémiques et les programmes de compétences psychosociales."
+            },
+            {
+              "id": "EC11_C01_P08_05",
+              "intitule": "Le soutien à la parentalité vise à développer et valoriser les compétences éducatives des parents plutôt qu’à considérer la fonction parentale comme un savoir-faire inné."
+            },
+            {
+              "id": "EC11_C01_P08_06",
+              "intitule": "Les Réseaux d’écoute, d’appui et d’accompagnement des parents (REAAP) visent à soutenir les parents et à mettre en réseau les acteurs concernés."
+            },
+            {
+              "id": "EC11_C01_P08_07",
+              "intitule": "Les actions de soutien à la parentalité peuvent prendre la forme de médiation familiale, groupes de parole, accompagnement à la scolarité, lieux d’accueil et consultations."
+            },
+            {
+              "id": "EC11_C01_P08_08",
+              "intitule": "Une critique sociologique souligne que la focalisation sur la parentalité peut déplacer vers les familles la responsabilité de problèmes qui relèvent aussi des politiques publiques et des services collectifs."
+            },
+            {
+              "id": "EC11_C01_P08_09",
+              "intitule": "À l’école, le renforcement positif et la valorisation régulière des acquis sont privilégiés plutôt que le recours systématique aux punitions."
+            },
+            {
+              "id": "EC11_C01_P08_10",
+              "intitule": "Confronter un élève aux conséquences de ses actes peut être plus constructif que recourir à des punitions rapides et répétées."
+            },
+            {
+              "id": "EC11_C01_P08_11",
+              "intitule": "Un lien de confiance, un cadre d’échanges argumentés et le développement de la mentalisation peuvent soutenir l’évolution des conduites."
+            },
+            {
+              "id": "EC11_C01_P08_12",
+              "intitule": "Les habiletés sociales peuvent être travaillées par des jeux de rôle, des simulations, des observations dirigées et des retours immédiats."
+            },
+            {
+              "id": "EC11_C01_P08_13",
+              "intitule": "La restructuration cognitive vise à aider l’élève à modifier des schémas de pensée dysfonctionnels."
+            },
+            {
+              "id": "EC11_C01_P08_14",
+              "intitule": "Les objectifs éducatifs gagnent à être réalistes, progressifs, observables et évalués régulièrement."
+            },
+            {
+              "id": "EC11_C01_P08_15",
+              "intitule": "Les contrats comportementaux personnalisés peuvent clarifier les objectifs et encourager la responsabilisation."
+            },
+            {
+              "id": "EC11_C01_P08_16",
+              "intitule": "Un cadre de sanctions graduelles peut être défini, en prévoyant des possibilités de réparation et de réintégration."
+            },
+            {
+              "id": "EC11_C01_P08_17",
+              "intitule": "Les stratégies de gestion du stress et de la colère peuvent inclure respiration, relaxation et exercices de pleine conscience."
+            },
+            {
+              "id": "EC11_C01_P08_18",
+              "intitule": "Des routines stables, un environnement prévisible et la préparation des transitions peuvent limiter les situations de désorganisation."
+            },
+            {
+              "id": "EC11_C01_P08_19",
+              "intitule": "La cohérence des règles, l’enseignement de l’organisation et de la planification et l’aménagement de l’espace scolaire peuvent soutenir la régulation des comportements."
+            },
+            {
+              "id": "EC11_C01_P08_20",
+              "intitule": "La communication régulière avec les parents et la coordination d’interventions pluridisciplinaires favorisent un accompagnement cohérent."
+            },
+            {
+              "id": "EC11_C01_P08_21",
+              "intitule": "La gestion d’une crise peut commencer par l’identification des déclencheurs et l’analyse des étapes de l’escalade."
+            },
+            {
+              "id": "EC11_C01_P08_22",
+              "intitule": "En situation de crise, il est utile d’explorer les interprétations de l’élève, de mettre en évidence des solutions alternatives et de canaliser le sentiment d’urgence."
+            },
+            {
+              "id": "EC11_C01_P08_23",
+              "intitule": "Le cours distingue plusieurs modalités de réponse en situation de crise : remontrance, clarification, diversion et ignorance sélective lorsque cela est approprié."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

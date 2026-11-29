@@ -1,5 +1,1196 @@
 {
   "id": "EC13",
   "nom": "Adaptation et santé mentale en milieu scolaire",
-  "cours": []
+  "cours": [
+    {
+      "id": "EC13_C01",
+      "titre": "Cours 1 — Théorie du stress : émergence du modèle de la psychologie de la santé et application au milieu scolaire",
+      "source": "Cours 1 Emilie Boujut - Théorie du stress.pdf",
+      "parties": [
+        {
+          "titre": "1. Les courants théoriques de la psychologie de la santé",
+          "connaissances": [
+            {
+              "id": "EC13_C01_P01_01",
+              "intitule": "Trois grands courants permettent d’expliquer les conduites et le stress : le courant environnemental (particularités du contexte), le courant dispositionnel (particularités du sujet) et le courant interactionniste (échanges sujet × contexte)."
+            },
+            {
+              "id": "EC13_C01_P01_02",
+              "intitule": "Le modèle psychosomatique cherche à comprendre de façon bio-psycho-sociale les maladies psychosomatiques (par exemple hypertension artérielle, crise d’asthme) et à en établir des taxinomies."
+            },
+            {
+              "id": "EC13_C01_P01_03",
+              "intitule": "Marty et De M’Uzan (1963) ont décrit la pensée opératoire, constellation de caractéristiques observées chez les personnes dites « psychosomatiques »."
+            },
+            {
+              "id": "EC13_C01_P01_04",
+              "intitule": "Le concept d’alexithymie (Nemiah, 1976) est l’opérationnalisation, aux États-Unis, de la pensée opératoire."
+            },
+            {
+              "id": "EC13_C01_P01_05",
+              "intitule": "Le modèle biologique du stress relève du courant environnemental, le modèle psychosomatique du courant dispositionnel et le modèle transactionnel (Lazarus et Folkman) du courant interactionniste."
+            }
+          ]
+        },
+        {
+          "titre": "2. Le courant environnemental : le modèle biologique du stress",
+          "connaissances": [
+            {
+              "id": "EC13_C01_P02_01",
+              "intitule": "Pour Selye (1936, 1956), le stress est la réponse de l’organisme face à une agression, visant à rétablir l’homéostasie."
+            },
+            {
+              "id": "EC13_C01_P02_02",
+              "intitule": "Dans le modèle biologique, un stresseur (variation de température, événement de vie, etc.) déclenche une réaction de stress, notamment une libération d’hormones."
+            },
+            {
+              "id": "EC13_C01_P02_03",
+              "intitule": "Le syndrome général d’adaptation de Selye (1936) comprend trois stades : la phase d’alarme, la phase de résistance et la phase d’épuisement."
+            },
+            {
+              "id": "EC13_C01_P02_04",
+              "intitule": "Holmes et Rahe (1967) ont construit l’Échelle d’Évaluation du Réajustement Social (Social Readjustment Rating Scale), qui hiérarchise des événements de vie selon une valeur de stress."
+            },
+            {
+              "id": "EC13_C01_P02_05",
+              "intitule": "Dans l’échelle de Holmes et Rahe, la mort du conjoint occupe le premier rang (valeur 100), devant le divorce (73) et la séparation conjugale (65)."
+            },
+            {
+              "id": "EC13_C01_P02_06",
+              "intitule": "L’approche transactionnelle du stress dépasse le schéma stresseur → réaction de stress en s’intéressant aux processus émotionnels, perceptivo-cognitifs et comportementaux (stress perçu, contrôle perçu, soutien perçu)."
+            },
+            {
+              "id": "EC13_C01_P02_07",
+              "intitule": "L’Échelle de Stress Perçu (Perceived Stress Scale, Cohen et al., 1983) mesure, sur le dernier mois, le sentiment de nervosité, de manque de contrôle et la capacité à faire face aux événements."
+            }
+          ]
+        },
+        {
+          "titre": "3. Le modèle transactionnel de Lazarus et Folkman : définition et évaluation primaire",
+          "connaissances": [
+            {
+              "id": "EC13_C01_P03_01",
+              "intitule": "Selon Lazarus et Folkman (1984), le stress est une transaction entre l’individu et l’environnement, dans laquelle la situation est évaluée par le sujet comme excédant ses ressources et pouvant menacer son bien-être."
+            },
+            {
+              "id": "EC13_C01_P03_02",
+              "intitule": "Une transaction est un processus par lequel un sujet placé dans un contexte aversif perçoit et interprète la situation et tente de la modifier ou de se modifier lui-même."
+            },
+            {
+              "id": "EC13_C01_P03_03",
+              "intitule": "Le modèle transactionnel comprend une phase d’évaluation (primaire puis secondaire) et une phase de réactions cognitives, émotionnelles et comportementales (stratégies de coping)."
+            },
+            {
+              "id": "EC13_C01_P03_04",
+              "intitule": "Les antécédents environnementaux et dispositionnels ont aussi des effets indirects sur la santé, qui transitent par les transactions individu-environnement."
+            },
+            {
+              "id": "EC13_C01_P03_05",
+              "intitule": "L’évaluation primaire (stress perçu) consiste à identifier la nature et la signification de la situation et à évaluer ses caractéristiques (gravité, contrôlabilité, durée…)."
+            },
+            {
+              "id": "EC13_C01_P03_06",
+              "intitule": "L’évaluation primaire classe la situation en trois catégories : perte, menace ou défi."
+            },
+            {
+              "id": "EC13_C01_P03_07",
+              "intitule": "L’Adolescent Hassles Inventory (Bobo et al., 1986, traduit et validé par Plancherel, 1997) mesure la fréquence et l’intensité des tracas quotidiens des adolescents dans les domaines famille, école, pairs, futur et soi."
+            },
+            {
+              "id": "EC13_C01_P03_08",
+              "intitule": "Le Problem Questionnaire de Seiffge-Krenke (1995) évalue le stress des adolescents lié à l’école, au futur, à la vie avec les parents, aux relations avec les pairs, aux loisirs, aux relations avec l’autre sexe et à soi-même."
+            },
+            {
+              "id": "EC13_C01_P03_09",
+              "intitule": "Le High School Stressors Scale (HSSS, Burnett et Fanshawe, 1997, traduit par Chabrol en 2007) évalue les stresseurs scolaires de l’adolescent (méthodes d’enseignement, relations élèves-professeurs, charge de travail, environnement scolaire, etc.)."
+            },
+            {
+              "id": "EC13_C01_P03_10",
+              "intitule": "L’Academic Expectations Stress Inventory (AESI, Ang et Huan, 2006) mesure le stress scolaire lié aux attentes de l’élève lui-même, des professeurs et des parents."
+            }
+          ]
+        },
+        {
+          "titre": "4. L’évaluation secondaire : contrôle perçu et ressources personnelles",
+          "connaissances": [
+            {
+              "id": "EC13_C01_P04_01",
+              "intitule": "L’évaluation secondaire porte sur les ressources dont dispose le sujet : contrôle perçu, soutien social perçu, ressources personnelles et ressources sociales."
+            },
+            {
+              "id": "EC13_C01_P04_02",
+              "intitule": "Le contrôle perçu est l’estimation par le sujet de sa capacité à maîtriser une situation ; c’est un processus transitoire et spécifique à la situation, à distinguer du lieu de contrôle (LOC), et il a généralement des effets fonctionnels."
+            },
+            {
+              "id": "EC13_C01_P04_03",
+              "intitule": "Le lieu de contrôle (LOC, Rotter, 1966) est la croyance généralisée que le cours des événements et leur issue dépendent ou non de son propre comportement."
+            },
+            {
+              "id": "EC13_C01_P04_04",
+              "intitule": "Le LOC est une dimension bipolaire : le LOC externe attribue les événements au hasard, à la chance ou au destin, le LOC interne aux capacités et aux efforts personnels."
+            },
+            {
+              "id": "EC13_C01_P04_05",
+              "intitule": "Bandura (1977) définit l’expectation comme la probabilité, pour un sujet, qu’un résultat particulier se produise à la suite d’un comportement spécifique de sa part dans une situation donnée."
+            },
+            {
+              "id": "EC13_C01_P04_06",
+              "intitule": "Bandura distingue l’espérance de résultats (outcome expectations) et l’espérance d’efficacité (efficacy expectations) ; le sentiment d’auto-efficacité en est un concept récent."
+            },
+            {
+              "id": "EC13_C01_P04_07",
+              "intitule": "Les ressources dispositionnelles correspondent à la personnalité, caractéristique stable de l’individu, décrite notamment par le modèle en cinq facteurs (Big Five)."
+            },
+            {
+              "id": "EC13_C01_P04_08",
+              "intitule": "Les cinq facteurs du Big Five sont le névrosisme (tendance à ressentir des émotions désagréables), la conscience (discipline, fiabilité), l’agréabilité (tolérance, chaleur, confiance, modestie), l’extraversion (ouverture aux autres) et l’ouverture (curiosité intellectuelle)."
+            },
+            {
+              "id": "EC13_C01_P04_09",
+              "intitule": "Le NEO-PI-R de Costa et McCrae (1984) est un outil très utilisé pour mesurer les cinq facteurs de la personnalité."
+            },
+            {
+              "id": "EC13_C01_P04_10",
+              "intitule": "La personnalité peut être un facteur de vulnérabilité (traits pathogènes) ou un facteur protecteur (traits salutogènes, psychologie positive)."
+            }
+          ]
+        },
+        {
+          "titre": "5. Le soutien social",
+          "connaissances": [
+            {
+              "id": "EC13_C01_P05_01",
+              "intitule": "Le soutien social est une notion polysémique à deux dimensions distinctes : le réseau social et le soutien social reçu ou perçu."
+            },
+            {
+              "id": "EC13_C01_P05_02",
+              "intitule": "Le réseau social est le nombre ou la fréquence des relations avec autrui ; c’est un aspect objectif et quantifiable, qui indique le degré relatif d’intégration ou d’isolement de l’individu."
+            },
+            {
+              "id": "EC13_C01_P05_03",
+              "intitule": "Le soutien social perçu est l’évaluation subjective par l’individu de l’aide apportée par son entourage et de la mesure dans laquelle ses besoins et attentes sont satisfaits."
+            },
+            {
+              "id": "EC13_C01_P05_04",
+              "intitule": "Le soutien social perçu comporte deux composantes : la disponibilité (percevoir des personnes de l’entourage susceptibles d’aider en cas de besoin) et la satisfaction (perception de la qualité de ses relations interpersonnelles)."
+            },
+            {
+              "id": "EC13_C01_P05_05",
+              "intitule": "Le soutien social perçu remplit quatre fonctions : soutien émotionnel, soutien d’estime, soutien informatif et soutien matériel."
+            },
+            {
+              "id": "EC13_C01_P05_06",
+              "intitule": "Le Questionnaire de Soutien Social Perçu (QSSP) évalue disponibilité et satisfaction pour plusieurs sources : famille, amis, camarades, personnel de l’université et professionnels de santé."
+            },
+            {
+              "id": "EC13_C01_P05_07",
+              "intitule": "Dans le modèle transactionnel, le stress perçu a un rôle pathogène, tandis que le contrôle perçu et le soutien perçu ont un rôle protecteur sur l’ajustement."
+            }
+          ]
+        },
+        {
+          "titre": "6. Les stratégies de coping",
+          "connaissances": [
+            {
+              "id": "EC13_C01_P06_01",
+              "intitule": "Le coping désigne les réactions (cognitions, affects, comportements) que l’individu élabore pour maîtriser, réduire ou simplement tolérer la situation aversive ; la notion vient de Lazarus (1966) et s’est popularisée en France depuis les années 1990."
+            },
+            {
+              "id": "EC13_C01_P06_02",
+              "intitule": "Selon Lazarus et Folkman (1984), le coping est l’ensemble des efforts cognitifs et comportementaux, constamment changeants, pour gérer des exigences spécifiques internes et/ou externes évaluées comme consommant ou excédant les ressources du sujet."
+            },
+            {
+              "id": "EC13_C01_P06_03",
+              "intitule": "Le coping est un processus séquentiel sujet-environnement : l’évaluation primaire précède l’évaluation secondaire, puis les stratégies de coping."
+            },
+            {
+              "id": "EC13_C01_P06_04",
+              "intitule": "Dans l’approche transactionnelle, il n’existe pas de stratégie de coping efficace ou inefficace en soi, indépendamment des caractéristiques de la situation à affronter."
+            },
+            {
+              "id": "EC13_C01_P06_05",
+              "intitule": "Le coping se distingue du mécanisme de défense (Freud, 1926) : les deux termes ont été confondus entre les années 1960 et 1980, quand les mécanismes de défense les plus adaptés ont été appelés « coping »."
+            },
+            {
+              "id": "EC13_C01_P06_06",
+              "intitule": "Le coping est aussi à distinguer de l’adaptation : stress et coping font partie intégrante des processus d’adaptation élaborés face aux difficultés de la vie."
+            },
+            {
+              "id": "EC13_C01_P06_07",
+              "intitule": "Le coping centré sur le problème vise à réduire les exigences de la situation et/ou à augmenter ses propres ressources pour mieux y faire face."
+            },
+            {
+              "id": "EC13_C01_P06_08",
+              "intitule": "Le coping centré sur l’émotion regroupe les tentatives de l’individu pour réguler les tensions émotionnelles induites par la situation."
+            },
+            {
+              "id": "EC13_C01_P06_09",
+              "intitule": "La recherche de soutien social désigne les efforts du sujet pour obtenir la sympathie et l’aide d’autrui."
+            },
+            {
+              "id": "EC13_C01_P06_10",
+              "intitule": "Les mesures générales du coping incluent le CISS (Endler et Parker, 1990 : tâche, émotion, évitement), le WCC-R (Vitaliano et al., 1985 : problème, émotion, soutien social) et le COPE (Carver et al., 1989 : problème, émotion)."
+            },
+            {
+              "id": "EC13_C01_P06_11",
+              "intitule": "Des échelles de coping sont spécifiques aux adolescents : le CASQ (Seiffge-Krenke, 1995 : coping actif, coping interne, repli/retrait) et l’A-COPE (Patterson et McCubbin, 1987, validé en français par Plancherel, 1998)."
+            }
+          ]
+        },
+        {
+          "titre": "7. Modèle intégratif, conséquences d’un coping inefficace et échec scolaire",
+          "connaissances": [
+            {
+              "id": "EC13_C01_P07_01",
+              "intitule": "Le modèle intégratif et multifactoriel en psychologie de la santé articule les antécédents (environnementaux, dispositionnels, socio-démographiques, bio-médicaux), les transactions individu-contexte (évaluations et stratégies d’ajustement) et les issues (réussite scolaire, bien-être, fonctionnement physiologique…)."
+            },
+            {
+              "id": "EC13_C01_P07_02",
+              "intitule": "Les processus transactionnels prédisent environ 10 % de l’état somatique et jusqu’à 40 % de l’état émotionnel ultérieurs."
+            },
+            {
+              "id": "EC13_C01_P07_03",
+              "intitule": "Les processus transactionnels étant flexibles et modifiables, des prises en charge sur mesure peuvent renforcer les transactions bénéfiques (contrôle perçu, soutien social, coping centré sur le problème) et réduire les transactions nocives (stress perçu, impuissance)."
+            },
+            {
+              "id": "EC13_C01_P07_04",
+              "intitule": "Un coping inefficace peut entraîner des conduites à risques externalisées : consommation de substances psychoactives, agressivité et violences, jeux dangereux, troubles du comportement (agressions, destruction de biens, fraudes ou vols, violations graves des règles)."
+            },
+            {
+              "id": "EC13_C01_P07_05",
+              "intitule": "Un coping inefficace peut entraîner des conduites à risques internalisées : anxiété, dépression, isolement et repli sur soi, idées suicidaires."
+            },
+            {
+              "id": "EC13_C01_P07_06",
+              "intitule": "Un coping inefficace peut faire de l’école un objet phobique : refus scolaire anxieux et absentéisme."
+            },
+            {
+              "id": "EC13_C01_P07_07",
+              "intitule": "L’échec scolaire peut précéder les troubles psychopathologiques ; les signes cliniques sont le plus souvent subsyndromiques et peuvent évoluer en troubles avérés, d’où l’importance de la gestion du stress scolaire."
+            },
+            {
+              "id": "EC13_C01_P07_08",
+              "intitule": "Les attentes et les attitudes des enseignants envers les élèves peuvent être source de stress ; le contexte et les ressources personnelles expliquent des perceptions du stress et des réactions de coping différentes selon les élèves."
+            },
+            {
+              "id": "EC13_C01_P07_09",
+              "intitule": "Les perspectives de recherche portent sur les stresseurs et réactions de coping spécifiques aux élèves, l’impact des variables dispositionnelles, l’impact du stress et du coping sur le bien-être et la réussite, et la construction d’un modèle intégratif adapté à cette population."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC13_C02",
+      "titre": "Cours 2 — Stress professionnel et burnout des enseignants tout-venants",
+      "source": "Cours Emilie Boujut chapitre 2 - COMPLET.pdf",
+      "parties": [
+        {
+          "titre": "1. La « surmorbidité » psychiatrique des enseignants : mythe ou réalité ?",
+          "connaissances": [
+            {
+              "id": "EC13_C02_P01_01",
+              "intitule": "L’idée d’une surmorbidité psychique des enseignants est largement répandue dans le grand public et chez les enseignants eux-mêmes."
+            },
+            {
+              "id": "EC13_C02_P01_02",
+              "intitule": "La plupart des enquêtes relèvent un niveau de stress élevé chez les enseignants, avec des causes très semblables d’un pays à l’autre."
+            },
+            {
+              "id": "EC13_C02_P01_03",
+              "intitule": "Les études épidémiologiques de population mesurant les diagnostics de dépression et de troubles anxieux ne montrent aucune surmorbidité chez les enseignants : c’est le paradoxe des études épidémiologiques sur les enseignants."
+            },
+            {
+              "id": "EC13_C02_P01_04",
+              "intitule": "Une première explication possible du paradoxe est l’absence de groupe de contrôle dans les études sur le stress, qui empêche de savoir si le stress des enseignants est plus élevé que dans d’autres professions."
+            },
+            {
+              "id": "EC13_C02_P01_05",
+              "intitule": "Les autres explications avancées sont une population de classe moyenne à l’emploi stable (donc sociologiquement protégée), une auto-sélection (des études poussées éliminent les troubles psychiatriques les plus sévères) et des mécanismes de compensation (vacances, répit, sociabilité bien organisée)."
+            },
+            {
+              "id": "EC13_C02_P01_06",
+              "intitule": "Dans l’enquête MGEN, les prévalences vie entière de troubles de l’humeur et de troubles anxieux (DSM-IV) sont comparables entre enseignants et groupe contrôle, avec même un peu moins de phobies sociales et spécifiques chez les enseignantes."
+            },
+            {
+              "id": "EC13_C02_P01_07",
+              "intitule": "Dans l’enquête MGEN, les enseignants rapportent davantage de problèmes de santé physique ORL et cutanés (rhinopharyngite/laryngite, eczéma/dermatite, notamment) que le groupe contrôle."
+            },
+            {
+              "id": "EC13_C02_P01_08",
+              "intitule": "Les enseignants redoutent plus que les non-enseignants certains inconvénients de leur profession : fatigue et tension, sentiment d’impuissance, responsabilité morale, conflits, agressions verbales et physiques, non-reconnaissance."
+            },
+            {
+              "id": "EC13_C02_P01_09",
+              "intitule": "La crainte des agressions verbales et physiques varie significativement selon l’ancienneté dans la profession."
+            }
+          ]
+        },
+        {
+          "titre": "2. Le stress professionnel des enseignants : l’enquête TALIS 2024",
+          "connaissances": [
+            {
+              "id": "EC13_C02_P02_01",
+              "intitule": "TALIS (Teaching and Learning International Survey) est une enquête internationale de l’OCDE menée tous les 5 ans auprès des enseignants et chefs d’établissement, qui documente conditions de travail, satisfaction professionnelle et climat scolaire."
+            },
+            {
+              "id": "EC13_C02_P02_02",
+              "intitule": "L’édition 2024 de TALIS a interrogé plus de 280 000 enseignants dans 55 pays et territoires."
+            },
+            {
+              "id": "EC13_C02_P02_03",
+              "intitule": "Selon TALIS 2024, 40 % des enseignants de collège et 46 % des enseignants en élémentaire déclarent ressentir « beaucoup » de stress dans leur travail en France."
+            },
+            {
+              "id": "EC13_C02_P02_04",
+              "intitule": "Selon TALIS 2024, l’impact négatif du travail sur la santé mentale concerne 29 % des enseignants de collège et 32 % en élémentaire, en baisse par rapport à 2018 ; l’impact sur la santé physique recule aussi."
+            },
+            {
+              "id": "EC13_C02_P02_05",
+              "intitule": "Selon TALIS 2024, les principales sources de stress des enseignants français sont le suivi des exigences institutionnelles changeantes (60-62 %) et la surcharge administrative (58-61 %)."
+            },
+            {
+              "id": "EC13_C02_P02_06",
+              "intitule": "Selon TALIS 2024, la satisfaction globale des enseignants français au travail atteint 79 % (avant-dernière position de l’OCDE) et la satisfaction vis-à-vis des conditions de travail a chuté de 21 points depuis 2018, à 59 %."
+            },
+            {
+              "id": "EC13_C02_P02_07",
+              "intitule": "Selon TALIS 2024, seuls 4 % des enseignants français estiment que leur métier est valorisé par la société (22 % en moyenne dans l’OCDE) et 4 % pensent que leur avis pèse dans les décisions de politique éducative."
+            },
+            {
+              "id": "EC13_C02_P02_08",
+              "intitule": "Selon TALIS 2024, 18 % du temps de classe est consacré au maintien de la discipline en France (moyenne OCDE : 15 %)."
+            }
+          ]
+        },
+        {
+          "titre": "3. Origine et définition du burnout",
+          "connaissances": [
+            {
+              "id": "EC13_C02_P03_01",
+              "intitule": "Le terme « burnout » est inspiré de l’industrie aérospatiale : l’épuisement du carburant d’une fusée a pour conséquence surchauffe et éclatement de la machine."
+            },
+            {
+              "id": "EC13_C02_P03_02",
+              "intitule": "Bradley (1969) a décrit un stress particulier lié au travail ; le terme a été repris par Freudenberger en 1974 puis par Maslach en 1976."
+            },
+            {
+              "id": "EC13_C02_P03_03",
+              "intitule": "Le burnout a d’abord été conçu comme un syndrome psychologique spécifique des professions « aidantes », impliquant un engagement relationnel."
+            },
+            {
+              "id": "EC13_C02_P03_04",
+              "intitule": "La première description du burnout (Freudenberger, 1974) relève une perte d’enthousiasme des professionnels après un an, des symptômes physiques (épuisement, rhumes persistants, maux de tête, troubles gastro-intestinaux, insomnies) et comportementaux (colère, irritation, perte d’énergie)."
+            },
+            {
+              "id": "EC13_C02_P03_05",
+              "intitule": "Freudenberger insiste sur le rôle des facteurs individuels : le burnout touche des personnes engagées et dévouées à une cause (« maladie du battant »)."
+            },
+            {
+              "id": "EC13_C02_P03_06",
+              "intitule": "Freudenberger (1980) définit le burnout comme un état de fatigue chronique, de dépression et de frustration apporté par la dévotion à une cause, un mode de vie ou une relation qui échoue à produire les récompenses attendues, diminuant l’implication et l’accomplissement au travail."
+            },
+            {
+              "id": "EC13_C02_P03_07",
+              "intitule": "Maslach (1976) place les relations interpersonnelles au cœur du burnout : elle décrit les stratégies d’« inquiétude distante » et d’« objectivation comme auto-défense » face à l’activation émotionnelle, avec des patients désignés par des labels abstraits ou techniques (concept de dépersonnalisation)."
+            },
+            {
+              "id": "EC13_C02_P03_08",
+              "intitule": "Pour Maslach, les causes du burnout sont situées dans l’environnement de travail."
+            },
+            {
+              "id": "EC13_C02_P03_09",
+              "intitule": "Maslach et Jackson (1981) publient les premières recherches empiriques systématiques, avec échantillons plus larges, enquêtes par questionnaires et échelle de mesure valide, ce qui donne au burnout une définition opérationnelle."
+            }
+          ]
+        },
+        {
+          "titre": "4. Le modèle tridimensionnel du burnout et le MBI",
+          "connaissances": [
+            {
+              "id": "EC13_C02_P04_01",
+              "intitule": "Le modèle tridimensionnel de Maslach et Jackson (1981) définit le syndrome d’épuisement professionnel par trois dimensions : épuisement émotionnel, dépersonnalisation et réduction de l’accomplissement personnel."
+            },
+            {
+              "id": "EC13_C02_P04_02",
+              "intitule": "L’épuisement émotionnel est le sentiment d’être vidé et à bout du fait du travail, de fatigue le matin à l’idée d’affronter une nouvelle journée, de frustration et d’effort excessif dans le contact avec les gens."
+            },
+            {
+              "id": "EC13_C02_P04_03",
+              "intitule": "La dépersonnalisation est une attitude impersonnelle, insensible et détachée envers les personnes dont on s’occupe (élèves traités comme des objets, désintérêt pour leur sort, crainte de s’endurcir émotionnellement)."
+            },
+            {
+              "id": "EC13_C02_P04_04",
+              "intitule": "La réduction de l’accomplissement personnel est le sentiment de ne plus être efficace, de ne plus avoir d’influence positive sur les autres ni d’énergie pour son travail."
+            },
+            {
+              "id": "EC13_C02_P04_05",
+              "intitule": "Le Maslach Burnout Inventory (MBI) final comporte 22 items répartis sur trois dimensions (EE, dépersonnalisation, accomplissement personnel), après une version initiale de 47 items puis une version à 25 items et 4 dimensions."
+            },
+            {
+              "id": "EC13_C02_P04_06",
+              "intitule": "Le MBI existe en trois versions, dont le MBI-Human Services Survey et le MBI-General Survey (Schaufeli et al., 1996 ; 16 items : épuisement émotionnel, cynisme, efficacité professionnelle)."
+            },
+            {
+              "id": "EC13_C02_P04_07",
+              "intitule": "Les seuils (cut-off) du MBI classiquement utilisés (bas, modéré, sévère) ne sont pas validés pour chacune des trois dimensions."
+            },
+            {
+              "id": "EC13_C02_P04_08",
+              "intitule": "Les catégorisations du burnout sont hétérogènes dans la littérature (coupe à la médiane, score élevé d’EE ou de dépersonnalisation, moyenne de l’EE seule, burnout élevé = trois scores élevés, etc.)."
+            },
+            {
+              "id": "EC13_C02_P04_09",
+              "intitule": "Les études suggèrent de considérer l’indépendance des trois dimensions plutôt qu’un burnout général."
+            },
+            {
+              "id": "EC13_C02_P04_10",
+              "intitule": "Toutes les études signalent que la sous-échelle « accomplissement personnel » reflète plutôt une caractéristique personnelle qu’un aspect du burnout (Breso, 2007)."
+            }
+          ]
+        },
+        {
+          "titre": "5. Le burnout et la CIM-11",
+          "connaissances": [
+            {
+              "id": "EC13_C02_P05_01",
+              "intitule": "En mai 2019, l’OMS a intégré le burnout (code QD85) à la 11e révision de la Classification internationale des maladies (CIM-11)."
+            },
+            {
+              "id": "EC13_C02_P05_02",
+              "intitule": "Dans la CIM-11, le burnout est classé parmi les « facteurs influant sur l’état de santé » et non parmi les troubles mentaux : ce n’est pas une maladie."
+            },
+            {
+              "id": "EC13_C02_P05_03",
+              "intitule": "La CIM-11 définit le burnout comme un syndrome résultant d’un stress chronique au travail qui n’a pas été correctement géré."
+            },
+            {
+              "id": "EC13_C02_P05_04",
+              "intitule": "La CIM-11 retient trois dimensions : épuisement énergétique, détachement/cynisme vis-à-vis du travail et réduction de l’efficacité professionnelle."
+            },
+            {
+              "id": "EC13_C02_P05_05",
+              "intitule": "Le burnout selon la CIM-11 est explicitement limité au contexte professionnel et ne doit pas être utilisé pour décrire d’autres domaines de vie."
+            }
+          ]
+        },
+        {
+          "titre": "6. Facteurs associés au burnout des enseignants",
+          "connaissances": [
+            {
+              "id": "EC13_C02_P06_01",
+              "intitule": "Les facteurs dispositionnels protecteurs vis-à-vis du burnout (Alarcon, 2009) sont le sens de la cohérence, l’auto-efficacité, l’estime de soi, l’optimisme-trait et le type A."
+            },
+            {
+              "id": "EC13_C02_P06_02",
+              "intitule": "Selon le Big Five (Alarcon, 2009), le névrosisme et l’agréabilité prédisent la dépersonnalisation, l’introversion prédit un épuisement émotionnel élevé et une réduction de l’accomplissement personnel, et le caractère consciencieux prédit une diminution de l’accomplissement personnel."
+            },
+            {
+              "id": "EC13_C02_P06_03",
+              "intitule": "Selon une première hypothèse (Nielsen et Tulinius, 2009), l’empathie émotionnelle peut être à l’origine d’une fatigue compassionnelle et d’un burnout (relation positive)."
+            },
+            {
+              "id": "EC13_C02_P06_04",
+              "intitule": "Selon une seconde hypothèse (Shanafelt, 2009), plus les médecins sont épuisés, plus ils sont dépersonnalisés, ce qui réduit leur capacité à se mettre à la place des patients (relation négative)."
+            },
+            {
+              "id": "EC13_C02_P06_05",
+              "intitule": "Selon Rascle (2011), les facteurs personnels du burnout des enseignants incluent le sexe (dépersonnalisation plus fréquente chez les hommes), l’âge (les plus jeunes ont le niveau d’épuisement émotionnel le plus élevé) et le type d’enseignement (collège plus qu’élémentaire) ; le statut matrimonial et les années d’expérience n’ont pas d’effet."
+            },
+            {
+              "id": "EC13_C02_P06_06",
+              "intitule": "Selon Rascle (2011), les facteurs organisationnels sont le conflit de rôle et la surcharge de travail (épuisement émotionnel), l’ambiguïté de rôle (diminution de l’accomplissement), l’ambiance de la classe (dépersonnalisation), la possibilité de décider et le support social (administration, directeur, pairs)."
+            },
+            {
+              "id": "EC13_C02_P06_07",
+              "intitule": "Selon Rascle (2011), les facteurs de personnalité étudiés incluent le lieu de contrôle externe/interne et l’estime de soi."
+            },
+            {
+              "id": "EC13_C02_P06_08",
+              "intitule": "Les enseignants dépressifs seraient plus sujets au burnout dans toutes ses composantes que les enseignants non dépressifs, et il existe une corrélation entre détresse psychologique et stress professionnel."
+            },
+            {
+              "id": "EC13_C02_P06_09",
+              "intitule": "Enseigner est un métier impliquant une responsabilité morale vis-à-vis d’autrui (facteur de risque), avec des effets nuisibles pour la santé physique et psychologique et des conséquences sur la relation pédagogique."
+            },
+            {
+              "id": "EC13_C02_P06_10",
+              "intitule": "Les facteurs de risque et de protection liés à la personnalité et à l’identité incluent le perfectionnisme, ainsi que les attentes et représentations du métier (perception de soi au travail, perception des autres, conception du métier et de la relation pédagogique)."
+            }
+          ]
+        },
+        {
+          "titre": "7. Burnout selon les professions, effets sur les élèves et conclusions",
+          "connaissances": [
+            {
+              "id": "EC13_C02_P07_01",
+              "intitule": "Dans les comparaisons de professions (MBI), les enseignants présentent un épuisement émotionnel plus élevé que les cadres, psychothérapeutes, médecins/dentistes et infirmières, chez les hommes comme chez les femmes, et une dépersonnalisation plus élevée chez les hommes."
+            },
+            {
+              "id": "EC13_C02_P07_02",
+              "intitule": "Le burnout de l’enseignant peut avoir des effets sur les élèves : résultats académiques, anxiété, motivation à réussir, stress face au travail scolaire et stratégies de coping, sentiment d’efficacité personnelle."
+            },
+            {
+              "id": "EC13_C02_P07_03",
+              "intitule": "Dans le modèle de burnout/performance de l’enseignant, interviennent la personnalité perçue, l’identité et les attentes par rapport au métier, la dépressivité, le sentiment d’auto-efficacité professionnelle, le coping et les styles d’enseignement, le climat scolaire, le style de management, le soutien et les stresseurs professionnels."
+            },
+            {
+              "id": "EC13_C02_P07_04",
+              "intitule": "Le burnout peut s’appliquer aux enseignants : c’est une détresse psychologique attribuée au travail, dans une profession choisie par idéal et difficile à exercer."
+            },
+            {
+              "id": "EC13_C02_P07_05",
+              "intitule": "Le burnout aboutit à un mécanisme de défense de mise à distance, relativement protecteur puisque la morbidité psychiatrique des enseignants n’est pas plus élevée alors que leur détresse professionnelle est très élevée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC13_C03",
+      "titre": "Cours 3 — La scolarisation des élèves en situation de handicap : le vécu des enseignants dans le cas des élèves autistes",
+      "source": "Chapitre 3 Cours UE1EC4 Enseignants et Autisme.pdf",
+      "parties": [
+        {
+          "titre": "1. La scolarisation des élèves avec TSA en France",
+          "connaissances": [
+            {
+              "id": "EC13_C03_P01_01",
+              "intitule": "Depuis la loi du 11 février 2005, la scolarité en classe ordinaire des enfants et adolescents présentant un trouble du spectre autistique (TSA) doit être privilégiée."
+            },
+            {
+              "id": "EC13_C03_P01_02",
+              "intitule": "L’autisme a été reconnu « grande cause nationale » en France en 2012."
+            },
+            {
+              "id": "EC13_C03_P01_03",
+              "intitule": "Les TSA regroupent l’autisme et les troubles apparentés ; d’après la CIM-10 et le DSM-IV-TR, ils se caractérisent par des altérations qualitatives des interactions sociales et de la communication et par le caractère restreint, répétitif et stéréotypé des intérêts et des activités."
+            },
+            {
+              "id": "EC13_C03_P01_04",
+              "intitule": "Les manifestations cliniques des TSA sont très variées et plus ou moins invalidantes, et appellent une gamme étendue de réponses pédagogiques, psychologiques, éducatives, sociales, médicales et paramédicales selon les besoins de chaque élève."
+            },
+            {
+              "id": "EC13_C03_P01_05",
+              "intitule": "La scolarisation en milieu ordinaire dépend de la volonté de l’équipe pédagogique et nécessite des aménagements matériels et humains importants, mais elle est possible quand l’équipe y est préparée."
+            },
+            {
+              "id": "EC13_C03_P01_06",
+              "intitule": "L’enseignement spécialisé est parfois plus adapté que l’enseignement ordinaire lorsque les difficultés de l’enfant avec TSA sont importantes."
+            },
+            {
+              "id": "EC13_C03_P01_07",
+              "intitule": "Le rapport de l’inspection générale de l’éducation nationale recommande en priorité de développer la réflexion sur le parcours de formation des enseignants, en différenciant les dispositifs d’inclusion selon les situations, notamment pour les élèves avec TSA."
+            }
+          ]
+        },
+        {
+          "titre": "2. Formation des enseignants et connaissance du vécu enseignant",
+          "connaissances": [
+            {
+              "id": "EC13_C03_P02_01",
+              "intitule": "L’enseignant qui accueille un élève avec TSA doit effectuer des adaptations constantes à son mode d’enseignement habituel."
+            },
+            {
+              "id": "EC13_C03_P02_02",
+              "intitule": "Chossy recommandait en 2003 que les enseignants et les auxiliaires de vie scolaire (AVS) soient suffisamment informés et formés aux différentes façons d’accompagner ces enfants."
+            },
+            {
+              "id": "EC13_C03_P02_03",
+              "intitule": "De nombreuses études ont montré que les enseignants ne sont pas tous préparés et formés pour répondre aux besoins particuliers des élèves avec TSA."
+            },
+            {
+              "id": "EC13_C03_P02_04",
+              "intitule": "En France, seuls 20 % des enseignants sur des postes spécialisés sont titulaires du CAPA-SH ; les autres sont des enseignants sans formation spécifique faisant fonction."
+            },
+            {
+              "id": "EC13_C03_P02_05",
+              "intitule": "Peu d’études francophones documentent le vécu des enseignants travaillant auprès d’élèves avec TSA."
+            },
+            {
+              "id": "EC13_C03_P02_06",
+              "intitule": "L’enquête française de Baghdadli (2011) montre que les enseignants peuvent être exposés à des difficultés liées au TSA de l’élève (manque d’autonomie, troubles du comportement et de la communication, manque de motivation) et à des difficultés liées à l’environnement (manque de connaissances sur l’autisme, isolement, manque de personnes ressources)."
+            },
+            {
+              "id": "EC13_C03_P02_07",
+              "intitule": "Selon l’enquête de Baghdadli (2011), les difficultés liées à l’environnement sont moins importantes chez les enseignants du milieu spécialisé, car ils ont pour la plupart reçu une formation d’enseignement spécialisé."
+            }
+          ]
+        },
+        {
+          "titre": "3. Stress et burnout des enseignants ordinaires et spécialisés",
+          "connaissances": [
+            {
+              "id": "EC13_C03_P03_01",
+              "intitule": "Enseigner a été identifié comme une activité à haut potentiel de stress (Kyriacou, 1987), avec pour conséquences possibles des maladies somatiques, des troubles émotionnels et un épuisement professionnel (burnout)."
+            },
+            {
+              "id": "EC13_C03_P03_02",
+              "intitule": "Le burnout des enseignants comprend une grande fatigue, un manque de sentiment d’efficacité professionnelle, une dépersonnalisation (comportement colérique avec les élèves), une symptomatologie anxio-dépressive et des réactions psychosomatiques."
+            },
+            {
+              "id": "EC13_C03_P03_03",
+              "intitule": "Selon Truchot (2004), le cœur du burnout enseignant serait un sentiment d’échec professionnel résultant du décalage entre le but idéal poursuivi et les résultats parfois décevants face à la récurrence de difficultés ou aux problèmes comportementaux de certains élèves."
+            },
+            {
+              "id": "EC13_C03_P03_04",
+              "intitule": "Les enseignants du premier degré sont plus épuisés émotionnellement et moins accomplis professionnellement que leurs collègues du secondaire ou du supérieur (Vercambre, 2009), en raison d’un environnement de travail et de sources de stress différents."
+            },
+            {
+              "id": "EC13_C03_P03_05",
+              "intitule": "Contrairement aux idées reçues, une surmorbidité psychique des enseignants n’a pas été validée par les études empiriques : la fréquence de leurs problèmes de santé mentale est égale, sinon moindre, à celle du reste de la population, et leur taux de mortalité est faible comparativement aux autres professions."
+            },
+            {
+              "id": "EC13_C03_P03_06",
+              "intitule": "Les enseignants spécialisés sont encore plus vulnérables au burnout que ceux du milieu ordinaire : certains auteurs parlent d’« épidémie » de burnout et de « décrochage » professionnel."
+            },
+            {
+              "id": "EC13_C03_P03_07",
+              "intitule": "Les enseignants spécialisés rapportent habituellement un stress perçu plus élevé que leurs collègues de l’enseignement ordinaire."
+            },
+            {
+              "id": "EC13_C03_P03_08",
+              "intitule": "Les enseignants favorables à l’inclusion scolaire d’élèves à besoins éducatifs particuliers courent un risque plus élevé de burnout que ceux qui n’y sont pas favorables (Doudin, Curchod-Ruedi et Lafortune, 2011)."
+            },
+            {
+              "id": "EC13_C03_P03_09",
+              "intitule": "Le maître E (RASED) travaille en petits groupes, quelques heures par semaine, avec des élèves de classes ordinaires ayant des difficultés cognitives."
+            }
+          ]
+        },
+        {
+          "titre": "4. Cadre théorique : modèle intégratif et définition du burnout",
+          "connaissances": [
+            {
+              "id": "EC13_C03_P04_01",
+              "intitule": "Le modèle intégratif et multifactoriel en psychologie de la santé (Bruchon-Schweitzer, 2002) repose sur une conception transactionnelle du stress, qui considère les effets d’interaction entre le sujet et son environnement dans les phénomènes d’ajustement."
+            },
+            {
+              "id": "EC13_C03_P04_02",
+              "intitule": "Dans ce modèle, l’individu confronté à une situation stressante ne subit pas passivement : il élabore activement des stratégies perceptivo-cognitives, émotionnelles et comportementales pour faire face, ce qui permet de tenir compte de ce qu’il a « subi », de ce qu’il « est » et de ce qu’il « fait » face à l’adversité."
+            },
+            {
+              "id": "EC13_C03_P04_03",
+              "intitule": "L’étude évalue les variables socio-biographiques (âge, expérience, formation, traits de personnalité) et les variables transactionnelles (stress perçu, soutien social perçu, stratégies de coping) et leurs relations avec le burnout."
+            },
+            {
+              "id": "EC13_C03_P04_04",
+              "intitule": "Le burnout est une rupture d’adaptation résultant d’un stress professionnel persistant et de tensions continues, dans un déséquilibre entre exigences professionnelles et ressources personnelles ; il touche 5 à 10 % des salariés."
+            },
+            {
+              "id": "EC13_C03_P04_05",
+              "intitule": "Le burnout se caractérise par l’épuisement émotionnel, la dépersonnalisation/détachement (cynisme) et l’échec de l’accomplissement personnel."
+            },
+            {
+              "id": "EC13_C03_P04_06",
+              "intitule": "Dans le processus du burnout, l’épuisement émotionnel démarre le processus, entraîne la dépersonnalisation et réduit l’accomplissement personnel, soit directement, soit à travers la dépersonnalisation."
+            }
+          ]
+        },
+        {
+          "titre": "5. L’étude comparative : population et outils",
+          "connaissances": [
+            {
+              "id": "EC13_C03_P05_01",
+              "intitule": "L’étude porte sur 245 enseignants répartis en trois groupes : enseignants de classe ordinaire accueillant un élève avec TSA (n = 103), enseignants de classes/établissements spécialisés (n = 100) et groupe contrôle (n = 42)."
+            },
+            {
+              "id": "EC13_C03_P05_02",
+              "intitule": "Les enseignants de classes ou établissements spécialisés sont très majoritairement formés : CAPA-SH ou équivalent (90,7 %), option D (89,5 %), validation (77,6 %), mais seuls 29 % ont une formation TSA hors Éducation nationale."
+            },
+            {
+              "id": "EC13_C03_P05_03",
+              "intitule": "L’option D désigne la formation des enseignants spécialisés chargés de l’enseignement et de l’aide pédagogique aux élèves présentant des troubles importants des fonctions cognitives."
+            },
+            {
+              "id": "EC13_C03_P05_04",
+              "intitule": "Le stress perçu est mesuré par l’ALES (Ferguson et al., 1999 ; adaptation Cappe, 2009), qui distingue menace, perte et défi."
+            },
+            {
+              "id": "EC13_C03_P05_05",
+              "intitule": "Le soutien social perçu est mesuré par le QSSP (Koleck, 2000 ; adaptation Cappe, 2009), qui distingue disponibilité et satisfaction."
+            },
+            {
+              "id": "EC13_C03_P05_06",
+              "intitule": "Les stratégies de coping sont mesurées par le WCC-R (Cousson-Gélie et al., 1996 ; adaptation Cappe, 2009) : coping centré sur le problème, sur l’émotion et sur la recherche de soutien social."
+            },
+            {
+              "id": "EC13_C03_P05_07",
+              "intitule": "Le burnout est mesuré par le MBI (Maslach et al., 1986 ; adaptation Cappe et Boujut, 2012) : épuisement émotionnel, dépersonnalisation et accomplissement personnel."
+            }
+          ]
+        },
+        {
+          "titre": "6. Résultats et conclusions de l’étude",
+          "connaissances": [
+            {
+              "id": "EC13_C03_P06_01",
+              "intitule": "Les enseignants de classe ordinaire avec un élève TSA perçoivent davantage leur situation comme une menace et une perte, et moins comme un défi, que les enseignants spécialisés et le groupe contrôle."
+            },
+            {
+              "id": "EC13_C03_P06_02",
+              "intitule": "Les enseignants de classe ordinaire perçoivent moins de disponibilité de la part de leur réseau social, alors que la satisfaction du soutien perçu ne diffère pas nettement entre les groupes."
+            },
+            {
+              "id": "EC13_C03_P06_03",
+              "intitule": "Les enseignants de classe ordinaire utilisent moins de stratégies de coping centrées sur le problème ; le coping centré sur l’émotion et la recherche de soutien social diffèrent peu."
+            },
+            {
+              "id": "EC13_C03_P06_04",
+              "intitule": "Les enseignants de classe ordinaire sont plus épuisés émotionnellement que les enseignants spécialisés ; aucune différence significative n’apparaît pour la dépersonnalisation et l’accomplissement personnel."
+            },
+            {
+              "id": "EC13_C03_P06_05",
+              "intitule": "Les trois groupes ne présentent pas de burnout : les niveaux moyens sont en dessous des seuils (épuisement émotionnel modéré à faible, dépersonnalisation faible, accomplissement personnel modéré)."
+            },
+            {
+              "id": "EC13_C03_P06_06",
+              "intitule": "En conclusion, les enseignants de classe ordinaire accueillant un élève TSA semblent avoir plus de difficultés pour s’adapter, sans burnout avéré (niveaux bas à modérés)."
+            }
+          ]
+        },
+        {
+          "titre": "7. Recommandations et perspectives de recherche",
+          "connaissances": [
+            {
+              "id": "EC13_C03_P07_01",
+              "intitule": "Il faut prévenir l’isolement professionnel : les enseignants se sentent démunis et seuls et manquent de connaissances sur les troubles et les adaptations pédagogiques (Baghdadli et al., 2011)."
+            },
+            {
+              "id": "EC13_C03_P07_02",
+              "intitule": "Il faut fournir un soutien adapté (informatif, matériel, émotionnel, d’estime), prévenir le sentiment d’incompétence (Antoniou et al., 2009) ainsi que les appréhensions et attitudes négatives."
+            },
+            {
+              "id": "EC13_C03_P07_03",
+              "intitule": "L’inclusion en classe ordinaire est bénéfique pour certains élèves (développement social, cognitif, émotionnel, langagier et comportemental), mais le manque de formation des enseignants est potentiellement préjudiciable pour l’élève (Blacher et al., 2014) et pour l’enseignant (Kelly et Barnes-Holmes, 2013)."
+            },
+            {
+              "id": "EC13_C03_P07_04",
+              "intitule": "Il est recommandé de développer la formation initiale des enseignants : un meilleur ajustement de l’enseignant favorise l’inclusion et les apprentissages."
+            },
+            {
+              "id": "EC13_C03_P07_05",
+              "intitule": "Les perspectives de recherche incluent la comparaison avec des enseignants accueillant un autre public (enseignants d’ITEP avec élèves à troubles externalisés ; enseignants intervenant auprès d’élèves avec TDAH)."
+            },
+            {
+              "id": "EC13_C03_P07_06",
+              "intitule": "Il reste à vérifier si les différences observées sont liées au profil clinique des élèves avec TSA ou à des caractéristiques plus générales retrouvées chez les enfants ayant un trouble mental et/ou un handicap mental."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC13_C04",
+      "titre": "Cours 4 — Stress scolaire et burnout des élèves",
+      "source": "Cours 4 Emilie Boujut stress scolaire BEP.pdf",
+      "parties": [
+        {
+          "titre": "1. Adolescence, crise d’adolescence et échec scolaire",
+          "connaissances": [
+            {
+              "id": "EC13_C04_P01_01",
+              "intitule": "Le concept de crise d’adolescence rassemble, en une unité trompeuse, l’ensemble des troubles psychopathologiques de l’adolescent, ramenés à l’« expression des conflits maturatifs nécessaires au développement »."
+            },
+            {
+              "id": "EC13_C04_P01_02",
+              "intitule": "Le concept de crise a pour avantage de comprendre un trouble dans une perspective développementale et pour inconvénient de conduire à sa banalisation ; il ne doit pas être rejeté mais utilisé avec prudence."
+            },
+            {
+              "id": "EC13_C04_P01_03",
+              "intitule": "L’échec scolaire est le motif de consultation le plus fréquent en psychiatrie et en psychologie de l’enfant et de l’adolescent."
+            },
+            {
+              "id": "EC13_C04_P01_04",
+              "intitule": "Les difficultés scolaires peuvent être associées à des modalités de déclenchement de troubles psychiatriques, ce qui reconnaît implicitement leur origine médico-psychologique potentielle et révèle aussi l’inquiétude grandissante face à la compétition scolaire."
+            },
+            {
+              "id": "EC13_C04_P01_05",
+              "intitule": "La scolarité n’est pas seulement l’acquisition du savoir : c’est un contexte global (lieu de vie, rencontres multiples avec des adultes comme contextes identificatoires, poursuite de buts personnels et sociaux)."
+            },
+            {
+              "id": "EC13_C04_P01_06",
+              "intitule": "Le résultat scolaire est déterminant pour l’avenir professionnel, social et personnel, et le choix d’orientation intervient en pleine adolescence."
+            },
+            {
+              "id": "EC13_C04_P01_07",
+              "intitule": "L’adolescence est une période de développement « à risques », et l’élève est confronté à des attentes de résultats académiques et à des enjeux de scolarité importants."
+            }
+          ]
+        },
+        {
+          "titre": "2. Contexte scolaire (famille, école) et ressources personnelles",
+          "connaissances": [
+            {
+              "id": "EC13_C04_P02_01",
+              "intitule": "Au sein de la famille, le travail scolaire à la maison peut être source de satisfaction ou de colère et d’enjeux affectifs, notamment s’il est source de conflit ; la perception de l’école par la famille compte aussi."
+            },
+            {
+              "id": "EC13_C04_P02_02",
+              "intitule": "Au sein de l’école, la compétition scolaire et le statut de « mauvais élève » modifient le rapport de l’enfant au monde et peuvent installer des pensées négatives et une spirale d’échec."
+            },
+            {
+              "id": "EC13_C04_P02_03",
+              "intitule": "Les parents et les enseignants peuvent atténuer les sentiments d’auto-dépréciation et permettre à l’enfant de conserver une estime de soi, notamment par une expérience positive et un effort librement consenti."
+            },
+            {
+              "id": "EC13_C04_P02_04",
+              "intitule": "L’estime de soi est une auto-évaluation exprimant une auto-satisfaction d’approbation et/ou de désapprobation quant à sa valeur personnelle."
+            },
+            {
+              "id": "EC13_C04_P02_05",
+              "intitule": "Le sentiment d’auto-efficacité est la confiance générale d’un individu dans ses habiletés à faire face à des situations exigeantes, nouvelles ou problématiques."
+            },
+            {
+              "id": "EC13_C04_P02_06",
+              "intitule": "L’estime de soi et le sentiment d’auto-efficacité facilitent les processus cognitifs et l’accomplissement scolaire, et expliquent 14 % de la variance de la réussite scolaire."
+            }
+          ]
+        },
+        {
+          "titre": "3. L’effet Pygmalion",
+          "connaissances": [
+            {
+              "id": "EC13_C04_P03_01",
+              "intitule": "En pédagogie, l’effet Pygmalion consiste à faire des hypothèses sur le devenir scolaire d’un élève et à les voir effectivement se réaliser : les enfants dont le maître attend davantage font effectivement des progrès plus grands."
+            },
+            {
+              "id": "EC13_C04_P03_02",
+              "intitule": "Dans l’expérience de Rosenthal, après la première année, les élèves du groupe expérimental ont un avantage significatif sur le groupe témoin, surtout chez les plus jeunes."
+            },
+            {
+              "id": "EC13_C04_P03_03",
+              "intitule": "Dans l’expérience de Rosenthal, après la deuxième année, les plus jeunes perdent leur avantage quand ils ne sont plus en contact direct avec l’enseignant qui les croyait capables de s’épanouir, tandis que les plus âgés, moins influençables, continuent à développer l’avantage acquis."
+            },
+            {
+              "id": "EC13_C04_P03_04",
+              "intitule": "L’effet Pygmalion s’interprète par un comportement plus amical de l’enseignant, plus attentif aux manifestations de compréhension et renforçant les bonnes réponses : l’interaction enseignant-élèves est déterminante pour le développement intellectuel, par des processus d’influence involontaires."
+            },
+            {
+              "id": "EC13_C04_P03_05",
+              "intitule": "Brookover (1982), Cooper (1984) et Good (1987) ont identifié des facteurs qui conduisent les enseignants à avoir des attentes faibles : sexe, statut économique et social, type d’école et lieu (effet établissement), apparence, langage employé, manque d’organisation de l’élève."
+            },
+            {
+              "id": "EC13_C04_P03_06",
+              "intitule": "Parmi les facteurs d’attentes faibles figurent aussi l’immaturité (confondue avec les capacités d’apprentissage), l’effet de halo, la place de l’élève dans la classe, les commentaires négatifs et le placement dans un groupe qualifié de faible."
+            },
+            {
+              "id": "EC13_C04_P03_07",
+              "intitule": "L’effet de halo consiste à généraliser une caractéristique de l’apprenant pour en tirer des conclusions non fondées sur ses aptitudes ou son comportement."
+            },
+            {
+              "id": "EC13_C04_P03_08",
+              "intitule": "Certains enseignants interagissent avec les élèves pour lesquels ils ont des attentes faibles de façon à limiter leur développement : moins d’opportunités d’apprendre, moins de temps d’attente de la réponse, réponse donnée ou question reposée à un autre plutôt que des indices, critiques plus dures et félicitations plus rares (Brophy et Good ; Cooper et Good)."
+            },
+            {
+              "id": "EC13_C04_P03_09",
+              "intitule": "Ces enseignants accordent aussi moins d’attention à ces élèves, les placent plus loin, sont moins amicaux dans la gestuelle, posent des questions moins stimulantes, donnent des réponses moins longues et ne leur accordent pas le bénéfice du doute lors des évaluations."
+            },
+            {
+              "id": "EC13_C04_P03_10",
+              "intitule": "Dans le modèle conceptuel de l’effet Pygmalion, l’élève perçoit des attentes et des traitements différenciés de l’enseignant, ce qui influence son concept de soi et sa motivation, puis ses comportements et performances objectives."
+            }
+          ]
+        },
+        {
+          "titre": "4. Stress scolaire, coping et conséquences : troubles internalisés et externalisés",
+          "connaissances": [
+            {
+              "id": "EC13_C04_P04_01",
+              "intitule": "Les trois courants théoriques des conduites (environnemental, dispositionnel, interactionniste) se retrouvent dans les théories du stress."
+            },
+            {
+              "id": "EC13_C04_P04_02",
+              "intitule": "Le contexte scolaire peut mettre certains élèves en difficulté, et les attentes et attitudes des enseignants peuvent être sources de stress."
+            },
+            {
+              "id": "EC13_C04_P04_03",
+              "intitule": "Le contexte et les ressources personnelles provoquent des perceptions du stress et des réactions de coping différentes selon les individus ; les ressources personnelles varient selon les sources de stress qui fragilisent certains élèves."
+            },
+            {
+              "id": "EC13_C04_P04_04",
+              "intitule": "Face au stress scolaire, un coping inefficace expose l’élève à des conduites à risques externalisées (consommation de substances, agressivité et violences, jeux dangereux, troubles du comportement) ou internalisées (anxiété, dépression, isolement et repli sur soi, idées suicidaires)."
+            },
+            {
+              "id": "EC13_C04_P04_05",
+              "intitule": "L’école peut devenir un objet phobique, avec refus scolaire anxieux et absentéisme."
+            },
+            {
+              "id": "EC13_C04_P04_06",
+              "intitule": "L’échec scolaire peut précéder les troubles ; les signes cliniques sont le plus souvent subsyndromiques et peuvent évoluer en troubles avérés, d’où l’importance de la gestion du stress scolaire."
+            },
+            {
+              "id": "EC13_C04_P04_07",
+              "intitule": "Les perspectives de recherche concernent les stresseurs et réactions de coping propres aux élèves à besoins éducatifs particuliers, les comportements et cognitions des adultes en charge de ces élèves, et un modèle théorique intégratif et multifactoriel adapté à cette population."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC13_C05",
+      "titre": "Cours 5 — Psychopathologie de l’enfant et de l’adolescent : psychopathologie de l’adolescent et conduites à risques",
+      "source": "CM Psychopatho Ado 44.pdf",
+      "parties": [
+        {
+          "titre": "1. Adolescence et psychopathologie de l’adolescent : concepts généraux",
+          "connaissances": [
+            {
+              "id": "EC13_C05_P01_01",
+              "intitule": "Selon l’OMS, l’adolescence correspond à la progression entre l’apparition de la puberté et le développement des mécanismes mentaux adultes et d’une identité adulte."
+            },
+            {
+              "id": "EC13_C05_P01_02",
+              "intitule": "L’adolescence est considérée depuis la fin du XIXe siècle comme une étape de transition entre l’enfance et l’âge adulte ; les statistiques la définissent par 10-19 ans ou 15-24 ans, et les signes de son achèvement sont mal définis."
+            },
+            {
+              "id": "EC13_C05_P01_03",
+              "intitule": "La psychopathologie est la description, l’étude et la compréhension des fonctionnements désignés comme anormaux, qu’ils relèvent ou non d’une maladie mentale."
+            },
+            {
+              "id": "EC13_C05_P01_04",
+              "intitule": "Le pathologique se définit par ce qui met à mal la dynamique interne d’un sujet et altère son adaptation au monde de façon inquiétante pour lui ou pour les autres."
+            },
+            {
+              "id": "EC13_C05_P01_05",
+              "intitule": "La psychopathologie de l’adolescent étudie la maturation psychologique d’un sujet et ses manifestations pathologiques ; elle se caractérise par une symptomatologie variable avec l’âge, une comorbidité élevée et une place marginale dans les classifications internationales."
+            },
+            {
+              "id": "EC13_C05_P01_06",
+              "intitule": "Les troubles de l’enfant et de l’adolescent (mal-être, peur, tristesse, culpabilité, solitude, colère, idées de persécution, suicide) sont fréquents mais trop souvent banalisés, méconnus ou sous-estimés."
+            },
+            {
+              "id": "EC13_C05_P01_07",
+              "intitule": "En l’absence de traitement adéquat, l’évolution est souvent négative : persistance, aggravation, retentissement sur le développement, perte de capacités plus difficilement mobilisables à l’âge adulte, chronicisation."
+            },
+            {
+              "id": "EC13_C05_P01_08",
+              "intitule": "La prévention consiste à modifier les comportements pour limiter les risques : la prévention primaire réduit l’incidence (nouveaux cas), la secondaire réduit la prévalence et la durée d’évolution, la tertiaire évite rechutes et complications."
+            },
+            {
+              "id": "EC13_C05_P01_09",
+              "intitule": "Le concept de crise d’adolescence rassemble en une unité trompeuse les troubles psychopathologiques de l’adolescent, ramenés à l’expression de conflits maturatifs nécessaires au développement ; il oscille entre compréhension développementale et banalisation et doit être utilisé avec prudence."
+            },
+            {
+              "id": "EC13_C05_P01_10",
+              "intitule": "La scolarité est un contexte global (lieu de vie, rencontres avec des adultes, poursuite de buts personnels et sociaux) dont le résultat est déterminant pour l’avenir, le choix d’orientation intervenant en pleine adolescence."
+            }
+          ]
+        },
+        {
+          "titre": "2. Les troubles anxieux",
+          "connaissances": [
+            {
+              "id": "EC13_C05_P02_01",
+              "intitule": "Les troubles anxieux de l’enfant et de l’adolescent comprennent l’anxiété de séparation, la phobie spécifique, la phobie sociale, l’anxiété généralisée, le trouble panique, le TOC et l’état de stress post-traumatique (ESPT)."
+            },
+            {
+              "id": "EC13_C05_P02_02",
+              "intitule": "Les troubles anxieux touchent environ 10 % des enfants et adolescents et perturbent le fonctionnement social, familial et scolaire."
+            },
+            {
+              "id": "EC13_C05_P02_03",
+              "intitule": "Sans dépistage ni prise en charge, les troubles anxieux se poursuivent souvent à l’âge adulte, avec faible estime de soi, difficultés d’adaptation et forte utilisation des services de santé."
+            },
+            {
+              "id": "EC13_C05_P02_04",
+              "intitule": "L’anxiété est une réponse adaptative à une situation de danger externe ou interne ; les troubles anxieux sont une perturbation de l’évaluation et de la régulation de la réponse à ce danger, perturbant le fonctionnement global."
+            },
+            {
+              "id": "EC13_C05_P02_05",
+              "intitule": "Distinguer l’anxiété normale de l’anxiété pathologique est le grand dilemme de la pédopsychiatrie."
+            },
+            {
+              "id": "EC13_C05_P02_06",
+              "intitule": "L’anxiété de séparation et l’anxiété généralisée représentent la plupart des troubles anxieux ; l’anxiété généralisée et la phobie sociale sont plus fréquentes chez l’adolescent, l’anxiété de séparation chez l’enfant."
+            },
+            {
+              "id": "EC13_C05_P02_07",
+              "intitule": "Le tableau clinique de l’anxiété associe une anxiété excessive, irréaliste et inappropriée au stade de développement, des symptômes cognitifs (inquiétude, dramatisation), physiologiques (tachycardie, maux de tête, symptômes abdominaux) et moteurs (évitement, colère)."
+            },
+            {
+              "id": "EC13_C05_P02_08",
+              "intitule": "Les symptômes anxieux fluctuent dans le temps, déclenchés ou exacerbés par le stress (séparation, changements), et la comorbidité est élevée."
+            },
+            {
+              "id": "EC13_C05_P02_09",
+              "intitule": "Les conséquences de l’anxiété sont l’évitement de situations importantes pour le développement (école, amis, éloignement des parents), des plaintes somatiques, et un risque accru de dépression, de suicide, d’abus de substances et de perturbation du fonctionnement familial et social."
+            },
+            {
+              "id": "EC13_C05_P02_10",
+              "intitule": "Les troubles anxieux sont comorbides avec d’autres troubles anxieux (majorité des adolescents), avec les troubles de l’humeur (plus de 50 % des cas) et avec le TDAH (environ 20 % des cas)."
+            },
+            {
+              "id": "EC13_C05_P02_11",
+              "intitule": "Le modèle cognitivo-comportemental explique l’anxiété par des mécanismes d’apprentissage : un stimulus inconditionnel (événement négatif angoissant), des situations qui le rappellent (conditionnement pavlovien) et des conduites d’évitement."
+            }
+          ]
+        },
+        {
+          "titre": "3. La dépression et les symptômes dépressifs",
+          "connaissances": [
+            {
+              "id": "EC13_C05_P03_01",
+              "intitule": "La dépression de l’adolescent prend plusieurs formes : épisode dépressif majeur (EDM), dépressions mineures ou dysthymie, dépressions subcliniques et symptômes dépressifs."
+            },
+            {
+              "id": "EC13_C05_P03_02",
+              "intitule": "Chez l’adolescent, la dysthymie touche 2 à 8 % des sujets et l’EDM 4 à 5 % ; les symptômes dépressifs concernent 10 % des garçons et 24 % des filles (Chabrol et al., 2002)."
+            },
+            {
+              "id": "EC13_C05_P03_03",
+              "intitule": "Les symptômes dépressifs incluent humeur triste, irritabilité, diminution de l’intérêt ou du plaisir, sentiments d’infériorité, de honte ou de culpabilité, troubles du sommeil et de l’appétit."
+            },
+            {
+              "id": "EC13_C05_P03_04",
+              "intitule": "Les symptômes dépressifs incluent aussi agitation ou ralentissement psychomoteur, fatigue ou perte d’énergie, difficultés de concentration ou indécision et pensées suicidaires."
+            },
+            {
+              "id": "EC13_C05_P03_05",
+              "intitule": "Chez des adolescents scolarisés (Flament et al., 2001), l’EDM s’accompagne de 45 % d’idées suicidaires et 22 % de tentatives de suicide, la dysthymie de 43 % et 9 % : le risque de passage à l’acte est très important et la « question » peut être posée à l’adolescent."
+            },
+            {
+              "id": "EC13_C05_P03_06",
+              "intitule": "La dépression est comorbide avec les troubles anxieux (40 %), la boulimie (10 %), les troubles liés aux substances psychoactives (43 %) et des troubles des conduites (vols, exclusion scolaire, école buissonnière, mensonges pathologiques, vandalisme, cruauté envers les personnes)."
+            },
+            {
+              "id": "EC13_C05_P03_07",
+              "intitule": "Une dépression majeure dure 7 à 9 mois chez l’adolescent (contre 1 à 2 mois en population générale)."
+            },
+            {
+              "id": "EC13_C05_P03_08",
+              "intitule": "Les éléments prédictifs d’une durée prolongée sont un début précoce (avant 15 ans), l’altération du fonctionnement psychosocial, l’intensité des symptômes, les idées suicidaires et la comorbidité psychiatrique."
+            },
+            {
+              "id": "EC13_C05_P03_09",
+              "intitule": "Après une dépression majeure adolescente, les récidives à l’âge adulte surviennent dans 50 à 70 % des cas (récidives multiples dans 20 %), avec des troubles liés aux substances dans 35 % des cas."
+            },
+            {
+              "id": "EC13_C05_P03_10",
+              "intitule": "Une évolution bipolaire survient dans 20 % des dépressions majeures ; ses signes sont l’installation brutale, la grande sévérité de l’humeur triste, les auto-reproches, un ralentissement important et l’hypersomnie."
+            },
+            {
+              "id": "EC13_C05_P03_11",
+              "intitule": "Un an après, 24 % des garçons et 71 % des filles conservent une symptomatologie dépressive subclinique de même intensité ; ces symptômes ne peuvent plus être considérés comme l’expression d’un processus évolutif normal."
+            }
+          ]
+        },
+        {
+          "titre": "4. Les troubles des conduites alimentaires (TCA)",
+          "connaissances": [
+            {
+              "id": "EC13_C05_P04_01",
+              "intitule": "Les TCA comprennent l’anorexie mentale (type restrictif ou boulimique), la boulimie (avec vomissements provoqués ou sans comportements d’annulation) et des formes subcliniques."
+            },
+            {
+              "id": "EC13_C05_P04_02",
+              "intitule": "L’anorexie mentale se caractérise par le jeûne et la restriction alimentaire et une maigreur pathologique ; la boulimie par des crises d’hyperphagie compensées par des vomissements ou d’autres méthodes d’annulation, avec un poids souvent normal ou fluctuant."
+            },
+            {
+              "id": "EC13_C05_P04_03",
+              "intitule": "L’hyperphagie boulimique (Binge Eating Disorder) correspond à des crises d’hyperphagie non compensées, avec ou sans périodes de restriction, et souvent associée à l’obésité."
+            },
+            {
+              "id": "EC13_C05_P04_04",
+              "intitule": "L’anorexie touche 0,5 à 1 % des adolescentes, avec dix fois plus de filles que de garçons, un pic à 17-18 ans et 85 % des débuts entre 13 et 20 ans."
+            },
+            {
+              "id": "EC13_C05_P04_05",
+              "intitule": "L’anorexie est plus fréquente en zones urbaines et chez les jeunes filles du milieu de la mode ou de la danse, fréquemment associée à un syndrome dépressif majeur ; les tentatives de suicide y sont moins fréquentes dans les formes restrictives, en rapport avec l’impulsivité."
+            },
+            {
+              "id": "EC13_C05_P04_06",
+              "intitule": "La boulimie touche 1 à 3 % des adolescentes, avec un début plus tardif ; le poids est souvent normal, mais elle peut survenir après une obésité qui focalise l’attention sur les préoccupations esthétiques ou pondérales."
+            },
+            {
+              "id": "EC13_C05_P04_07",
+              "intitule": "Les formes subcliniques sont fréquentes : selon Casper et Offer (1990), deux tiers des adolescentes sont préoccupées par leur poids, avec des images de soi et du corps plus péjoratives et une humeur dépressive."
+            },
+            {
+              "id": "EC13_C05_P04_08",
+              "intitule": "Dans l’enquête française de Haute-Marne (3 500 élèves), 20 % des jeunes filles ont des conduites de restriction sans critères du DSM, 10 % une crise boulimique hebdomadaire, avec une prévalence de 1 % de boulimie et 0,1 % d’anorexie."
+            },
+            {
+              "id": "EC13_C05_P04_09",
+              "intitule": "Les TCA sont comorbides avec la dépression, les tentatives de suicide, les troubles anxieux, les actes auto-agressifs et la toxicomanie, avec un risque élevé de troubles de la santé mentale à l’âge adulte."
+            },
+            {
+              "id": "EC13_C05_P04_10",
+              "intitule": "Les perturbations alimentaires subcliniques concernent environ 20 % des adolescentes et jeunes femmes (athlètes, danseuses) et peuvent évoluer en TCA avérés ; le débat porte sur un continuum ou des natures différentes."
+            }
+          ]
+        },
+        {
+          "titre": "5. Les troubles du comportement",
+          "connaissances": [
+            {
+              "id": "EC13_C05_P05_01",
+              "intitule": "Les troubles du comportement (TC) sont un ensemble de conduites antisociales répétées et persistantes, caractérisées par la violation des droits fondamentaux des autres ou des normes et règles sociales généralement respectées par les jeunes du même âge."
+            },
+            {
+              "id": "EC13_C05_P05_02",
+              "intitule": "Les comportements antisociaux sont très fréquents à l’adolescence, surtout chez les garçons : un jeune sur cinq a affaire à la police ou à la justice, mais les TC répétés et persistants touchent 3 à 10 % des garçons et 1 à 7 % des filles."
+            },
+            {
+              "id": "EC13_C05_P05_03",
+              "intitule": "Les TC apparaissent rarement après 13-14 ans ; plus fréquents chez les garçons au début de l’adolescence, ils s’équilibrent ensuite entre sexes."
+            },
+            {
+              "id": "EC13_C05_P05_04",
+              "intitule": "Les conduites d’opposition sont des colères fréquentes, une opposition active aux demandes des adultes, la désobéissance et l’incivilité : l’adolescent teste les limites des adultes."
+            },
+            {
+              "id": "EC13_C05_P05_05",
+              "intitule": "Les conduites antisociales et délinquantes comprennent destruction de biens, vols, vente de drogue et agressions contre des personnes ou des animaux, de gravité légale variable (des bagarres aux délits)."
+            },
+            {
+              "id": "EC13_C05_P05_06",
+              "intitule": "L’impulsivité (mauvaise tolérance aux frustrations, absence d’anticipation des conséquences, besoin excessif de sensations) conduit à des activités dangereuses ou délinquantes."
+            },
+            {
+              "id": "EC13_C05_P05_07",
+              "intitule": "L’irritabilité se traduit par une susceptibilité aux critiques, un recours aux situations hostiles en cas de conflit et un rejet de la responsabilité sur autrui, avec perturbation des cognitions sociales."
+            },
+            {
+              "id": "EC13_C05_P05_08",
+              "intitule": "L’insensibilité et les traits psychopathiques (manque de remords, de culpabilité et d’empathie, affects pauvres) caractérisent une forme sévère de TC, avec sous-estimation des conséquences aversives et surestimation des conséquences positives."
+            },
+            {
+              "id": "EC13_C05_P05_09",
+              "intitule": "Les TC sont comorbides avec les troubles dépressifs et anxieux (20 %), le trouble bipolaire (20 %), le TDAH (25 %) et les troubles liés aux substances, dont l’effet de désinhibition favorise le passage à l’acte antisocial."
+            },
+            {
+              "id": "EC13_C05_P05_10",
+              "intitule": "Un tiers des TC évoluent vers une personnalité antisociale ou psychopathique, avec échecs scolaires, expulsions, difficultés légales, abus de substances, grossesse précoce, blessures et tentatives de suicide."
+            }
+          ]
+        },
+        {
+          "titre": "6. Conduites à risques et perception du risque",
+          "connaissances": [
+            {
+              "id": "EC13_C05_P06_01",
+              "intitule": "La perception du risque implique un seuil de risque préférentiel, une balance risque/bénéfice et une influence de l’âge."
+            },
+            {
+              "id": "EC13_C05_P06_02",
+              "intitule": "On se demande si la perception du risque précède la pratique d’activités dangereuses ou l’inverse ; les théories de la dissonance cognitive et du biais d’optimisme sont mobilisées."
+            },
+            {
+              "id": "EC13_C05_P06_03",
+              "intitule": "Les conduites à risques ont des fonctions et bénéfices secondaires : régulation émotionnelle, insertion dans un groupe de pairs et canalisation d’une tendance antisociale."
+            },
+            {
+              "id": "EC13_C05_P06_04",
+              "intitule": "L’adolescence est une période à risque pour les comportements à risques."
+            },
+            {
+              "id": "EC13_C05_P06_05",
+              "intitule": "L’étude du CREDOC (1999) distingue cinq profils d’adolescents : les « sans problèmes » (36 %), ceux « qui contrôlent » (30 %), les « mal dans leur peau » (17 %), les « hédonistes » (11 %) et les « déstabilisés » (6 %)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

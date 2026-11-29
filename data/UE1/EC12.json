@@ -1,0 +1,36 @@
+{
+  "id": "EC12",
+  "nom": "Langage écrit",
+  "cours": [
+    {
+      "id": "EC12_C01",
+      "titre": "Cours 1 — Introduction générale à la psychologie de la lecture",
+      "source": "BEP et lecture",
+      "parties": []
+    },
+    {
+      "id": "EC12_C02",
+      "titre": "Cours 2 — Identification des mots écrits",
+      "source": "apprentissage IME",
+      "parties": []
+    },
+    {
+      "id": "EC12_C03",
+      "titre": "Cours 3 — Dispositifs d'aide pour améliorer l'identification des mots écrits",
+      "source": "aide IME",
+      "parties": []
+    },
+    {
+      "id": "EC12_C04",
+      "titre": "Cours 4 — La dyslexie développementale",
+      "source": "dyslexie",
+      "parties": []
+    },
+    {
+      "id": "EC12_C05",
+      "titre": "Cours 5 — Compréhension de texte",
+      "source": "cours compréhension",
+      "parties": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <title>Mon suivi de master</title>
+  <link rel="stylesheet" href="./core/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">M</div>
+      <div><strong>Mon master</strong><span>Tableau de progression · 2026–2027</span></div>
+    </div>
+    <div class="top-actions">
+      <button id="exportProgress" class="button button-quiet" type="button">Exporter ma progression</button>
+      <label class="button button-primary file-button">Importer une progression
+        <input id="importProgress" type="file" accept=".json,application/json" hidden>
+      </label>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">ESPACE PERSONNEL</p>
+        <h1>Suivi des connaissances</h1>
+        <p class="intro-copy">Déplie les unités, parcours les cours et coche les connaissances que tu maîtrises.</p>
+      </div>
+      <div class="overall-card">
+        <span class="muted">Progression globale</span>
+        <div class="overall-line"><strong id="overallPercent">0 %</strong><span id="overallCount">0 / 0 connaissance</span></div>
+        <div class="progress-track"><div id="overallBar" class="progress-fill"></div></div>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Résumé">
+      <article class="summary-card"><span>Unités d’enseignement</span><strong id="ueCount">5</strong></article>
+      <article class="summary-card"><span>Éléments constitutifs</span><strong id="ecCount">8</strong></article>
+      <article class="summary-card"><span>Cours référencés</span><strong id="courseCount">5</strong></article>
+      <article class="summary-card"><span>Connaissances acquises</span><strong id="acquiredCount">0</strong></article>
+    </section>
+
+    <section class="content-heading">
+      <div><h2>Mon parcours</h2><p>Ouvre une UE, puis un EC et un cours pour afficher les parties.</p></div>
+      <div class="heading-actions">
+        <button id="expandAll" class="text-button" type="button">Tout déplier</button>
+        <button id="collapseAll" class="text-button" type="button">Tout replier</button>
+      </div>
+    </section>
+
+    <div id="notice" class="notice" role="status" aria-live="polite"></div>
+    <section id="curriculum" class="curriculum" aria-label="Arborescence du master">
+      <div class="loading">Chargement du référentiel…</div>
+    </section>
+
+    <footer class="footer-note">
+      <span class="status-dot"></span>
+      Ta progression est enregistrée dans ce navigateur. Les fichiers du référentiel restent inchangés.
+    </footer>
+  </main>
+
+  <template id="knowledgeTemplate">
+    <label class="knowledge-row">
+      <input type="checkbox">
+      <span class="knowledge-text"></span>
+    </label>
+  </template>
+  <script type="module" src="./core/app.js"></script>
+</body>
+</html>

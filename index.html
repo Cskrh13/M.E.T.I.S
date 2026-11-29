@@ -10,7 +10,7 @@
 <body>
   <header class="topbar">
     <div class="brand">
-      <div class="brand-mark">M</div>
+      <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" role="img"><path d="M4 12.2 16 6l12 6.2L16 18.4 4 12.2Z" fill="currentColor"/><path d="M9 15.1v6.2c4.2 3.2 9.8 3.2 14 0v-6.2l-7 3.6-7-3.6Z" fill="currentColor"/><path d="M28 12.5v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
       <div><strong>Mon master</strong><span>Tableau de progression · 2026–2027</span></div>
     </div>
     <div class="top-actions">
@@ -36,22 +36,53 @@
       </div>
     </section>
 
-    <section class="guide-card" aria-labelledby="guideTitle">
-      <div class="guide-heading">
-        <div><p class="eyebrow">MODE D’EMPLOI</p><h2 id="guideTitle">Comment suivre mon avancement ?</h2>
-          <p>Cette page sert à savoir où tu en es dans le master, pas à remplacer les cours.</p></div>
-        <span class="guide-tag">À lire avant la première utilisation</span>
+    <nav class="page-tabs" role="tablist" aria-label="Navigation principale">
+      <button class="page-tab" id="tabTracking" type="button" role="tab" aria-selected="true" aria-controls="trackingPanel">
+        <span class="tab-icon" aria-hidden="true">▦</span> Mon avancement
+      </button>
+      <button class="page-tab" id="tabGuide" type="button" role="tab" aria-selected="false" aria-controls="guidePanel" tabindex="-1">
+        <span class="tab-icon" aria-hidden="true">ⓘ</span> Comment utiliser le site ?
+      </button>
+    </nav>
+
+    <section id="guidePanel" class="guide-panel" role="tabpanel" aria-labelledby="tabGuide" hidden>
+      <div class="guide-welcome">
+        <div class="guide-logo" aria-hidden="true">✦</div>
+        <div><p class="eyebrow">PETIT GUIDE PRATIQUE</p><h2>Ton tableau de bord, en quelques étapes</h2>
+          <p>Ce site t’aide à visualiser ce que tu as déjà appris. Tu peux revenir ici à tout moment si tu as un doute.</p></div>
       </div>
-      <div class="guide-steps">
-        <article class="guide-step"><span class="guide-number">1</span><div><h3>Je repère où j’en suis</h3><p>Ouvre une UE, puis un EC, un cours et une partie. Les pourcentages indiquent la part des connaissances que tu as cochées comme acquises. La progression se recalcule automatiquement à chaque coche ou décoche.</p></div></article>
-        <article class="guide-step"><span class="guide-number">2</span><div><h3>Je coche uniquement ce que je maîtrise</h3><p>Une case cochée signifie que tu considères cette connaissance comme acquise. Les indicateurs de chaque partie, cours, EC, UE et du master donnent une vue d’ensemble de ton avancement.</p></div></article>
-        <article class="guide-step"><span class="guide-number">3</span><div><h3>Avant de partir : je télécharge ma progression</h3><p>Clique sur <strong>« Télécharger ma progression »</strong>. Un fichier <code>sauvegarde-master.json</code> est enregistré sur ton ordinateur. Conserve-le dans un endroit que tu retrouveras. C’est ta sauvegarde personnelle.</p></div></article>
-        <article class="guide-step"><span class="guide-number">4</span><div><h3>À la prochaine connexion : je recharge ma progression</h3><p>Clique sur <strong>« Charger ma progression »</strong> et sélectionne le fichier JSON sauvegardé précédemment. Tes connaissances acquises seront réaffichées et les pourcentages recalculés.</p></div></article>
-        <article class="guide-step guide-warning"><span class="guide-number">!</span><div><h3>Vider le buffer à la déconnexion</h3><p>Après avoir téléchargé ta sauvegarde, clique sur <strong>« Déconnexion / vider le buffer »</strong>. Cela efface les validations conservées dans ce navigateur. Lors de ta prochaine visite, recharge ton fichier JSON pour retrouver ton avancement. <strong>Sans sauvegarde téléchargée, le vidage du buffer entraîne la perte de la progression locale.</strong></p></div></article>
+      <div class="guide-grid">
+        <article class="guide-card guide-card-blue">
+          <div class="guide-card-head"><span class="guide-icon" aria-hidden="true">⌕</span><span class="guide-step-label">ÉTAPE 1</span></div>
+          <h3>Retrouve tes cours</h3>
+          <p>Dans <strong>Mon avancement</strong>, ouvre une UE, puis un EC, un cours et une partie. Tu accèdes ainsi à la liste des connaissances à travailler.</p>
+        </article>
+        <article class="guide-card guide-card-green">
+          <div class="guide-card-head"><span class="guide-icon" aria-hidden="true">✓</span><span class="guide-step-label">ÉTAPE 2</span></div>
+          <h3>Coche ce que tu maîtrises</h3>
+          <p>Coche une connaissance lorsque tu te sens capable de l'expliquer ou de la mobiliser. Les pourcentages se mettent à jour automatiquement à tous les niveaux.</p>
+        </article>
+        <article class="guide-card guide-card-violet">
+          <div class="guide-card-head"><span class="guide-icon" aria-hidden="true">↓</span><span class="guide-step-label">ÉTAPE 3 · AVANT DE QUITTER</span></div>
+          <h3>Télécharge ta sauvegarde</h3>
+          <p>Clique sur <strong>« Télécharger ma progression »</strong>. Le fichier <code>sauvegarde-master.json</code> contient tes cases cochées. Garde-le dans un dossier facile à retrouver.</p>
+        </article>
+        <article class="guide-card guide-card-amber">
+          <div class="guide-card-head"><span class="guide-icon" aria-hidden="true">↑</span><span class="guide-step-label">ÉTAPE 4 · À TON RETOUR</span></div>
+          <h3>Recharge ta progression</h3>
+          <p>Clique sur <strong>« Charger ma progression »</strong>, puis sélectionne ton fichier JSON. Tu retrouves tes validations et tes pourcentages.</p>
+        </article>
       </div>
-      <p class="guide-footnote"><strong>À retenir :</strong> le site ne transmet pas ta progression à un compte personnel. Elle est stockée dans le navigateur de l’appareil utilisé. Le fichier téléchargé est donc indispensable si tu changes d’ordinateur, de navigateur ou si tu vides le buffer.</p>
+      <aside class="guide-alert">
+        <div class="alert-icon" aria-hidden="true">!</div>
+        <div><h3>Avant de vider le buffer</h3>
+          <p>Télécharge d'abord ta sauvegarde, puis clique sur <strong>« Déconnexion / vider le buffer »</strong>. Cette action efface les cases cochées enregistrées dans ce navigateur. Sans fichier JSON, ta progression locale sera perdue.</p></div>
+      </aside>
+      <div class="guide-tip"><span aria-hidden="true">💡</span><p><strong>À retenir :</strong> ta progression est enregistrée dans le navigateur de l'appareil, pas sur un compte en ligne. Pour changer d'ordinateur ou de navigateur, télécharge ton fichier sur le premier appareil puis charge-le sur le second.</p></div>
+      <div class="guide-bottom"><span>Tu es prêt·e ?</span><button type="button" class="button button-primary" id="goToTracking">Voir mon avancement <span aria-hidden="true">→</span></button></div>
     </section>
 
+    <section id="trackingPanel" role="tabpanel" aria-labelledby="tabTracking">
     <section class="summary-grid" aria-label="Résumé">
       <article class="summary-card"><span>Unités d’enseignement</span><strong id="ueCount">5</strong></article>
       <article class="summary-card"><span>Éléments constitutifs</span><strong id="ecCount">8</strong></article>
@@ -76,6 +107,7 @@
       <span class="status-dot"></span>
       Les coches sont conservées dans le navigateur jusqu’au vidage du buffer. Pense à télécharger ta sauvegarde JSON. Le référentiel commun reste inchangé.
     </footer>
+    </section>
   </main>
 
   <template id="knowledgeTemplate">

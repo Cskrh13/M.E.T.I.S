@@ -1,5 +1,5 @@
 import { loadCurriculum } from "./data.js";
-import { getProgress, setKnowledgeStatus, getCourseOverrides, setCourseOverride, exportProgress, importProgress } from "./progression.js";
+import { getProgress, setKnowledgeStatus, exportProgress, importProgress } from "./progression.js";
 
 const curriculumEl = document.querySelector("#curriculum");
 const noticeEl = document.querySelector("#notice");
@@ -42,10 +42,7 @@ function render() {
             const courseItems=ecItems.filter(x=>x.course.id===course.id);
             return `<section class="course-card tree-node" data-node="course">
               <button class="course-toggle" type="button" aria-expanded="false"><span class="chevron">›</span><span class="node-main"><span class="node-title">${esc(course.titre)}</span><span class="node-subtitle">${(course.parties||[]).length} partie(s)</span></span>${progressMarkup(stats(courseItems))}</button>
-              <div class="course-content">${(course.parties||[]).length?(course.parties||[]).map(part=>`<div class="part-card"><h4 class="part-title">${esc(part.titre)}</h4>${knowledgeRows(part)}</div>`).join(""):`<div class="empty-state"><strong>Les parties de ce cours ne sont pas encore renseignées.</strong><br>Tu pourras importer ultérieurement le JSON généré par ton LLM.</div>`}
-                <label class="course-import small-button">Importer / mettre à jour ce cours
-                  <input type="file" accept=".json,application/json" data-import-course="${esc(ec.id)}" data-course-id="${esc(course.id)}" hidden>
-                </label>
+              <div class="course-content">${(course.parties||[]).length?(course.parties||[]).map(part=>`<div class="part-card"><h4 class="part-title">${esc(part.titre)}</h4>${knowledgeRows(part)}</div>`).join(""):`<div class="empty-state"><strong>Le contenu détaillé de ce cours n’est pas encore disponible.</strong></div>`}
               </div>
             </section>`;
           }).join("")||`<div class="empty-state">Aucun cours renseigné dans cet EC.</div>`}</div>
@@ -77,24 +74,7 @@ curriculumEl.addEventListener("change",async e=>{
     render();
     for(const node of curriculumEl.querySelectorAll(".tree-node")){const key=node.dataset.node+":"+node.querySelector(":scope > button .node-title")?.textContent;if(opened.includes(key)){node.classList.add("is-open");node.querySelector(":scope > button")?.setAttribute("aria-expanded","true");}}
   }
-  if(e.target.matches("[data-import-course]")){
-    const file=e.target.files?.[0]; if(!file)return;
-    try{
-      const payload=JSON.parse(await file.text());
-      const ue=curriculum.find(u=>(u.ecs||[]).some(ec=>ec.id===e.target.dataset.importCourse));
-      const ec=ue.ecs.find(x=>x.id===e.target.dataset.importCourse);
-      const course=payload.cours?.[0]||payload.cours||payload.course||payload;
-      if(!course.id)course.id=e.target.dataset.courseId;
-      if(!course.titre && !course.nom)throw new Error("Le JSON doit contenir un cours avec un titre.");
-      course.titre=course.titre||course.nom;
-      if(!Array.isArray(course.parties))throw new Error("Le cours doit contenir un tableau parties[].");
-      const idx=ec.cours.findIndex(c=>c.id===course.id);
-      if(idx>=0)ec.cours[idx]=course;else ec.cours.push(course);
-      await setCourseOverride(course.id,{...course,ecId:ec.id});
-      render();showNotice("Cours importé et enregistré. Les validations déjà enregistrées sont conservées lorsque les identifiants des connaissances sont identiques.");
-    }catch(err){showNotice("Import impossible : "+err.message);}
-    e.target.value="";
-  }
+
 });
 document.querySelector("#exportProgress").addEventListener("click",exportProgress);
 document.querySelector("#importProgress").addEventListener("change",async e=>{try{await importProgress(e.target.files[0]);render();showNotice("Progression restaurée.");}catch(err){showNotice("Import impossible : "+err.message);}e.target.value="";});
@@ -103,22 +83,6 @@ document.querySelector("#collapseAll").addEventListener("click",()=>{curriculumE
 
 try {
   curriculum = await loadCurriculum();
-  const overrides = getCourseOverrides();
-  // Restaurer les cours importés, y compris ceux ajoutés après la création
-  // du référentiel initial.
-  for (const ue of curriculum) {
-    for (const ec of ue.ecs || []) {
-      for (const [courseId, savedCourse] of Object.entries(overrides)) {
-        if (!savedCourse || (savedCourse.ecId && savedCourse.ecId !== ec.id)) continue;
-        const index = (ec.cours || []).findIndex(course => course.id === courseId);
-        if (index >= 0) {
-          ec.cours[index] = savedCourse;
-        } else if (savedCourse.ecId === ec.id) {
-          ec.cours.push(savedCourse);
-        }
-      }
-    }
-  }
   render();
 } catch (err) {
   console.error("Erreur de chargement du référentiel :", err);

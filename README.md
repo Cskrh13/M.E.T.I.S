@@ -12,30 +12,11 @@ Le site utilise `fetch()` pour lire les JSON : il doit être ouvert via GitHub P
 
 ## Organisation
 - `index.html` : tableau de bord.
-- `core/` : interface, chargement du référentiel et sauvegarde.
-- `data/UE*/EC*.json` : socle des cours et connaissances.
+- `core/` : interface, chargement du référentiel et sauvegarde de la progression.
+- `data/UE*/EC*.json` : référentiel commun des cours et connaissances.
 
-## Importer les parties d'un cours
-Dans l'EC12, ouvre un cours puis utilise « Importer / mettre à jour ce cours ».
-Le JSON importé peut être un objet `course` contenant `id`, `titre` et `parties`, ou un objet avec une propriété `cours`.
-Chaque connaissance doit avoir un identifiant stable `id` et un intitulé `intitule`.
+## Référentiel commun
+Les cours et connaissances sont lus depuis les fichiers JSON publiés sur GitHub Pages. L'interface ne propose aucune fonction pour importer ou modifier le contenu des cours. Seule la personne ayant les droits d'écriture sur le dépôt GitHub peut publier une nouvelle version du référentiel.
 
-Exemple minimal :
-```json
-{
-  "id": "EC12_C01",
-  "titre": "Cours 1 — Introduction générale à la psychologie de la lecture",
-  "parties": [
-    {
-      "id": "P01",
-      "titre": "Partie 1 — Exemple",
-      "connaissances": [
-        {"id": "EC12_C01_P01_K001", "intitule": "Connaître ..."}
-      ]
-    }
-  ]
-}
-```
-
-## Progression
-Les validations et les cours importés depuis l'interface sont conservés dans le `localStorage` du navigateur, séparément des fichiers JSON publiés. Utiliser les boutons d'export et d'import pour sauvegarder ou restaurer à la fois la progression et les cours importés. Pour retrouver les validations après une mise à jour des cours, conserver les mêmes identifiants de connaissances.
+## Progression personnelle
+Les connaissances cochées sont enregistrées dans le `localStorage` du navigateur. Chaque utilisateur dispose ainsi de sa propre progression, indépendante de celle des autres. Les boutons d'export et d'import permettent de sauvegarder ou restaurer uniquement cette progression personnelle.

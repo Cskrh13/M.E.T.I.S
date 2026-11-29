@@ -11,7 +11,7 @@
   <header class="topbar">
     <div class="brand">
       <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" role="img"><path d="M4 12.2 16 6l12 6.2L16 18.4 4 12.2Z" fill="currentColor"/><path d="M9 15.1v6.2c4.2 3.2 9.8 3.2 14 0v-6.2l-7 3.6-7-3.6Z" fill="currentColor"/><path d="M28 12.5v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
-      <div><strong>Mon master</strong><span>Tableau de progression · 2026–2027</span></div>
+      <div><strong>M.E.T.I.S.</strong><span>Tableau de suivi des connaissances · 2026–2027</span></div>
     </div>
     <div class="top-actions">
       <button id="exportProgress" class="button button-quiet" type="button">Télécharger ma progression</button>
@@ -26,7 +26,7 @@
     <section class="intro">
       <div>
         <p class="eyebrow">ESPACE PERSONNEL</p>
-        <h1>Suivi des connaissances</h1>
+        <h1>Mon parcours de master</h1>
         <p class="intro-copy">Déplie les unités, parcours les cours et coche les connaissances que tu maîtrises.</p>
       </div>
       <div class="overall-card">
@@ -103,12 +103,22 @@
       <div class="loading">Chargement du référentiel…</div>
     </section>
 
-    <footer class="footer-note">
+    <div class="footer-note">
       <span class="status-dot"></span>
       Les coches sont conservées dans le navigateur jusqu’au vidage du buffer. Pense à télécharger ta sauvegarde JSON. Le référentiel commun reste inchangé.
-    </footer>
+    </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>M.E.T.I.S. — Suivi de master</strong><span>Projet personnel et non institutionnel.</span></div>
+      <nav class="footer-links" aria-label="Liens du projet">
+        <a href="https://cskrh13.github.io/Synapses/" target="_blank" rel="noopener noreferrer">Synapses — Grand planificateur pédagogique</a>
+      </nav>
+      <div class="footer-credit">© 2026 Cskrh13 / Vincent</div>
+    </div>
+  </footer>
 
   <template id="knowledgeTemplate">
     <label class="knowledge-row">

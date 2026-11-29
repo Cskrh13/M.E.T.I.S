@@ -5,32 +5,1018 @@
     {
       "id": "EC12_C01",
       "titre": "Cours 1 — Introduction générale à la psychologie de la lecture",
-      "source": "BEP et lecture",
-      "parties": []
+      "source": "BEP et lecture (1).pdf",
+      "parties": [
+        {
+          "titre": "1. Définition et fonctionnement général de la lecture",
+          "connaissances": [
+            {
+              "id": "EC12_C01_P01_01",
+              "intitule": "La lecture fonctionnelle permet d’extraire du sens à partir d’un texte écrit."
+            },
+            {
+              "id": "EC12_C01_P01_02",
+              "intitule": "Le modèle simple de la lecture (SVR) distingue le décodage / identification des mots écrits et la compréhension orale."
+            },
+            {
+              "id": "EC12_C01_P01_03",
+              "intitule": "Dans le SVR, la lecture est représentée par l’interaction multiplicative entre décodage et compréhension (R = D × C)."
+            },
+            {
+              "id": "EC12_C01_P01_04",
+              "intitule": "Si l’une des deux composantes est nulle, le résultat en lecture est nul."
+            },
+            {
+              "id": "EC12_C01_P01_05",
+              "intitule": "L’identification des mots écrits établit des correspondances entre représentations orthographiques, phonologiques et sémantiques du lexique mental."
+            },
+            {
+              "id": "EC12_C01_P01_06",
+              "intitule": "La compréhension construit une représentation textuelle cohérente ou modèle de situation à partir de processus lexicaux, morphologiques et syntaxiques."
+            }
+          ]
+        },
+        {
+          "titre": "2. Difficultés de lecture et profils de lecteurs",
+          "connaissances": [
+            {
+              "id": "EC12_C01_P02_01",
+              "intitule": "Le SVR permet d’examiner les difficultés en distinguant les composantes d’identification des mots et de compréhension."
+            },
+            {
+              "id": "EC12_C01_P02_02",
+              "intitule": "Le support présente trois grands types de troubles de la lecture à partir du SVR, dont l’hyperlexie et les déficits touchant les composantes."
+            },
+            {
+              "id": "EC12_C01_P02_03",
+              "intitule": "Les profils de difficultés en compréhension peuvent associer bonnes ou faibles performances en identification et en compréhension."
+            },
+            {
+              "id": "EC12_C01_P02_04",
+              "intitule": "Les profils BI–FC, FI–BC et FI–FC montrent qu’il ne faut pas déduire le fonctionnement d’un lecteur à partir d’une seule performance."
+            },
+            {
+              "id": "EC12_C01_P02_05",
+              "intitule": "L’hypothèse d’efficience verbale de Perfetti relie les difficultés de compréhension écrite au niveau d’identification des mots."
+            },
+            {
+              "id": "EC12_C01_P02_06",
+              "intitule": "Une identification automatisée réduit le coût cognitif et libère des ressources pour la compréhension."
+            }
+          ]
+        },
+        {
+          "titre": "3. Automatisation des processus et stratégies de lecture",
+          "connaissances": [
+            {
+              "id": "EC12_C01_P03_01",
+              "intitule": "Lorsque les frontières entre les mots sont mal identifiées, le lecteur recourt davantage à une procédure analytique et séquentielle."
+            },
+            {
+              "id": "EC12_C01_P03_02",
+              "intitule": "La lecture analytique traite des unités réduites comme les graphèmes et les syllabes et mobilise davantage les processus contrôlés."
+            },
+            {
+              "id": "EC12_C01_P03_03",
+              "intitule": "La lecture experte mobilise plus directement la voie orthographique et traite des unités larges comme les mots."
+            },
+            {
+              "id": "EC12_C01_P03_04",
+              "intitule": "L’oralisation et la relecture peuvent soutenir l’accès phonologique et la construction du sens."
+            },
+            {
+              "id": "EC12_C01_P03_05",
+              "intitule": "La lecture experte devient davantage silencieuse, parallèle et moins coûteuse sur le plan cognitif."
+            },
+            {
+              "id": "EC12_C01_P03_06",
+              "intitule": "L’automatisation de l’identification des mots contribue à rendre disponibles les ressources attentionnelles et mnésiques pour comprendre."
+            }
+          ]
+        },
+        {
+          "titre": "4. Évaluer les besoins éducatifs particuliers en lecture",
+          "connaissances": [
+            {
+              "id": "EC12_C01_P04_01",
+              "intitule": "L’évaluation des difficultés doit analyser le comportement du lecteur et les procédures employées."
+            },
+            {
+              "id": "EC12_C01_P04_02",
+              "intitule": "L’approche quantitative prend en compte notamment la précision et la fluence."
+            },
+            {
+              "id": "EC12_C01_P04_03",
+              "intitule": "L’approche qualitative examine les démarches et les types d’erreurs pour éclairer les résultats."
+            },
+            {
+              "id": "EC12_C01_P04_04",
+              "intitule": "Une perspective intégrative évalue séparément les compétences cibles et les compétences fondatrices."
+            },
+            {
+              "id": "EC12_C01_P04_05",
+              "intitule": "Les épreuves varient selon les processus évalués et les conditions de passation : individuelle ou collective, papier-crayon ou informatisée."
+            },
+            {
+              "id": "EC12_C01_P04_06",
+              "intitule": "La lecture de mots isolés permet d’évaluer plus précisément l’efficience des procédures d’identification."
+            },
+            {
+              "id": "EC12_C01_P04_07",
+              "intitule": "La lecture de mots en contexte est plus écologique mais mobilise plusieurs processus liés à la compréhension."
+            },
+            {
+              "id": "EC12_C01_P04_08",
+              "intitule": "Lorsque des difficultés d’identification des mots sont repérées, la compréhension peut être évaluée à partir d’un texte présenté oralement."
+            },
+            {
+              "id": "EC12_C01_P04_09",
+              "intitule": "Le support présente des outils d’évaluation tels que BILO, Timé 2-3, Tinfolec, BLI, LUM, ANALEC, THaPho, Oura, BALE, EVALEC, ELFE, BELEC et Odedys."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "EC12_C02",
       "titre": "Cours 2 — Identification des mots écrits",
-      "source": "apprentissage IME",
-      "parties": []
+      "source": "appt IME.pdf",
+      "parties": [
+        {
+          "titre": "1. Les composantes de l’activité de lecture",
+          "connaissances": [
+            {
+              "id": "EC12_C02_P01_01",
+              "intitule": "La reconnaissance (REC ou IME) correspond aux processus de bas niveau qui établissent des correspondances orthographiques, phonologiques et sémantiques."
+            },
+            {
+              "id": "EC12_C02_P01_02",
+              "intitule": "La compréhension (COMP) mobilise des processus de haut niveau pour construire un modèle de situation cohérent."
+            },
+            {
+              "id": "EC12_C02_P01_03",
+              "intitule": "Le modèle SVR relie la reconnaissance des mots à la compréhension du langage oral."
+            },
+            {
+              "id": "EC12_C02_P01_04",
+              "intitule": "Le modèle SVR+ ajoute le vocabulaire comme composante intervenant dans le développement de la lecture."
+            },
+            {
+              "id": "EC12_C02_P01_05",
+              "intitule": "L’hypothèse d’efficience verbale indique qu’une reconnaissance peu efficace peut pénaliser la compréhension écrite."
+            },
+            {
+              "id": "EC12_C02_P01_06",
+              "intitule": "Les ressources mnésiques et attentionnelles sont limitées : l’automatisation de la reconnaissance aide à les libérer pour la compréhension."
+            },
+            {
+              "id": "EC12_C02_P01_07",
+              "intitule": "La qualité lexicale repose sur des représentations orthographiques, phonologiques et sémantiques suffisamment précises."
+            }
+          ]
+        },
+        {
+          "titre": "2. Voies de lecture et modèles développementaux",
+          "connaissances": [
+            {
+              "id": "EC12_C02_P02_01",
+              "intitule": "La voie phonologique est aussi appelée voie indirecte, décodage, procédure par assemblage ou voie sublexicale."
+            },
+            {
+              "id": "EC12_C02_P02_02",
+              "intitule": "La procédure par assemblage comprend la segmentation orthographique, les correspondances graphèmes-phonèmes, la fusion et la production orale."
+            },
+            {
+              "id": "EC12_C02_P02_03",
+              "intitule": "Un graphème est la plus petite unité graphique ; il peut être simple ou complexe."
+            },
+            {
+              "id": "EC12_C02_P02_04",
+              "intitule": "Un phonème est la plus petite unité orale permettant de distinguer des mots par une opposition phonémique."
+            },
+            {
+              "id": "EC12_C02_P02_05",
+              "intitule": "La voie orthographique est aussi appelée voie directe, procédure par adressage ou voie lexicale."
+            },
+            {
+              "id": "EC12_C02_P02_06",
+              "intitule": "La théorie du self-teaching de Share décrit le décodage comme un mécanisme d’auto-apprentissage qui favorise le stockage des représentations orthographiques."
+            },
+            {
+              "id": "EC12_C02_P02_07",
+              "intitule": "Le modèle en stades de Frith distingue les stades logographique, alphabétique et orthographique."
+            },
+            {
+              "id": "EC12_C02_P02_08",
+              "intitule": "Au stade logographique, la reconnaissance s’appuie sur des traits visuels globaux sans analyse systématique de l’identité et de l’ordre des lettres."
+            },
+            {
+              "id": "EC12_C02_P02_09",
+              "intitule": "Au stade alphabétique, l’enfant prend en compte les lettres, leur identité et leur ordre et utilise la médiation phonologique."
+            },
+            {
+              "id": "EC12_C02_P02_10",
+              "intitule": "Au stade orthographique, le mot est reconnu sans recours systématique à la médiation phonologique et les unités morphémiques sont prises en compte."
+            },
+            {
+              "id": "EC12_C02_P02_11",
+              "intitule": "Le modèle d’Ehri décrit quatre phases allant des indices visuels à l’utilisation d’unités plus larges."
+            },
+            {
+              "id": "EC12_C02_P02_12",
+              "intitule": "Le modèle DRC décrit des voies orthographique et phonologique qui peuvent être activées simultanément."
+            }
+          ]
+        },
+        {
+          "titre": "3. Modèles interactifs et fonctionnels",
+          "connaissances": [
+            {
+              "id": "EC12_C02_P03_01",
+              "intitule": "Les modèles développementaux décrivent des étapes mais expliquent peu les mécanismes de changement et l’hétérogénéité des parcours."
+            },
+            {
+              "id": "EC12_C02_P03_02",
+              "intitule": "Le modèle à double fondation de Seymour distingue des processeurs logographique et alphabétique qui fondent le développement orthographique."
+            },
+            {
+              "id": "EC12_C02_P03_03",
+              "intitule": "Le modèle de Seymour comprend cinq composants : processeur logographique, processeur alphabétique, conscience linguistique, processeur orthographique et processeur morphographique."
+            },
+            {
+              "id": "EC12_C02_P03_04",
+              "intitule": "Le processeur logographique reconnaît directement des mots ou parties de mots à partir d’indices visuo-orthographiques et phonologiques."
+            },
+            {
+              "id": "EC12_C02_P03_05",
+              "intitule": "Le processeur alphabétique traite les unités visuelles et phonologiques, notamment les lettres."
+            },
+            {
+              "id": "EC12_C02_P03_06",
+              "intitule": "La conscience linguistique met en relation les segments orthographiques et phonologiques."
+            },
+            {
+              "id": "EC12_C02_P03_07",
+              "intitule": "Le processeur orthographique code les caractéristiques spécifiques des mots, des structures simples vers les structures complexes."
+            },
+            {
+              "id": "EC12_C02_P03_08",
+              "intitule": "Le processeur morphographique prend appui sur le processeur orthographique et concerne la morphologie flexionnelle et dérivationnelle."
+            },
+            {
+              "id": "EC12_C02_P03_09",
+              "intitule": "Le modèle de Gombert distingue quatre processeurs : pictural, phonologique, sémantique et contextuel."
+            },
+            {
+              "id": "EC12_C02_P03_10",
+              "intitule": "Dans l’approche de Gombert, l’exposition et l’apprentissage implicite contribuent à extraire des régularités orthographiques, phonologiques et morphologiques."
+            },
+            {
+              "id": "EC12_C02_P03_11",
+              "intitule": "Les modèles interactifs décrivent l’interaction des connaissances et processus mobilisés dans l’identification des mots."
+            }
+          ]
+        },
+        {
+          "titre": "4. Modèles connexionnistes",
+          "connaissances": [
+            {
+              "id": "EC12_C02_P04_01",
+              "intitule": "Les modèles connexionnistes représentent les connaissances par des unités reliées par des connexions pondérées."
+            },
+            {
+              "id": "EC12_C02_P04_02",
+              "intitule": "L’activation se propage entre les niveaux de traitement et peut être renforcée ou inhibée."
+            },
+            {
+              "id": "EC12_C02_P04_03",
+              "intitule": "Le modèle de Seidenberg et McClelland décrit des représentations distribuées et l’extraction de régularités statistiques entre codes orthographiques, phonologiques et sémantiques."
+            },
+            {
+              "id": "EC12_C02_P04_04",
+              "intitule": "Dans le modèle de Seidenberg et McClelland, l’interaction entre les codes contribue à produire un patron d’activation stable correspondant au mot."
+            },
+            {
+              "id": "EC12_C02_P04_05",
+              "intitule": "Le modèle CDP+ combine une architecture à deux voies et une sensibilité aux régularités statistiques des relations orthographe-phonologie."
+            },
+            {
+              "id": "EC12_C02_P04_06",
+              "intitule": "Le modèle CDP+ prend en compte les composantes sous-lexicale et lexicale et vise notamment à expliquer la lecture à voix haute."
+            }
+          ]
+        },
+        {
+          "titre": "5. Prédicteurs de la réussite en identification des mots écrits",
+          "connaissances": [
+            {
+              "id": "EC12_C02_P05_01",
+              "intitule": "Les études de prédiction examinent les relations entre compétences précoces et réussite ultérieure en identification des mots."
+            },
+            {
+              "id": "EC12_C02_P05_02",
+              "intitule": "La méta-analyse de Scarborough présentée dans le cours place la connaissance des lettres et l’analyse phonologique parmi les prédicteurs les plus forts."
+            },
+            {
+              "id": "EC12_C02_P05_03",
+              "intitule": "Les prédicteurs présentés comprennent la connaissance des lettres, l’analyse phonologique, le vocabulaire réceptif, la mémoire verbale, la mémoire visuelle, le QI non verbal et la compréhension orale."
+            },
+            {
+              "id": "EC12_C02_P05_04",
+              "intitule": "La conscience phonémique est la capacité à manipuler intentionnellement les unités de parole."
+            },
+            {
+              "id": "EC12_C02_P05_05",
+              "intitule": "Le pouvoir prédictif des unités phonémiques est présenté comme supérieur à celui des unités syllabiques pour l’identification des mots."
+            },
+            {
+              "id": "EC12_C02_P05_06",
+              "intitule": "La segmentation phonologique est présentée comme plus prédictive que la fusion."
+            },
+            {
+              "id": "EC12_C02_P05_07",
+              "intitule": "La connaissance des lettres comprend leur nom, leur son et leur forme."
+            },
+            {
+              "id": "EC12_C02_P05_08",
+              "intitule": "La connaissance du nom des lettres peut contribuer à l’apprentissage du son correspondant et au développement des connexions lettres-sons."
+            },
+            {
+              "id": "EC12_C02_P05_09",
+              "intitule": "La dénomination rapide (RAN) est présentée comme un prédicteur de la fluence en lecture."
+            },
+            {
+              "id": "EC12_C02_P05_10",
+              "intitule": "Les compétences précoces peuvent être entraînées dans une perspective de prévention ou de remédiation."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "EC12_C03",
       "titre": "Cours 3 — Dispositifs d'aide pour améliorer l'identification des mots écrits",
-      "source": "aide IME",
-      "parties": []
+      "source": "Aide IME.pdf",
+      "parties": [
+        {
+          "titre": "1. Fondements théoriques des aides à l’apprentissage de la lecture",
+          "connaissances": [
+            {
+              "id": "EC12_C03_P01_01",
+              "intitule": "Les études corrélationnelles identifient comme prédicteurs de la réussite en lecture les habiletés phonologiques, la connaissance des lettres et la dénomination rapide."
+            },
+            {
+              "id": "EC12_C03_P01_02",
+              "intitule": "La connaissance des lettres comprend l’identité de leur forme visuelle, leur nom et leur son."
+            },
+            {
+              "id": "EC12_C03_P01_03",
+              "intitule": "Le principe alphabétique consiste à comprendre les correspondances conventionnelles entre graphèmes et phonèmes."
+            },
+            {
+              "id": "EC12_C03_P01_04",
+              "intitule": "La conscience phonologique renvoie à la représentation explicite des composantes du langage oral et à leur manipulation intentionnelle."
+            },
+            {
+              "id": "EC12_C03_P01_05",
+              "intitule": "Les habiletés métaphonologiques permettent de segmenter et d’analyser le langage oral en unités de taille décroissante : rimes, syllabes et phonèmes."
+            },
+            {
+              "id": "EC12_C03_P01_06",
+              "intitule": "Le cours distingue les habiletés métarimiques, métasyllabiques et métaphonémiques."
+            },
+            {
+              "id": "EC12_C03_P01_07",
+              "intitule": "Le nom et le son des lettres interagissent avec la conscience phonologique dans la compréhension du principe alphabétique et la lecture par médiation phonologique."
+            }
+          ]
+        },
+        {
+          "titre": "2. Types d’entraînements et principes de comparaison",
+          "connaissances": [
+            {
+              "id": "EC12_C03_P02_01",
+              "intitule": "Les entraînements peuvent relever de la prévention, de la remédiation ou de la rééducation."
+            },
+            {
+              "id": "EC12_C03_P02_02",
+              "intitule": "Les entraînements varient selon la taille des unités travaillées : lettre ou graphème, syllabe ou morphème."
+            },
+            {
+              "id": "EC12_C03_P02_03",
+              "intitule": "Les compétences entraînées peuvent être les habiletés phonologiques, la connaissance des lettres ou les deux."
+            },
+            {
+              "id": "EC12_C03_P02_04",
+              "intitule": "Les effets peuvent être évalués sur les connaissances précoces, la lecture, l’écriture ou le geste graphique."
+            },
+            {
+              "id": "EC12_C03_P02_05",
+              "intitule": "Les supports peuvent être papier-crayon ou informatisés et les exercices constituent une dimension importante du dispositif."
+            },
+            {
+              "id": "EC12_C03_P02_06",
+              "intitule": "Le paradigme classique présenté comprend un pré-test, une phase d’entraînement et un post-test."
+            },
+            {
+              "id": "EC12_C03_P02_07",
+              "intitule": "Les entraînements phonologiques peuvent travailler l’analyse, la synthèse ou les deux types d’habiletés."
+            },
+            {
+              "id": "EC12_C03_P02_08",
+              "intitule": "Le cours rapporte que les effets sont plus importants lorsque les habiletés d’analyse et de synthèse sont entraînées conjointement."
+            }
+          ]
+        },
+        {
+          "titre": "3. Entraînements phonologiques et grapho-phonologiques",
+          "connaissances": [
+            {
+              "id": "EC12_C03_P03_01",
+              "intitule": "Un entraînement intensif en conscience phonologique est comparé dans le cours à des entraînements centrés sur les connaissances alphabétiques et à la pratique ordinaire de la lecture."
+            },
+            {
+              "id": "EC12_C03_P03_02",
+              "intitule": "Les entraînements phonologiques peuvent inclure appariement, identification de rimes, isolation, segmentation, comptage, fusion et substitution."
+            },
+            {
+              "id": "EC12_C03_P03_03",
+              "intitule": "L’ajout de la connaissance des lettres à l’entraînement phonologique permet de travailler les correspondances écrit-oral."
+            },
+            {
+              "id": "EC12_C03_P03_04",
+              "intitule": "L’exploration audio-visuelle des lettres mobilise deux modalités sensorielles et favorise les représentations grapho-phonémiques."
+            },
+            {
+              "id": "EC12_C03_P03_05",
+              "intitule": "Le cours présente des entraînements informatisés grapho-syllabiques et grapho-phonémiques auprès d’enfants faibles lecteurs de 7 à 8 ans."
+            },
+            {
+              "id": "EC12_C03_P03_06",
+              "intitule": "Dans les études présentées, la syllabe est choisie comme unité d’entraînement parce qu’elle est utilisée par les lecteurs débutants."
+            },
+            {
+              "id": "EC12_C03_P03_07",
+              "intitule": "Les supports Chassymo et Oppositions phonologiques sont cités parmi les logiciels d’entraînement."
+            },
+            {
+              "id": "EC12_C03_P03_08",
+              "intitule": "Le cours rapporte un effet prometteur de l’entraînement grapho-syllabique sur l’apprentissage de la lecture et la compréhension."
+            }
+          ]
+        },
+        {
+          "titre": "4. Entraînements multisensoriels : exploration haptique",
+          "connaissances": [
+            {
+              "id": "EC12_C03_P04_01",
+              "intitule": "Les entraînements multisensoriels étudiés associent différentes modalités d’exploration des lettres."
+            },
+            {
+              "id": "EC12_C03_P04_02",
+              "intitule": "Le cours compare notamment des entraînements visuo-haptiques (HVAM) et audio-visuels (VAM)."
+            },
+            {
+              "id": "EC12_C03_P04_03",
+              "intitule": "L’ajout d’une exploration haptique peut amplifier les effets d’un entraînement audio-visuel sur les capacités de lecture."
+            },
+            {
+              "id": "EC12_C03_P04_04",
+              "intitule": "Les études présentées examinent l’effet de l’exploration haptique sur l’identification des lettres et sur la lecture."
+            },
+            {
+              "id": "EC12_C03_P04_05",
+              "intitule": "Le cours rapporte des travaux sur l’exploration haptique en lien avec la qualité et la fluence de l’écriture."
+            },
+            {
+              "id": "EC12_C03_P04_06",
+              "intitule": "La conclusion du cours indique que l’action motrice et haptique peut faciliter l’intégration et l’activation des connaissances alphabétiques."
+            }
+          ]
+        },
+        {
+          "titre": "5. Entraînements multisensoriels : exploration graphomotrice",
+          "connaissances": [
+            {
+              "id": "EC12_C03_P05_01",
+              "intitule": "Les entraînements graphomoteurs portent sur la connaissance des lettres, leur écriture, la qualité et la fluence du geste."
+            },
+            {
+              "id": "EC12_C03_P05_02",
+              "intitule": "Le cours compare l’apprentissage moteur par copie au clavier et par écriture manuscrite."
+            },
+            {
+              "id": "EC12_C03_P05_03",
+              "intitule": "Les résultats présentés indiquent un effet positif de l’écriture manuscrite sur la reconnaissance de lettres chez les enfants de 5 ans, sans différence observée chez les 3 et 4 ans dans l’étude citée."
+            },
+            {
+              "id": "EC12_C03_P05_04",
+              "intitule": "Le cours compare des entraînements visuels, moteurs et visuo-moteurs pour l’écriture des lettres."
+            },
+            {
+              "id": "EC12_C03_P05_05",
+              "intitule": "L’entraînement visuel favorise l’apprentissage de la forme et des trajectoires des lettres."
+            },
+            {
+              "id": "EC12_C03_P05_06",
+              "intitule": "L’entraînement moteur favorise l’exécution des mouvements et la fluence."
+            },
+            {
+              "id": "EC12_C03_P05_07",
+              "intitule": "L’entraînement visuo-moteur est présenté comme le plus efficace dans l’étude citée sur l’écriture des lettres cursives."
+            },
+            {
+              "id": "EC12_C03_P05_08",
+              "intitule": "Les études présentées examinent aussi les effets d’entraînements multisensoriels sur l’écriture et la lecture de pseudo-mots."
+            },
+            {
+              "id": "EC12_C03_P05_09",
+              "intitule": "La conclusion générale rapporte un effet positif des entraînements multisensoriels sur l’acquisition du principe alphabétique, la lecture et l’écriture."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "EC12_C04",
       "titre": "Cours 4 — La dyslexie développementale",
-      "source": "dyslexie",
-      "parties": []
+      "source": "Dyslexie.pdf",
+      "parties": [
+        {
+          "titre": "1. Développement, apprentissage et troubles spécifiques",
+          "connaissances": [
+            {
+              "id": "EC12_C04_P01_01",
+              "intitule": "L’étude du développement consiste à décrire le passage d’un état initial à un état stable en tenant compte d’états intermédiaires."
+            },
+            {
+              "id": "EC12_C04_P01_02",
+              "intitule": "Les processus de changement ne sont pas directement observables ; ils sont inférés à partir de l’évolution des états observables."
+            },
+            {
+              "id": "EC12_C04_P01_03",
+              "intitule": "Le développement peut être associé à des causes internes comme la maturation cérébrale."
+            },
+            {
+              "id": "EC12_C04_P01_04",
+              "intitule": "L’apprentissage peut dépendre de facteurs internes et externes, notamment l’apprentissage formel et l’imitation."
+            },
+            {
+              "id": "EC12_C04_P01_05",
+              "intitule": "Le support indique une prévalence de la dyslexie comprise entre 1,5 et 8 % et rapporte des associations possibles avec d’autres troubles."
+            },
+            {
+              "id": "EC12_C04_P01_06",
+              "intitule": "Le cours distingue les faibles lecteurs ou retards simples des enfants présentant une dyslexie développementale."
+            }
+          ]
+        },
+        {
+          "titre": "2. Faibles lecteurs et dyslexie développementale",
+          "connaissances": [
+            {
+              "id": "EC12_C04_P02_01",
+              "intitule": "Les difficultés des faibles lecteurs ou retards simples persistent moins dans le temps selon le cours."
+            },
+            {
+              "id": "EC12_C04_P02_02",
+              "intitule": "Les causes des retards simples sont présentées comme multifactorielles et principalement environnementales."
+            },
+            {
+              "id": "EC12_C04_P02_03",
+              "intitule": "Les difficultés peuvent être associées à des troubles attentionnels, à d’autres troubles des apprentissages ou à des facteurs non spécifiques."
+            },
+            {
+              "id": "EC12_C04_P02_04",
+              "intitule": "Le cours distingue la dyslexie développementale de l’alexie, qui correspond à une difficulté acquise."
+            },
+            {
+              "id": "EC12_C04_P02_05",
+              "intitule": "Le support aborde les critères diagnostiques de la dyslexie développementale et la question de l’exclusion d’un déficit sensoriel."
+            },
+            {
+              "id": "EC12_C04_P02_06",
+              "intitule": "Le cours présente la dyslexie développementale comme un dysfonctionnement qui ne suppose pas nécessairement une lésion neurologique."
+            },
+            {
+              "id": "EC12_C04_P02_07",
+              "intitule": "Les arguments évoqués comprennent les mécanismes compensatoires, les formes familiales et les études de cohortes de jumeaux."
+            }
+          ]
+        },
+        {
+          "titre": "3. Variabilité des troubles dyslexiques et voies de lecture",
+          "connaissances": [
+            {
+              "id": "EC12_C04_P03_01",
+              "intitule": "Le modèle à double voie de lecture sert à rendre compte de différents profils de dyslexie."
+            },
+            {
+              "id": "EC12_C04_P03_02",
+              "intitule": "La voie d’assemblage correspond à la procédure phonologique et la voie d’adressage à la procédure lexicale ou orthographique."
+            },
+            {
+              "id": "EC12_C04_P03_03",
+              "intitule": "La dyslexie phonologique se caractérise notamment par des difficultés de lecture de non-mots et de pseudo-mots."
+            },
+            {
+              "id": "EC12_C04_P03_04",
+              "intitule": "Dans la dyslexie phonologique, la lecture de mots peut être relativement préservée, avec une lecture lente et hachée et des erreurs de lexicalisation ou de déformation."
+            },
+            {
+              "id": "EC12_C04_P03_05",
+              "intitule": "Le profil cognitif de la dyslexie phonologique comprend un trouble de la conscience phonologique et parfois de la mémoire à court terme verbale."
+            },
+            {
+              "id": "EC12_C04_P03_06",
+              "intitule": "La dyslexie de surface se caractérise par des difficultés de lecture des mots irréguliers et des capacités préservées en lecture de pseudo-mots."
+            },
+            {
+              "id": "EC12_C04_P03_07",
+              "intitule": "Les erreurs de dyslexie de surface peuvent être phonologiquement plausibles, des régularisations, des erreurs visuelles ou des confusions d’homophones."
+            },
+            {
+              "id": "EC12_C04_P03_08",
+              "intitule": "La dyslexie de surface est associée à une perturbation de la voie d’adressage et à une sur-utilisation de la voie d’assemblage."
+            },
+            {
+              "id": "EC12_C04_P03_09",
+              "intitule": "La dyslexie mixte associe des performances faibles dans différents types de mots et un déficit des deux voies de lecture."
+            },
+            {
+              "id": "EC12_C04_P03_10",
+              "intitule": "L’analyse des types d’erreurs renseigne sur le profil cognitif et les remédiations à envisager."
+            }
+          ]
+        },
+        {
+          "titre": "4. Théories explicatives cognitives",
+          "connaissances": [
+            {
+              "id": "EC12_C04_P04_01",
+              "intitule": "La théorie phonologique associe la dyslexie à des difficultés de conscience phonologique, de mémoire à court terme verbale et de dénomination rapide."
+            },
+            {
+              "id": "EC12_C04_P04_02",
+              "intitule": "Le cours présente des arguments longitudinaux, comportementaux et neurobiologiques en faveur d’un déficit phonologique."
+            },
+            {
+              "id": "EC12_C04_P04_03",
+              "intitule": "Le support décrit des difficultés de catégorisation phonémique et des représentations phonologiques de qualité atypique chez certains dyslexiques."
+            },
+            {
+              "id": "EC12_C04_P04_04",
+              "intitule": "La théorie de l’empan visuo-attentionnel examine la capacité à traiter simultanément plusieurs éléments visuels."
+            },
+            {
+              "id": "EC12_C04_P04_05",
+              "intitule": "Le cours rapporte des résultats en faveur d’une atteinte sélective de l’empan visuo-attentionnel dans certaines études."
+            },
+            {
+              "id": "EC12_C04_P04_06",
+              "intitule": "Le support souligne que la relation causale entre trouble visuo-attentionnel et dyslexie n’est pas établie."
+            },
+            {
+              "id": "EC12_C04_P04_07",
+              "intitule": "La théorie du trouble du traitement temporel ou de la perception auditive porte sur le traitement des sons brefs et des transitions rapides."
+            },
+            {
+              "id": "EC12_C04_P04_08",
+              "intitule": "Selon l’hypothèse présentée, un traitement temporel auditif atypique pourrait affecter la perception du voisement et les connexions entre écrit et oral."
+            }
+          ]
+        },
+        {
+          "titre": "5. Théories explicatives neurobiologiques et conclusion",
+          "connaissances": [
+            {
+              "id": "EC12_C04_P05_01",
+              "intitule": "La théorie magnocellulaire visuelle examine notamment le contrôle oculomoteur, la sensibilité au mouvement et le traitement des contrastes."
+            },
+            {
+              "id": "EC12_C04_P05_02",
+              "intitule": "Le cours présente des limites à la théorie magnocellulaire visuelle, notamment l’absence de consensus et le faible nombre de sujets concernés."
+            },
+            {
+              "id": "EC12_C04_P05_03",
+              "intitule": "L’hypothèse magnocellulaire amodale étend le dysfonctionnement à plusieurs modalités sensorielles."
+            },
+            {
+              "id": "EC12_C04_P05_04",
+              "intitule": "La théorie cérébelleuse associe le cervelet à l’automatisation, à la coordination sensori-motrice et à l’intégration intersensorielle."
+            },
+            {
+              "id": "EC12_C04_P05_05",
+              "intitule": "Les arguments présentés pour la théorie cérébelleuse comprennent des données anatomiques, des résultats d’imagerie, des difficultés d’équilibre et des liens avec les performances en lecture."
+            },
+            {
+              "id": "EC12_C04_P05_06",
+              "intitule": "Le cours souligne les limites de la théorie cérébelleuse, notamment l’absence de consensus et l’instabilité du déficit dans le temps."
+            },
+            {
+              "id": "EC12_C04_P05_07",
+              "intitule": "La conclusion présente un modèle intégratif associant des données phonologiques, neurobiologiques et génétiques."
+            },
+            {
+              "id": "EC12_C04_P05_08",
+              "intitule": "Le modèle intégratif évoqué relie des anomalies de migration neuronale dans les aires périsylviennes gauches à l’hypothèse d’un déficit phonologique spécifique."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "EC12_C05",
       "titre": "Cours 5 — Compréhension de texte",
-      "source": "cours compréhension",
-      "parties": []
+      "source": "Cours compréhension.pdf",
+      "parties": [
+        {
+          "titre": "1. Définition de la lecture et relations entre reconnaissance et compréhension",
+          "connaissances": [
+            {
+              "id": "EC12_C05_P01_01",
+              "intitule": "L’activité de lecture comprend la reconnaissance des mots (REC ou IME) et la compréhension (COMP)."
+            },
+            {
+              "id": "EC12_C05_P01_02",
+              "intitule": "La reconnaissance établit des correspondances entre représentations orthographiques, phonologiques et sémantiques dans le lexique mental."
+            },
+            {
+              "id": "EC12_C05_P01_03",
+              "intitule": "La compréhension construit une représentation textuelle cohérente ou modèle de situation à partir d’indices lexicaux, sémantiques, morphologiques et syntaxiques."
+            },
+            {
+              "id": "EC12_C05_P01_04",
+              "intitule": "Le modèle SVR décrit la lecture comme l’interaction entre reconnaissance des mots et compréhension orale."
+            },
+            {
+              "id": "EC12_C05_P01_05",
+              "intitule": "L’hypothèse d’efficience verbale présente la reconnaissance automatisée comme une condition importante pour libérer des ressources cognitives pour la compréhension."
+            },
+            {
+              "id": "EC12_C05_P01_06",
+              "intitule": "Un décodage coûteux peut désactiver les traces mnésiques des informations textuelles."
+            },
+            {
+              "id": "EC12_C05_P01_07",
+              "intitule": "Un accès inefficace au lexique mental peut conduire à des représentations lexicales de faible qualité."
+            },
+            {
+              "id": "EC12_C05_P01_08",
+              "intitule": "Les relations entre reconnaissance et compréhension évoluent avec l’âge et l’automatisation du décodage."
+            },
+            {
+              "id": "EC12_C05_P01_09",
+              "intitule": "Les deux composantes ont des trajectoires développementales simultanées mais différentes et reposent sur des prédicteurs spécifiques."
+            }
+          ]
+        },
+        {
+          "titre": "2. Modèles de première génération : représentation du texte",
+          "connaissances": [
+            {
+              "id": "EC12_C05_P02_01",
+              "intitule": "Les modèles de première génération décrivent le résultat de la compréhension et la représentation finale du texte en mémoire."
+            },
+            {
+              "id": "EC12_C05_P02_02",
+              "intitule": "Le modèle classique de van Dijk et Kintsch distingue la surface du texte, la base du texte et le modèle de situation."
+            },
+            {
+              "id": "EC12_C05_P02_03",
+              "intitule": "La surface du texte correspond au niveau élémentaire de compréhension des mots et de la syntaxe."
+            },
+            {
+              "id": "EC12_C05_P02_04",
+              "intitule": "La base du texte est une représentation sémantique organisée en microstructure locale et macrostructure globale."
+            },
+            {
+              "id": "EC12_C05_P02_05",
+              "intitule": "La microstructure résulte du traitement linéaire des propositions phrase par phrase."
+            },
+            {
+              "id": "EC12_C05_P02_06",
+              "intitule": "Une proposition est composée d’un prédicat et d’arguments."
+            },
+            {
+              "id": "EC12_C05_P02_07",
+              "intitule": "Les microprocessus relient les propositions et peuvent mobiliser les connaissances en mémoire à long terme ou des inférences."
+            },
+            {
+              "id": "EC12_C05_P02_08",
+              "intitule": "La macrostructure hiérarchise les propositions et applique les règles de suppression, construction et généralisation."
+            },
+            {
+              "id": "EC12_C05_P02_09",
+              "intitule": "Les limites de la mémoire de travail conduisent à sélectionner les propositions importantes et récentes."
+            },
+            {
+              "id": "EC12_C05_P02_10",
+              "intitule": "Le modèle de situation représente les événements, actions, individus et la situation générale évoqués par le texte en intégrant les connaissances antérieures du lecteur."
+            }
+          ]
+        },
+        {
+          "titre": "3. Modèles de deuxième génération : construction et intégration",
+          "connaissances": [
+            {
+              "id": "EC12_C05_P03_01",
+              "intitule": "Les modèles de deuxième génération s’intéressent aux processus qui permettent de construire la représentation du texte pendant la lecture."
+            },
+            {
+              "id": "EC12_C05_P03_02",
+              "intitule": "Le modèle de construction-intégration de Kintsch représente le texte en mémoire comme un réseau de propositions interconnectées."
+            },
+            {
+              "id": "EC12_C05_P03_03",
+              "intitule": "Le modèle de Kintsch alterne des phases cycliques de construction et d’intégration."
+            },
+            {
+              "id": "EC12_C05_P03_04",
+              "intitule": "La construction comprend l’activation des concepts, la création de propositions et l’établissement d’un graphe de cohérence."
+            },
+            {
+              "id": "EC12_C05_P03_05",
+              "intitule": "L’intégration élabore une macrostructure provisoire puis un modèle de situation."
+            },
+            {
+              "id": "EC12_C05_P03_06",
+              "intitule": "L’activation renforce les nœuds pertinents et l’inhibition supprime les éléments moins pertinents ou contradictoires."
+            },
+            {
+              "id": "EC12_C05_P03_07",
+              "intitule": "Les inférences passerelles relient localement des propositions successives."
+            },
+            {
+              "id": "EC12_C05_P03_08",
+              "intitule": "Les inférences macrostructurelles contribuent à la cohérence globale du texte."
+            },
+            {
+              "id": "EC12_C05_P03_09",
+              "intitule": "Le modèle de Gernsbacher distingue la construction des fondations, l’appariement et le changement de structure."
+            },
+            {
+              "id": "EC12_C05_P03_10",
+              "intitule": "L’appariement peut s’appuyer sur la cohérence référentielle, temporelle, spatiale, causale et structurale."
+            },
+            {
+              "id": "EC12_C05_P03_11",
+              "intitule": "Les mécanismes de renforcement et de suppression régulent les processus de construction, d’appariement et de changement."
+            },
+            {
+              "id": "EC12_C05_P03_12",
+              "intitule": "Le modèle d’indexage d’événements de Zwaan, Langston et Graesser relie les événements selon des dimensions causale, temporelle, spatiale, intentionnelle et liées aux protagonistes."
+            },
+            {
+              "id": "EC12_C05_P03_13",
+              "intitule": "Le modèle d’indexage distingue modèle actuel, modèle intégré et modèle complet ainsi que des processus de construction, mise à jour, récupération et mise au premier plan."
+            }
+          ]
+        },
+        {
+          "titre": "4. Modèles de troisième génération : modèle paysage",
+          "connaissances": [
+            {
+              "id": "EC12_C05_P04_01",
+              "intitule": "Les modèles de troisième génération articulent les processus immédiats de compréhension et les représentations en mémoire."
+            },
+            {
+              "id": "EC12_C05_P04_02",
+              "intitule": "Le modèle paysage de Van den Broek et ses collègues décrit les fluctuations d’activation des concepts pendant la lecture."
+            },
+            {
+              "id": "EC12_C05_P04_03",
+              "intitule": "L’activation dépend du texte en cours, du cycle précédent, des concepts traités auparavant et des connaissances personnelles du lecteur."
+            },
+            {
+              "id": "EC12_C05_P04_04",
+              "intitule": "Les concepts explicites du texte reçoivent le niveau d’activation le plus élevé dans les règles présentées."
+            },
+            {
+              "id": "EC12_C05_P04_05",
+              "intitule": "Les concepts nécessaires à la cohérence causale et référentielle reçoivent également une activation élevée."
+            },
+            {
+              "id": "EC12_C05_P04_06",
+              "intitule": "La cohorte d’activation correspond aux concepts connectés qui sont activés lorsqu’un concept est traité."
+            },
+            {
+              "id": "EC12_C05_P04_07",
+              "intitule": "La quantité d’activation d’une cohorte dépend de la force des connexions, de l’activation initiale et de l’étendue de propagation."
+            },
+            {
+              "id": "EC12_C05_P04_08",
+              "intitule": "La représentation en mémoire est un réseau de concepts reliés et se met à jour au fil des cycles de lecture."
+            },
+            {
+              "id": "EC12_C05_P04_09",
+              "intitule": "Le modèle paysage prend en compte les ressources cognitives limitées et la mémoire de travail."
+            }
+          ]
+        },
+        {
+          "titre": "5. Prédicteurs de la compréhension",
+          "connaissances": [
+            {
+              "id": "EC12_C05_P05_01",
+              "intitule": "Les difficultés de compréhension ont une origine multifactorielle et peuvent relever de compétences spécifiques ou générales."
+            },
+            {
+              "id": "EC12_C05_P05_02",
+              "intitule": "Les compétences linguistiques spécifiques comprennent notamment le vocabulaire, les connaissances syntaxiques et morphologiques, le monitoring, la métacompréhension et les inférences."
+            },
+            {
+              "id": "EC12_C05_P05_03",
+              "intitule": "Les compétences générales comprennent notamment les capacités de mémoire de travail et de mémoire à court terme."
+            },
+            {
+              "id": "EC12_C05_P05_04",
+              "intitule": "La reconnaissance des mots est un prédicteur majeur de la compréhension écrite."
+            },
+            {
+              "id": "EC12_C05_P05_05",
+              "intitule": "Le vocabulaire comprend l’étendue du lexique (nombre de mots connus) et sa profondeur (richesse des significations et des connaissances associées)."
+            },
+            {
+              "id": "EC12_C05_P05_06",
+              "intitule": "Le vocabulaire peut soutenir la sensibilité phonologique, la production d’inférences et la compréhension."
+            },
+            {
+              "id": "EC12_C05_P05_07",
+              "intitule": "Les connaissances syntaxiques concernent les catégories grammaticales et leur organisation dans la phrase."
+            },
+            {
+              "id": "EC12_C05_P05_08",
+              "intitule": "La métacompréhension correspond à la mise en œuvre consciente de stratégies pour contrôler sa compréhension."
+            },
+            {
+              "id": "EC12_C05_P05_09",
+              "intitule": "Le monitoring permet au lecteur de réfléchir à son activité et d’adapter ses stratégies."
+            },
+            {
+              "id": "EC12_C05_P05_10",
+              "intitule": "Les connaissances métacognitives comprennent des connaissances déclaratives sur les buts et stratégies et des connaissances procédurales sur leur utilisation effective."
+            },
+            {
+              "id": "EC12_C05_P05_11",
+              "intitule": "Les connaissances morphologiques concernent les morphèmes et leur manipulation ; le cours distingue morphologie dérivationnelle et flexionnelle."
+            },
+            {
+              "id": "EC12_C05_P05_12",
+              "intitule": "La mémoire de travail assure le stockage et la transformation de l’information et contribue au maintien de la cohérence du texte."
+            },
+            {
+              "id": "EC12_C05_P05_13",
+              "intitule": "La mémoire à court terme concerne le stockage et la restitution ; le cours rapporte des résultats variables concernant son lien avec la compréhension."
+            }
+          ]
+        },
+        {
+          "titre": "6. Inférences et profils de compréhension",
+          "connaissances": [
+            {
+              "id": "EC12_C05_P06_01",
+              "intitule": "La compréhension littérale constitue un préalable au développement de la compréhension inférentielle."
+            },
+            {
+              "id": "EC12_C05_P06_02",
+              "intitule": "Les inférences de cohésion ou text-connecting relient des informations du texte au niveau local."
+            },
+            {
+              "id": "EC12_C05_P06_03",
+              "intitule": "Les inférences élaboratives ou gap-filling relient les informations du texte aux connaissances préalables du lecteur."
+            },
+            {
+              "id": "EC12_C05_P06_04",
+              "intitule": "Le cours distingue les inférences globales nécessaires à l’élaboration du modèle de situation et celles qui ne sont pas nécessaires."
+            },
+            {
+              "id": "EC12_C05_P06_05",
+              "intitule": "Les capacités inférentielles évoluent qualitativement et quantitativement avec l’âge."
+            },
+            {
+              "id": "EC12_C05_P06_06",
+              "intitule": "Les faibles compreneurs peuvent présenter des difficultés dans les inférences de cohésion, les inférences de connaissances ou les deux."
+            },
+            {
+              "id": "EC12_C05_P06_07",
+              "intitule": "Le modèle RI-VAL décrit trois processus : résonance ou activation, intégration et validation."
+            },
+            {
+              "id": "EC12_C05_P06_08",
+              "intitule": "La conclusion du cours souligne le rôle des inférences, du monitoring, de la métacompréhension et des connaissances textuelles et métatextuelles."
+            },
+            {
+              "id": "EC12_C05_P06_09",
+              "intitule": "Les dispositifs d’aide présentés comprennent des entraînements ciblant la compréhension et des interventions adaptées aux profils de difficultés."
+            },
+            {
+              "id": "EC12_C05_P06_10",
+              "intitule": "Les résultats rapportés pour les entraînements en compréhension distinguent plusieurs profils de répondants selon leurs difficultés en inférences et en compréhension littérale."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

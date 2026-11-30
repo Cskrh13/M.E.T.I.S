@@ -1,5 +1,1972 @@
 {
   "id": "EC41",
   "nom": "Méthodologie appliquée à la psychologie",
-  "cours": []
+  "cours": [
+    {
+      "id": "EC41_C01",
+      "titre": "Cours 1 — Le mémoire de recherche en psychologie",
+      "source": "Lavarde (2008) ch. 3 ; Normes de rédaction mémoire de recherche en psychologie ; Conseils soutenance orale mémoire recherche",
+      "parties": [
+        {
+          "titre": "1. Choisir une thématique et un sujet (Lavarde, 2008)",
+          "connaissances": [
+            {
+              "id": "EC41_C01_P01_01",
+              "intitule": "Le thème est l’objet du discours en général ; le sujet s’inscrit dans ce thème et en précise le contenu ; le sujet n’est pas encore une question (exemple : thème « la relation thérapeutique », sujet « la relation entre le psychothérapeute et son patient »)."
+            },
+            {
+              "id": "EC41_C01_P01_02",
+              "intitule": "Le sujet de la recherche (thème précisé) ne doit pas être confondu avec les sujets de la recherche, c’est-à-dire les participants qui constituent l’échantillon."
+            },
+            {
+              "id": "EC41_C01_P01_03",
+              "intitule": "Choisir précipitamment une méthode avant d’avoir défini le sujet est une erreur classique du chercheur débutant."
+            },
+            {
+              "id": "EC41_C01_P01_04",
+              "intitule": "Le caractère novateur ou original du sujet n’est pas une condition première de son choix ; en revanche, une étude de faisabilité est essentielle."
+            },
+            {
+              "id": "EC41_C01_P01_05",
+              "intitule": "L’étude de faisabilité porte sur la pertinence du sujet en soi (expérience personnelle et professionnelle) et sur sa pertinence dans le champ de la recherche concerné."
+            },
+            {
+              "id": "EC41_C01_P01_06",
+              "intitule": "Les ressources personnelles (vécu, expérience, goûts) influencent le choix du sujet, mais un sujet intéressant n’est pas toujours un sujet traitable."
+            },
+            {
+              "id": "EC41_C01_P01_07",
+              "intitule": "Les sujets d’actualité « à la mode » issus des problèmes de société offrent souvent peu de données empiriques et évoluent vite, ce qui complique l’exploration."
+            },
+            {
+              "id": "EC41_C01_P01_08",
+              "intitule": "Choisir un sujet qui concerne de près le chercheur risque de produire une recherche en résonance avec sa propre psychologie ; en psychologie, le chercheur et son objet d’étude sont tous deux de nature humaine, d’où l’exigence d’objectivité."
+            },
+            {
+              "id": "EC41_C01_P01_09",
+              "intitule": "Le chercheur doit respecter une neutralité dite « axiologique » (Weber), c’est-à-dire se méfier des jugements de valeur, et garder une bonne distance avec son objet."
+            },
+            {
+              "id": "EC41_C01_P01_10",
+              "intitule": "Les ressources interpersonnelles (collègues, enseignant, amis) permettent de repérer si le sujet est un « thème à risque » à cause du rapport personnel qu’entretient l’étudiant avec lui."
+            },
+            {
+              "id": "EC41_C01_P01_11",
+              "intitule": "Un travail de recherche n’a pas vocation à apporter des réponses sur soi ou pour soi (Weil-Barais, 1997) ; un intérêt trop vif pour les sujets liés à son groupe de référence révèle souvent une implication excessive du chercheur."
+            },
+            {
+              "id": "EC41_C01_P01_12",
+              "intitule": "Un étudiant souffrant de difficultés psychologiques ou physiques qui veut comprendre ce qui lui arrive par la recherche engage une démarche de connaissance, qui peut aller à l’encontre d’un processus thérapeutique de soins."
+            },
+            {
+              "id": "EC41_C01_P01_13",
+              "intitule": "L’expérience clinique, professionnelle ou académique (intérêt pour la discipline, stage, immersion en institution) favorise l’entrée dans un projet de recherche."
+            },
+            {
+              "id": "EC41_C01_P01_14",
+              "intitule": "Quand une institution sollicite le chercheur, l’analyse de la demande est déterminante pour le bien-fondé de la recherche (aspects déontologiques compris) : autonomie du chercheur et capacité à traiter le sujet."
+            },
+            {
+              "id": "EC41_C01_P01_15",
+              "intitule": "Les idéologies et valeurs du moment lancent ou freinent certains projets de recherche (Deconchy)."
+            },
+            {
+              "id": "EC41_C01_P01_16",
+              "intitule": "Il revient au chercheur de rendre conscients les implicites (intuition, a priori, jugement de valeur) qui sous-tendent sa démarche, car ils risquent de brouiller les pistes."
+            },
+            {
+              "id": "EC41_C01_P01_17",
+              "intitule": "Traiter un sujet encore trop imprécis revient à partir à l’aveuglette : seule l’explicitation de la question de départ permet de bien cerner le sujet."
+            }
+          ]
+        },
+        {
+          "titre": "2. La question de départ : exploration de la littérature et du terrain",
+          "connaissances": [
+            {
+              "id": "EC41_C01_P02_01",
+              "intitule": "La question de départ est le fil conducteur de la recherche : elle délimite le sujet et précise les interrogations « naïves » nées des intuitions initiales."
+            },
+            {
+              "id": "EC41_C01_P02_02",
+              "intitule": "Pour avancer, le chercheur se demande ce qu’il cherche et de quelles ressources il disposera (terrain accessible, temps, outils logistiques) ; cela conduit à définir le domaine d’étude puis à délimiter les populations concernées."
+            },
+            {
+              "id": "EC41_C01_P02_03",
+              "intitule": "L’exploration pour préciser le sujet se fait par la littérature scientifique, par l’observation sur le terrain et par des entretiens auprès des populations cibles."
+            },
+            {
+              "id": "EC41_C01_P02_04",
+              "intitule": "L’exploration de la littérature consiste à situer le sujet dans la documentation scientifique (ouvrages, revues spécialisées) et à faire le bilan des recherches antérieures : le sujet a-t-il été beaucoup ou peu étudié ?"
+            },
+            {
+              "id": "EC41_C01_P02_05",
+              "intitule": "Un sujet de recherche peut naître de résultats surprenants ou non concordants dans la littérature, ou des limites du savoir sur le thème (questions auxquelles personne n’a encore répondu)."
+            },
+            {
+              "id": "EC41_C01_P02_06",
+              "intitule": "Si le thème a fait l’objet de peu ou pas de recherches, on peut recourir à une recherche exploratoire sur le terrain, en choisissant une méthode adéquate et en préparant des outils (guide d’entretien, grille d’observation)."
+            },
+            {
+              "id": "EC41_C01_P02_07",
+              "intitule": "Une grille d’observation recense les phénomènes importants à observer, et un guide d’entretien aborde par thèmes ce que l’on veut savoir ; les entretiens sont notés ou enregistrés puis analysés et synthétisés."
+            },
+            {
+              "id": "EC41_C01_P02_08",
+              "intitule": "La synthèse de l’exploration suppose de prendre le temps d’explorer, de décider explicitement ce que l’on veut mieux connaître et d’écrire ses objectifs très succinctement."
+            },
+            {
+              "id": "EC41_C01_P02_09",
+              "intitule": "La multiplication des sources d’information et la confrontation avec des chercheurs spécialisés corrigent partiellement les partis pris du chercheur."
+            },
+            {
+              "id": "EC41_C01_P02_10",
+              "intitule": "Une question de départ ne doit pas être posée sous forme de jugement de valeur (par exemple : « Serait-il plus juste que les SDF aient un logement décent ? »), car les réponses reposeraient sur les normes et valeurs des répondants."
+            },
+            {
+              "id": "EC41_C01_P02_11",
+              "intitule": "Un sujet pertinent doit être opérationnalisable (concrètement faisable), utile et déontologiquement possible."
+            },
+            {
+              "id": "EC41_C01_P02_12",
+              "intitule": "Savoir être modéré dans ses objectifs et cibler la portée et les limites de la recherche la rend objectivement réalisable."
+            },
+            {
+              "id": "EC41_C01_P02_13",
+              "intitule": "La question de départ doit être formulée par écrit, de manière la plus concise possible (aucun mot inutile), précise et facile à lire."
+            },
+            {
+              "id": "EC41_C01_P02_14",
+              "intitule": "L’écriture oblige à clarifier ses idées, à limiter l’ambition démesurée de départ (vouloir traiter tous les aspects du sujet) et à structurer la pensée."
+            },
+            {
+              "id": "EC41_C01_P02_15",
+              "intitule": "Le test de la question de départ consiste à la faire lire à des non-spécialistes puis à leur demander de dire en quelques mots sur quoi va porter la recherche."
+            },
+            {
+              "id": "EC41_C01_P02_16",
+              "intitule": "La question de départ n’est pas encore une question de recherche : l’objet de recherche est défini ensuite par le processus d’objectivation, et ne doit être confondu ni avec l’objectif ni avec le sujet."
+            },
+            {
+              "id": "EC41_C01_P02_17",
+              "intitule": "Selon Benedetto (2000), le questionnement préalable doit déboucher sur une proposition formulée de façon à pouvoir être réfutée ou acceptée à l’issue de la recherche."
+            }
+          ]
+        },
+        {
+          "titre": "3. Rédiger le mémoire : généralités, normes APA et plagiat",
+          "connaissances": [
+            {
+              "id": "EC41_C01_P03_01",
+              "intitule": "Le mémoire utilise la feuille de style fournie (qui intègre le plan général) et les normes APA, qui régissent les publications scientifiques internationales en psychologie."
+            },
+            {
+              "id": "EC41_C01_P03_02",
+              "intitule": "Le mémoire est rédigé dans un style scientifique (factuel, structuré, précis), transmettant des informations objectives et non des opinions, avec un maximum d’informations en un minimum de mots."
+            },
+            {
+              "id": "EC41_C01_P03_03",
+              "intitule": "Tout plagiat ou manquement à l’honnêteté intellectuelle (reprendre un texte d’autrui comme sien ou omettre la référence) constitue une infraction grave, contrôlable par des logiciels anti-plagiat."
+            },
+            {
+              "id": "EC41_C01_P03_04",
+              "intitule": "Le rendu intermédiaire (semestre 1 de M1, semestre 3 de M2) compte 10 à 12 pages ; le mémoire final (semestre 2 de M1, semestre 4 de M2) compte 30 à 50 pages, hors bibliographie et annexes."
+            },
+            {
+              "id": "EC41_C01_P03_05",
+              "intitule": "Le manuscrit est en Times New Roman 12, interligne 1,5, marges de 2,5 cm (haut, bas, droite) et 3 cm à gauche, avec pages numérotées à partir de l’introduction et un retrait de première ligne positif."
+            },
+            {
+              "id": "EC41_C01_P03_06",
+              "intitule": "Un paragraphe correspond à une idée ; les phrases sont courtes, claires et précises, et le texte doit être compréhensible par quelqu’un qui ne connaît pas la recherche."
+            },
+            {
+              "id": "EC41_C01_P03_07",
+              "intitule": "Introduction, problématique et hypothèses, méthode et résultats sont rédigés au passé, la discussion au présent (sauf généralités et résultats consensuels)."
+            },
+            {
+              "id": "EC41_C01_P03_08",
+              "intitule": "Les abréviations sont définies à la première utilisation (libellé complet puis abréviation entre parenthèses) et listées après le sommaire ; il faut en limiter l’usage."
+            },
+            {
+              "id": "EC41_C01_P03_09",
+              "intitule": "Une citation textuelle est en italique, entre guillemets, suivie de la référence (auteur, année, page)."
+            },
+            {
+              "id": "EC41_C01_P03_10",
+              "intitule": "Les tableaux et figures sont numérotés ; le titre d’un tableau est placé au-dessus, celui d’une figure en dessous ; ils doivent préciser le contenu, les unités et les abréviations pour être lisibles indépendamment du texte."
+            },
+            {
+              "id": "EC41_C01_P03_11",
+              "intitule": "Pour comparer des graphiques, on garde le même format (couleurs, légendes, échelles en ordonnées) et on indique ce que représentent les axes avec l’unité de mesure."
+            },
+            {
+              "id": "EC41_C01_P03_12",
+              "intitule": "Les citations dans le texte suivent l’APA : un auteur (nom, année) ; deux auteurs cités à chaque fois (« & » entre parenthèses) ; 3 à 5 auteurs tous cités la première fois puis « et al. » ; 6 auteurs et plus « et al. » dès la première apparition."
+            },
+            {
+              "id": "EC41_C01_P03_13",
+              "intitule": "Les références bibliographiques sont en ordre alphabétique du premier auteur (puis du deuxième), les références d’auteurs identiques allant de la plus ancienne à la plus récente."
+            },
+            {
+              "id": "EC41_C01_P03_14",
+              "intitule": "Les annexes sont présentées dans l’ordre de leur mention dans le texte, chacune identifiée par une lettre et un titre."
+            }
+          ]
+        },
+        {
+          "titre": "4. Structure attendue du mémoire de recherche",
+          "connaissances": [
+            {
+              "id": "EC41_C01_P04_01",
+              "intitule": "L’ordre attendu du mémoire est : page de garde, sommaire, liste des abréviations, introduction, théorie, problématique et hypothèses, méthode, résultats, discussion, conclusion, références, annexes, résumé."
+            },
+            {
+              "id": "EC41_C01_P04_02",
+              "intitule": "Le titre d’un mémoire est descriptif : effet de la variable indépendante sur la variable dépendante dans un domaine, une tâche ou un paradigme, chez une population."
+            },
+            {
+              "id": "EC41_C01_P04_03",
+              "intitule": "L’introduction présente le sujet et sa pertinence (arguments sociaux, sociétaux, politiques), le but et l’utilité de l’étude, le questionnement principal dès le début, et se termine par le plan du mémoire."
+            },
+            {
+              "id": "EC41_C01_P04_04",
+              "intitule": "Le cadre théorique est un « entonnoir » : il va des notions générales au thème spécifique, aux objectifs et aux hypothèses, en synthétisant de façon critique la littérature pertinente (définir les notions clés, situer le problème, analyser les processus, montrer ce qu’on sait ou non et ce qui fait débat)."
+            },
+            {
+              "id": "EC41_C01_P04_05",
+              "intitule": "Le cadre théorique ne doit pas être un inventaire exhaustif d’études juxtaposées : il faut sélectionner, regrouper et comparer les études."
+            },
+            {
+              "id": "EC41_C01_P04_06",
+              "intitule": "La problématique synthétise le cadre théorique et montre l’originalité de la recherche ; toute hypothèse doit avoir été étayée dans la partie théorique."
+            },
+            {
+              "id": "EC41_C01_P04_07",
+              "intitule": "La partie Méthode décrit les participants (critères d’inclusion et d’exclusion, effectif, âge, sexe, mode de constitution de l’échantillon, approche transversale, longitudinale ou mixte)."
+            },
+            {
+              "id": "EC41_C01_P04_08",
+              "intitule": "Le matériel indique l’origine des tâches, les stimuli, les facteurs manipulés (VI) et contrôlés, le matériel technique et les mesures (VD) ; le matériel créé pour la recherche est placé en annexe."
+            },
+            {
+              "id": "EC41_C01_P04_09",
+              "intitule": "La procédure décrit chronologiquement le déroulement : lieu, démarches et autorisations, note d’information et consentement libre et éclairé (en annexe), ordre et durée des passations, personne qui fait passer."
+            },
+            {
+              "id": "EC41_C01_P04_10",
+              "intitule": "Les hypothèses opérationnelles présentent les résultats attendus, c’est-à-dire les effets différenciés des conditions de la VI sur la VD."
+            },
+            {
+              "id": "EC41_C01_P04_11",
+              "intitule": "Les résultats justifient le choix des analyses statistiques et présentent d’abord les données descriptives (moyenne, écart-type, médiane, minimum, maximum) dans des tableaux, puis les figures répondant aux hypothèses ; le texte décrit les principaux résultats, y compris inattendus, sans redoubler tableau et figure."
+            },
+            {
+              "id": "EC41_C01_P04_12",
+              "intitule": "La discussion rappelle objectifs, hypothèses et principaux résultats (sans statistiques), les interprète au regard de la littérature, indique apports et limites et réexamine hypothèses, matériel, passation et population ; sa forme est une « montagne » (le mémoire a la forme d’un sablier)."
+            },
+            {
+              "id": "EC41_C01_P04_13",
+              "intitule": "La conclusion rappelle succinctement ce que l’étude a montré, ses implications pour le terrain professionnel, ses limites et points forts, et ses perspectives de recherche."
+            },
+            {
+              "id": "EC41_C01_P04_14",
+              "intitule": "Le résumé (250 mots maximum, en français et en anglais) suit le plan du mémoire : problème étudié, méthode, résultats principaux, signification ; il est accompagné de 3 à 5 mots-clés et ne contient ni abréviation, ni première personne, ni renvoi aux tableaux, ni information absente du mémoire."
+            }
+          ]
+        },
+        {
+          "titre": "5. Préparer la soutenance orale",
+          "connaissances": [
+            {
+              "id": "EC41_C01_P05_01",
+              "intitule": "La soutenance consiste en 10 minutes de présentation avec un diaporama commenté à l’oral, puis un échange avec le jury."
+            },
+            {
+              "id": "EC41_C01_P05_02",
+              "intitule": "Le diaporama utilise une police d’au moins 20, un fort contraste fond/police, des informations visuelles (figures, schémas, mots clés en gras) et des idées plutôt que des phrases : ce n’est pas un copier-coller de l’écrit."
+            },
+            {
+              "id": "EC41_C01_P05_03",
+              "intitule": "Le diaporama ne dépasse pas environ 10 diapositives, chacune avec un titre (police 28) correspondant aux grandes parties du mémoire."
+            },
+            {
+              "id": "EC41_C01_P05_04",
+              "intitule": "Les diapositives suivent le plan : titre, introduction, théorie (l’essentiel : définitions, modèles, études importantes), objectif, hypothèses, méthode (participants, matériel, procédure), résultats, discussion, perspective, remerciements."
+            },
+            {
+              "id": "EC41_C01_P05_05",
+              "intitule": "À l’oral, il faut s’entraîner pour respecter le temps (le jury peut interrompre), parler distinctement, réguler le débit et ne pas lire le support ni ses notes, mais commenter, argumenter et justifier les idées."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC41_C02",
+      "titre": "Cours 2 — Introduction à la recherche en psychologie",
+      "source": "Lavarde (2008) ch. 4 ; Cours Les approches en psychologie du développement ; Cours Les qualités psychométriques des tests",
+      "parties": [
+        {
+          "titre": "1. Choix des objectifs de recherche : pourquoi et comment, décrire, expliquer, comprendre, prévoir, prescrire",
+          "connaissances": [
+            {
+              "id": "EC41_C02_P01_01",
+              "intitule": "La psychologie est une science dont l’objectif général est la « connaissance de l’homme » : elle étudie les processus psychologiques qui sous-tendent comportements et conduites, que le chercheur cherche à expliquer et à comprendre."
+            },
+            {
+              "id": "EC41_C02_P01_02",
+              "intitule": "Les objectifs de recherche dépendent de la sous-discipline : face au thème de la maladie d’Alzheimer, le psychologue cognitiviste étudie les mécanismes des troubles de la mémoire, le clinicien le sens des conduites agressives et le psychologue social la catégorisation sociale des personnes âgées malades."
+            },
+            {
+              "id": "EC41_C02_P01_03",
+              "intitule": "L’objectif général d’une recherche en psychologie est de construire un corpus de connaissances sur le fonctionnement psychologique de l’individu ou de groupes en situation naturelle (terrain) et/ou artificielle (laboratoire), ces deux situations définissant des méthodes et objectifs spécifiques."
+            },
+            {
+              "id": "EC41_C02_P01_04",
+              "intitule": "La qualité d’une recherche d’étudiant s’évalue avant tout par la qualité de la procédure mise en place, et non par son caractère publiable."
+            },
+            {
+              "id": "EC41_C02_P01_05",
+              "intitule": "La science s’écarte du causalisme primaire (Aristote : « pourquoi les corps tombent ») en cherchant des lois qui expliquent le « comment » (Galilée), c’est-à-dire les rapports nécessaires entre phénomènes, ce qui permet de prévoir."
+            },
+            {
+              "id": "EC41_C02_P01_06",
+              "intitule": "Les lois n’existent pas dans la nature : elles sont construites intellectuellement par le chercheur (« expliquer par le comment (loi) le pourquoi (cause) du phénomène »)."
+            },
+            {
+              "id": "EC41_C02_P01_07",
+              "intitule": "Un lien entre deux phénomènes A et Y peut être causal dans un sens (A → Y ou Y → A), réciproque (A ↔ Y), ou dû à un troisième phénomène Z qui détermine A et Y sans relation directe entre eux."
+            },
+            {
+              "id": "EC41_C02_P01_08",
+              "intitule": "Le déterminisme, fondement de la démarche scientifique, favorise l’objectivité et la reproductibilité des expériences ; il est critiquable en sciences humaines et sociales (idéal des sciences expérimentales nomothétiques), et il n’y a pas de consensus sur l’existence de principes explicatifs généraux en psychologie."
+            },
+            {
+              "id": "EC41_C02_P01_09",
+              "intitule": "Décrire, c’est observer et enregistrer des faits, souvent in situ et de manière exploratoire, puis catégoriser les observations pour dégager des régularités ; la description ne doit pas être assimilée à la recherche de sens (compréhension)."
+            },
+            {
+              "id": "EC41_C02_P01_10",
+              "intitule": "Expliquer un phénomène, c’est en rechercher la cause hypothétique ; face à la complexité des phénomènes humains en contexte naturel (pluralité de causalités), seul le recours à la théorie permet de structurer l’investigation et de généraliser pour prévoir."
+            },
+            {
+              "id": "EC41_C02_P01_11",
+              "intitule": "Comprendre vise le sens que donnent les êtres humains à leurs actes et à leur monde (l’intention est indispensable et inobservable) : cette perspective permet, en partie, de se passer de lois générales."
+            },
+            {
+              "id": "EC41_C02_P01_12",
+              "intitule": "Prévoir est la fonction de la démarche expérimentale (rendre le monde prévisible) et suppose un dispositif rigoureux ; cette procédure ne permet ni d’agir sur une situation ni de prescrire."
+            },
+            {
+              "id": "EC41_C02_P01_13",
+              "intitule": "Prescrire consiste à préconiser des solutions dans des recherches-interventions à visée préventive (campagnes, programmes de prévention) ; pour prescrire, il faut d’abord comprendre la situation et ses facteurs contextuels."
+            },
+            {
+              "id": "EC41_C02_P01_14",
+              "intitule": "Le mot « vérifier » n’a pas le même sens selon que l’on se propose de décrire, de prédire ou d’expliquer (Benedetto, 2000)."
+            }
+          ]
+        },
+        {
+          "titre": "2. Les différents types de recherche",
+          "connaissances": [
+            {
+              "id": "EC41_C02_P02_01",
+              "intitule": "L’objectif de la recherche détermine son type (descriptive, expérimentale…), le choix ultérieur du traitement des données (corrélations, effets) et sa qualification de recherche fondamentale ou appliquée."
+            },
+            {
+              "id": "EC41_C02_P02_02",
+              "intitule": "La recherche fondamentale a pour objectif l’élaboration de savoirs théoriques ; la recherche appliquée vise le transfert des connaissances à des dispositifs variés (visées économiques, sociopolitiques, préventives, de changement)."
+            },
+            {
+              "id": "EC41_C02_P02_03",
+              "intitule": "La recherche exploratoire est mise en place quand le champ est nouveau et peu investigué : le chercheur « défriche le terrain », pose des hypothèses avec un cadre théorique peu construit, sans viser l’explication causale, et établit plutôt des corrélations entre facteurs."
+            },
+            {
+              "id": "EC41_C02_P02_04",
+              "intitule": "La recherche exploratoire (type de recherche) ne doit pas être confondue avec la phase exploratoire liée à la définition de la question de recherche."
+            },
+            {
+              "id": "EC41_C02_P02_05",
+              "intitule": "L’empirisme (école anglaise : Bacon, Hobbes, Locke) soutient que les idées proviennent des sensations ; en psychologie, les vérités scientifiques sont empiriques car fondées sur l’expérience et l’observation de phénomènes accessibles aux sens ou de leurs indicateurs observables (on n’observe pas une maladie mentale mais ses symptômes)."
+            },
+            {
+              "id": "EC41_C02_P02_06",
+              "intitule": "Une recherche empirique se fonde sur l’observation, qui peut être invoquée (description de ce qui existe) ou provoquée (manipulation expérimentale des variables)."
+            },
+            {
+              "id": "EC41_C02_P02_07",
+              "intitule": "Une recherche peut être empirique sans être expérimentale (visée exploratoire descriptive) ; une recherche expérimentale est aussi empirique ; il peut y avoir des recherches sans expérimentation."
+            },
+            {
+              "id": "EC41_C02_P02_08",
+              "intitule": "Il ne faut pas confondre expérience et empirique, ni induction (logique de recherche) et empirisme (importance accordée à l’expérience et à l’observation)."
+            }
+          ]
+        },
+        {
+          "titre": "3. Logiques de recherche : inductive, déductive, hypothético-déductive",
+          "connaissances": [
+            {
+              "id": "EC41_C02_P03_01",
+              "intitule": "Une logique de recherche est le raisonnement cohérent qui fonde la démonstration menée dans une recherche ; trois grandes logiques existent : inductive, déductive, hypothético-déductive (la plus connue et employée)."
+            },
+            {
+              "id": "EC41_C02_P03_02",
+              "intitule": "Un jugement a priori est indépendant de l’expérience (jugements universels et nécessaires, axiomes mathématiques) ; un jugement a posteriori est dérivé de l’expérience."
+            },
+            {
+              "id": "EC41_C02_P03_03",
+              "intitule": "La démarche inductive part du particulier pour aller au général : le chercheur observe sans idées préconçues de façon systématique et répétée, repère des régularités et formule des énoncés généraux (hypothèses, théories, lois) ; elle passe des faits à la théorie."
+            },
+            {
+              "id": "EC41_C02_P03_04",
+              "intitule": "Exemple d’induction : après plusieurs observations de cygnes blancs, on énonce que « les cygnes sont blancs »."
+            },
+            {
+              "id": "EC41_C02_P03_05",
+              "intitule": "Le problème de l’induction (problème de Hume) est qu’une seule observation contraire (un cygne noir) invalide la loi : la loi induite n’est jamais qu’une bonne hypothèse à vérifier par un grand nombre de recherches (Beaugrand)."
+            },
+            {
+              "id": "EC41_C02_P03_06",
+              "intitule": "En pratique, on pose d’abord des hypothèses (la théorie précède l’observation) ; l’étape inductive fait souvent partie de la démarche exploratoire qui permet de sélectionner les éléments pertinents pour poser les hypothèses."
+            },
+            {
+              "id": "EC41_C02_P03_07",
+              "intitule": "Il ne faut pas confondre l’induction comme processus psychologique et l’induction comme procédé logique d’une démarche de recherche."
+            },
+            {
+              "id": "EC41_C02_P03_08",
+              "intitule": "La démarche déductive part du général pour en déduire ce qui s’applique à un cas particulier (système logique fermé sur lui-même, comme le raisonnement mathématique à partir d’axiomes) ; elle découle de Descartes, s’oppose à l’empirisme et ne se préoccupe pas de la validation empirique par de nouvelles données."
+            },
+            {
+              "id": "EC41_C02_P03_09",
+              "intitule": "La démarche déductive est rarement appliquée seule en recherche en psychologie."
+            },
+            {
+              "id": "EC41_C02_P03_10",
+              "intitule": "La démarche hypothético-déductive consiste à poser a priori des hypothèses puis à les valider (corroborer) en interrogeant les faits par l’observation ; elle suppose une recherche planifiée et garantit un contrôle indirect du bien-fondé des hypothèses (Beaugrand)."
+            },
+            {
+              "id": "EC41_C02_P03_11",
+              "intitule": "La démarche hypothético-déductive ne doit pas être confondue avec la recherche expérimentale : l’expérimentation est une reproduction contrôlée d’un phénomène, tandis que la démarche hypothético-déductive est une logique de recherche qui assure la reproductibilité des protocoles."
+            },
+            {
+              "id": "EC41_C02_P03_12",
+              "intitule": "En psychologie clinique, on note des réticences envers la démarche hypothético-déductive jugée réductrice par rapport à la complexité des situations cliniques."
+            },
+            {
+              "id": "EC41_C02_P03_13",
+              "intitule": "Pour la plupart des chercheurs, les démarches inductive et hypothético-déductive sont complémentaires et interviennent à différents moments de la recherche."
+            },
+            {
+              "id": "EC41_C02_P03_14",
+              "intitule": "Les étapes de la démarche hypothético-déductive sont : choisir un sujet (exploration), formuler la question de départ, construire la problématique (cadre théorique, question de recherche, hypothèses), opérationnaliser le cadre théorique (concepts, dimensions, indicateurs), puis vérifier empiriquement (protocole, recueil et analyse des données, confirmation ou infirmation des hypothèses, discussion)."
+            },
+            {
+              "id": "EC41_C02_P03_15",
+              "intitule": "Si les hypothèses sont corroborées, la recherche s’achève par la publication ; si elles sont infirmées, on délaisse la théorie ou on la modifie avec de nouvelles hypothèses, et la recherche continue par déduction et induction."
+            }
+          ]
+        },
+        {
+          "titre": "4. Les approches en psychologie du développement",
+          "connaissances": [
+            {
+              "id": "EC41_C02_P04_01",
+              "intitule": "Étudier le développement revient à étudier les mécanismes de changement, représentés par des courbes continues (sans rupture) ou discontinues (avec rupture) ; les courbes continues peuvent être linéaires ou non linéaires, déterminées d’après les performances des enfants (nuage de points)."
+            },
+            {
+              "id": "EC41_C02_P04_02",
+              "intitule": "L’approche longitudinale étudie, selon le déroulement chronologique réel, l’évolution des comportements sur les mêmes variables et les mêmes sujets à plusieurs temps (T1, T2, T3…)."
+            },
+            {
+              "id": "EC41_C02_P04_03",
+              "intitule": "L’approche longitudinale permet d’étudier l’évolution inter-sujets et intra-sujet."
+            },
+            {
+              "id": "EC41_C02_P04_04",
+              "intitule": "Les limites de l’approche longitudinale sont la représentativité de l’échantillon (mortalité expérimentale), la généralisation des résultats, l’effet d’apprentissage et une pratique lourde pour l’expérimentateur et les participants."
+            },
+            {
+              "id": "EC41_C02_P04_05",
+              "intitule": "L’approche transversale étudie à une même date différents groupes d’âge, en faisant l’hypothèse qu’ils sont représentatifs d’une population unique."
+            },
+            {
+              "id": "EC41_C02_P04_06",
+              "intitule": "Les avantages de l’approche transversale sont son économie (données rapides), l’obtention de repères sur l’évolution développementale et l’annulation de l’effet d’apprentissage."
+            },
+            {
+              "id": "EC41_C02_P04_07",
+              "intitule": "Les limites de l’approche transversale sont l’absence d’analyse fine des mécanismes de changement (variabilité inter-sujets) et le risque de surinterprétation du développement (continu linéaire ou non)."
+            },
+            {
+              "id": "EC41_C02_P04_08",
+              "intitule": "L’approche mixte étudie de manière longitudinale plusieurs groupes indépendants ; c’est la méthode la plus pertinente pour étudier le développement, mais difficile à mettre en œuvre."
+            }
+          ]
+        },
+        {
+          "titre": "5. Les qualités psychométriques des tests",
+          "connaissances": [
+            {
+              "id": "EC41_C02_P05_01",
+              "intitule": "Le recueil de données en psychologie recourt à des tests, des épreuves expérimentales, des enquêtes-questionnaires, des entretiens cliniques et des observations."
+            },
+            {
+              "id": "EC41_C02_P05_02",
+              "intitule": "Un test standardisé est un instrument de mesure quantifiant les caractéristiques visées ; la standardisation porte sur le matériel, les consignes, les modalités de réponse, les critères de cotation et d’interprétation, afin de contrôler la validité et de réduire les sources d’erreur."
+            },
+            {
+              "id": "EC41_C02_P05_03",
+              "intitule": "Un test étalonné permet de comparer les résultats d’une personne à ceux d’un échantillon de la population de référence, à condition que les résultats comparés aient été recueillis dans des conditions identiques."
+            },
+            {
+              "id": "EC41_C02_P05_04",
+              "intitule": "Les trois qualités métriques (sensibilité, validité, fidélité) visent la reproductibilité des résultats."
+            },
+            {
+              "id": "EC41_C02_P05_05",
+              "intitule": "La sensibilité est la capacité d’un test à révéler des variations inter- et intra-individuelles (nombre d’items suffisant, mesures de la même dimension à des temps différents) ; on examine la distribution des données par un test de normalité (Shapiro-Wilk, skewness, kurtosis)."
+            },
+            {
+              "id": "EC41_C02_P05_06",
+              "intitule": "La validité est l’adéquation du test à ce que l’on souhaite mesurer (représentativité des items et de la note globale) ; on la contrôle en comparant les performances avec un autre outil par une analyse de corrélations (r de Pearson)."
+            },
+            {
+              "id": "EC41_C02_P05_07",
+              "intitule": "La fidélité (reliability) est la justesse, la précision ou la fiabilité de la mesure, avec un minimum d’erreurs liées à la personne, à l’outil ou à la situation ; on calcule un intervalle de confiance."
+            },
+            {
+              "id": "EC41_C02_P05_08",
+              "intitule": "La fidélité temporelle (stabilité de la mesure) s’évalue par test-retest (indice de corrélation) ; la fidélité ou cohérence interne (capacité des items à mesurer la même dimension) par l’alpha de Cronbach ou la concordance inter-juges."
+            },
+            {
+              "id": "EC41_C02_P05_09",
+              "intitule": "Le choix d’un test se fait en fonction des participants et des comparaisons souhaitées (sujet à lui-même, comparaison à la norme du groupe de référence en âge chronologique ou à un niveau de performance), sachant que l’étalonnage et toutes les qualités psychométriques ne sont pas forcément disponibles pour chaque test."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC41_C03",
+      "titre": "Cours 3 — Méthodologie expérimentale",
+      "source": "Fiche récapitulative Méthode expérimentale ; Borst & Cachia (2016) ch. III La méthode expérimentale ; Syssau & Monnier (2012)",
+      "parties": [
+        {
+          "titre": "1. Les étapes de la méthodologie expérimentale (fiche récapitulative)",
+          "connaissances": [
+            {
+              "id": "EC41_C03_P01_01",
+              "intitule": "La problématique d’une recherche expérimentale est la question qui suscite l’intérêt du chercheur, formulée sous la forme « Quelle est l’influence de … (VI) sur … (VD) chez … ? »."
+            },
+            {
+              "id": "EC41_C03_P01_02",
+              "intitule": "L’hypothèse théorique répond à la problématique : elle est générale, non accessible à l’observation directe, et pose une relation de cause à effet entre une variable de l’environnement et un comportement ou un processus cognitif (par exemple : la nature émotionnelle des mots influence positivement leur mémorisation)."
+            },
+            {
+              "id": "EC41_C03_P01_03",
+              "intitule": "L’hypothèse opérationnelle concrétise l’hypothèse théorique au niveau de l’expérience et comporte trois éléments : une source de variation (VI), une mesure du comportement (VD) et une prédiction sur l’influence de la VI sur la VD."
+            },
+            {
+              "id": "EC41_C03_P01_04",
+              "intitule": "La variable indépendante (VI) est le facteur que l’expérimentateur fait varier pour obtenir un effet sur le comportement ; elle possède au moins deux modalités qui ne dépendent ni du sujet ni des autres facteurs de l’environnement."
+            },
+            {
+              "id": "EC41_C03_P01_05",
+              "intitule": "La variable dépendante (VD) est le comportement étudié ; elle doit être mesurable (temps de réponse, nombre de bonnes réponses) et sa variation dépend des modalités de la ou des VI."
+            },
+            {
+              "id": "EC41_C03_P01_06",
+              "intitule": "Une variable contrôle (VC, ou variable secondaire) est tout facteur différent de la VI pouvant influencer la VD au cours de l’expérience et devant être contrôlé ; elle peut concerner le sujet (âge, sexe, niveau intellectuel) ou la situation (expérimentateur, matériel)."
+            },
+            {
+              "id": "EC41_C03_P01_07",
+              "intitule": "Le contrôle d’une VC se fait par répartition aléatoire de ses modalités dans les conditions expérimentales (surtout pour les VC de personnes), par constance (même modalité dans toutes les conditions, par exemple même longueur et même fréquence des mots) ou par variation/contrebalancement systématique (croisement des modalités de la VC et de la VI)."
+            },
+            {
+              "id": "EC41_C03_P01_08",
+              "intitule": "L’analyse des résultats comprend un tableau de données brutes, un traitement statistique (moyenne de chaque modalité de la VI puis test statistique sur ces moyennes), une représentation graphique (VI en abscisse, VD en ordonnée) et l’interprétation avec validation ou non des hypothèses."
+            }
+          ]
+        },
+        {
+          "titre": "2. Analyse descriptive et analyse inférentielle (Borst & Cachia)",
+          "connaissances": [
+            {
+              "id": "EC41_C03_P02_01",
+              "intitule": "En psychologie, la méthode expérimentale sert à établir un lien de causalité entre des variables : le chercheur manipule une variable indépendante, mesure son effet sur une variable dépendante et contrôle les variables externes susceptibles d’influer."
+            },
+            {
+              "id": "EC41_C03_P02_02",
+              "intitule": "L’effet est mesuré d’abord par des statistiques descriptives, puis l’analyse inférentielle détermine s’il se généralise à la population parente."
+            },
+            {
+              "id": "EC41_C03_P02_03",
+              "intitule": "Les statistiques descriptives synthétisent les données par des indices de tendance centrale (moyenne, médiane, mode), de dispersion (étendue, variance, écart-type) et d’association (coefficient de corrélation)."
+            },
+            {
+              "id": "EC41_C03_P02_04",
+              "intitule": "La moyenne est la somme des scores divisée par leur nombre ; la médiane est la valeur qui sépare les scores en deux parties égales ; le mode est le score le plus fréquent."
+            },
+            {
+              "id": "EC41_C03_P02_05",
+              "intitule": "La médiane est parfois préférée à la moyenne car elle est moins sensible aux scores extrêmes : un seul score très élevé (par exemple un QI de 147) fait monter la moyenne sans changer la médiane."
+            },
+            {
+              "id": "EC41_C03_P02_06",
+              "intitule": "L’étendue est la différence entre le score le plus élevé et le plus faible ; l’écart-type est l’écart moyen des scores par rapport à la moyenne et la variance est l’écart-type au carré."
+            },
+            {
+              "id": "EC41_C03_P02_07",
+              "intitule": "Plus l’écart-type (ou la variance) est faible, plus les scores des participants sont homogènes."
+            },
+            {
+              "id": "EC41_C03_P02_08",
+              "intitule": "L’analyse inférentielle teste l’hypothèse nulle (H0 : pas de différence entre les moyennes des conditions, ou pas de corrélation) face à l’hypothèse alternative (H1 : il existe une différence ou une corrélation)."
+            },
+            {
+              "id": "EC41_C03_P02_09",
+              "intitule": "L’analyse inférentielle détermine si l’hypothèse nulle peut être rejetée avec un certain degré de confiance, et non si l’hypothèse alternative est vraie : en toute rigueur, elle ne prouve pas H1."
+            },
+            {
+              "id": "EC41_C03_P02_10",
+              "intitule": "Le seuil de significativité est la probabilité α de rejeter l’hypothèse nulle par erreur ; par convention α = 0,05 en psychologie (seuils plus conservateurs possibles : 0,01 ou 0,001)."
+            },
+            {
+              "id": "EC41_C03_P02_11",
+              "intitule": "Un chercheur ne peut conclure à l’effet d’une VI sur une VD (ou à une relation entre deux variables) que si le test inférentiel est significatif ; il peut alors généraliser l’effet à la population parente."
+            },
+            {
+              "id": "EC41_C03_P02_12",
+              "intitule": "La puissance statistique, qui dépend en partie du nombre de participants, est la probabilité de rejeter l’hypothèse nulle quand elle doit l’être : plus le nombre de participants augmente, plus elle augmente."
+            }
+          ]
+        },
+        {
+          "titre": "3. Les types de variables : indépendantes, externes et dépendantes",
+          "connaissances": [
+            {
+              "id": "EC41_C03_P03_01",
+              "intitule": "Une variable indépendante possède au moins deux modalités (ou niveaux) et son effet est mesuré en comparant les données obtenues dans chaque modalité ; la tâche de Stroop couleur manipule la variable « condition » (congruente versus incongruente) dont l’effet est mesuré sur les temps de réaction."
+            },
+            {
+              "id": "EC41_C03_P03_02",
+              "intitule": "L’effet Stroop traduit le coût cognitif de l’inhibition de la lecture du mot pour identifier la couleur de l’encre en condition incongruente."
+            },
+            {
+              "id": "EC41_C03_P03_03",
+              "intitule": "Les variables indépendantes se classent selon qu’elles concernent la situation expérimentale (par exemple la présence de pairs), la tâche (par exemple condition congruente ou incongruente) ou les consignes (par exemple juger la police, le son ou le sens des mots à mémoriser)."
+            },
+            {
+              "id": "EC41_C03_P03_04",
+              "intitule": "Dans l’étude de Craik et Tulving (1975), la mémorisation est meilleure quand les participants jugent le sens des mots que leurs propriétés sonores ou la police, ce qui montre l’effet de la profondeur de traitement lors de l’encodage."
+            },
+            {
+              "id": "EC41_C03_P03_05",
+              "intitule": "Une variable indépendante provoquée est manipulée par le chercheur (situation, tâche, consigne) ; une variable indépendante invoquée est une caractéristique des participants (âge, sexe, latéralité, niveau d’anxiété) pour laquelle le chercheur sélectionne les participants."
+            },
+            {
+              "id": "EC41_C03_P03_06",
+              "intitule": "La causalité est directe avec une variable provoquée, mais beaucoup plus difficile à établir avec une variable invoquée : dans l’étude de Richards et al. (1992), une seconde expérience par induction émotionnelle (variable provoquée) établit que l’anxiété module bien l’effet Stroop émotionnel."
+            },
+            {
+              "id": "EC41_C03_P03_07",
+              "intitule": "Ce qui distingue la méthode expérimentale des autres méthodes est que le chercheur contrôle aussi les variables externes susceptibles d’affecter l’effet de la VI sur la VD (répartition non aléatoire des participants, heure de la journée, caractéristiques des expérimentateurs, événements extérieurs)."
+            },
+            {
+              "id": "EC41_C03_P03_08",
+              "intitule": "Les variables externes qui corrèlent avec la variable indépendante sont les plus problématiques car elles empêchent d’établir un lien causal : si deux variables sont confondues (par exemple durée totale d’entraînement et distribution dans le temps), on ne peut attribuer l’effet à l’une d’elles."
+            },
+            {
+              "id": "EC41_C03_P03_09",
+              "intitule": "Pour minimiser l’effet des variables externes, on les maintient constantes tout en manipulant la variable indépendante d’intérêt."
+            },
+            {
+              "id": "EC41_C03_P03_10",
+              "intitule": "Les variables dépendantes sont les comportements observés ; leur choix est guidé par l’opérationnalisation d’un concept (par exemple la créativité mesurée par le nombre de catégories de réponses non données par la majorité, ou par l’évaluation d’experts)."
+            },
+            {
+              "id": "EC41_C03_P03_11",
+              "intitule": "Le choix de la VD peut dépendre du répertoire comportemental des participants : chez les bébés, on utilise la succion non nutritive, le rythme cardiaque ou le temps de regard, dans un paradigme d’habituation et de réaction à la nouveauté ou de violation des attentes."
+            },
+            {
+              "id": "EC41_C03_P03_12",
+              "intitule": "Le choix de la VD peut aussi dépendre de ce que l’on mesure : la réponse électrodermale, marqueur de l’activité du système nerveux autonome, a permis aux Damasio de montrer, dans l’Iowa Gambling Task, que l’apprentissage émotionnel guide les décisions en contexte ambigu."
+            }
+          ]
+        },
+        {
+          "titre": "4. Les plans expérimentaux : groupes indépendants et mesures répétées",
+          "connaissances": [
+            {
+              "id": "EC41_C03_P04_01",
+              "intitule": "Dans un plan à groupes indépendants (plan inter-sujets), chaque participant n’est soumis qu’à une seule modalité de la VI ; en psychologie du développement, il correspond à l’approche transversale (alors que les mesures répétées correspondent à l’approche longitudinale)."
+            },
+            {
+              "id": "EC41_C03_P04_02",
+              "intitule": "Le plan à groupes indépendants est utilisé quand le participant doit être naïf vis-à-vis de la VI (par exemple une induction émotionnelle) ; il limite les biais liés à la demande expérimentale mais exige un grand nombre de participants à cause de la variabilité interindividuelle."
+            },
+            {
+              "id": "EC41_C03_P04_03",
+              "intitule": "Pour évaluer l’efficacité d’un traitement ou d’une intervention, on compare un groupe expérimental et un groupe contrôle qui reçoit une intervention en tous points similaire, exception faite de la variable manipulée, afin de ne pas attribuer à l’intervention un effet général d’avoir été soumis à une intervention."
+            },
+            {
+              "id": "EC41_C03_P04_04",
+              "intitule": "Dans les études d’entraînement de la mémoire de travail, un groupe contrôle sans entraînement (simple test-retest) donne des améliorations plus fortes qu’un groupe contrôle à entraînement d’une autre nature ou à difficulté adaptative : le choix de l’intervention du groupe contrôle conditionne les conclusions."
+            },
+            {
+              "id": "EC41_C03_P04_05",
+              "intitule": "Les groupes indépendants doivent être équivalents en tous points, sauf la VI : on y parvient par assignation aléatoire des participants (avec un grand nombre de participants) ou par appariement sur des variables (par exemple âge, sexe, niveau d’étude) quand les participants sont peu nombreux."
+            },
+            {
+              "id": "EC41_C03_P04_06",
+              "intitule": "Des analyses statistiques permettent aussi de contrôler a posteriori des différences systématiques de caractéristiques entre les groupes."
+            },
+            {
+              "id": "EC41_C03_P04_07",
+              "intitule": "Dans un plan à mesures répétées (plan intra-sujets), tous les participants sont soumis à toutes les modalités de la VI ; il ne nécessite qu’un seul groupe et convient aux populations peu nombreuses (experts, pathologies rares)."
+            },
+            {
+              "id": "EC41_C03_P04_08",
+              "intitule": "Le plan à mesures répétées offre plus de puissance statistique (pas de variabilité interindividuelle entre groupes), permet de calculer l’amplitude d’un effet intra-sujet (comme l’effet Stroop) et de combiner la méthode expérimentale et la méthode corrélationnelle (Cronbach, 1957)."
+            },
+            {
+              "id": "EC41_C03_P04_09",
+              "intitule": "Dans un plan à mesures répétées, l’ordre de passation des conditions peut influencer la VD (effet d’ordre) ; on le contrôle par le contrebalancement."
+            },
+            {
+              "id": "EC41_C03_P04_10",
+              "intitule": "Le contrebalancement complet crée tous les ordres de passation possibles et affecte aléatoirement les participants à chacun ; il devient irréalisable quand la VI a beaucoup de modalités (dix modalités donneraient 3 628 800 ordres)."
+            },
+            {
+              "id": "EC41_C03_P04_11",
+              "intitule": "Le contrebalancement partiel par carré latin sélectionne des ordres représentatifs : chaque modalité apparaît une fois dans chaque position, et chaque modalité précède et suit chaque autre exactement une fois."
+            },
+            {
+              "id": "EC41_C03_P04_12",
+              "intitule": "Une étude peut combiner des VI manipulées en inter-sujets et d’autres en intra-sujets (plan mixte)."
+            }
+          ]
+        },
+        {
+          "titre": "5. Les biais de l’expérimentateur et du participant",
+          "connaissances": [
+            {
+              "id": "EC41_C03_P05_01",
+              "intitule": "L’expérimentateur peut, sans s’en rendre compte, donner des indices sur l’objectif de l’étude, et les participants modifient alors leur comportement pour se conformer à ses attentes (biais de l’expérimentateur, comparable au biais de l’observateur)."
+            },
+            {
+              "id": "EC41_C03_P05_02",
+              "intitule": "Le biais des caractéristiques de la demande (Orne et Scheibe, 1964) désigne l’adaptation du comportement d’un participant qui devine l’objectif de l’étude ou son groupe ; dans leur étude, la mise en scène d’une « privation sensorielle » suffit à produire désorientation et hallucinations chez des participants."
+            },
+            {
+              "id": "EC41_C03_P05_03",
+              "intitule": "Le double aveugle fait tester les participants par un expérimentateur naïf quant à l’objectif, sans que l’un ou l’autre ne sache la condition assignée ; il est standard en médecine mais lourd à mettre en place en psychologie."
+            },
+            {
+              "id": "EC41_C03_P05_04",
+              "intitule": "Le simple aveugle (le participant ignore sa condition) est une solution minimale, inadaptée aux plans à mesures répétées."
+            },
+            {
+              "id": "EC41_C03_P05_05",
+              "intitule": "À défaut, le chercheur soigne la formulation des consignes pour que les participants ne devinent pas les hypothèses et standardise la situation (la même pour tous sauf pour la VI) ; l’informatisation des tâches limite partiellement ces biais sans les éliminer."
+            },
+            {
+              "id": "EC41_C03_P05_06",
+              "intitule": "Le débriefing expérimental (demander au participant ce qu’il a compris de la tâche et des hypothèses) permet d’évaluer en partie si les résultats sont biaisés."
+            }
+          ]
+        },
+        {
+          "titre": "6. Application : l’article de Syssau et Monnier (2012) sur la valence émotionnelle des mots et la mémoire des enfants",
+          "connaissances": [
+            {
+              "id": "EC41_C03_P06_01",
+              "intitule": "Chez l’adulte, l’information émotionnelle est mieux mémorisée que l’information neutre : c’est la facilitation mnésique émotionnelle (Emotional Enhancement of Memory, EEM), observée en rappel libre et en reconnaissance."
+            },
+            {
+              "id": "EC41_C03_P06_02",
+              "intitule": "Chez l’enfant, l’effet de l’émotion a surtout été étudié avec le paradigme DRM (listes de mots associés à un leurre critique non présenté, permettant d’étudier vrais et faux souvenirs) et avec du matériel négatif ; les mots positifs n’avaient jamais été directement comparés aux mots neutres."
+            },
+            {
+              "id": "EC41_C03_P06_03",
+              "intitule": "L’objectif de l’étude est de contribuer à la connaissance de l’effet de l’émotion sur la mémoire en étudiant la mémoire des mots positifs chez des enfants de sept et neuf ans, pour des applications dans les apprentissages scolaires et sociaux."
+            },
+            {
+              "id": "EC41_C03_P06_04",
+              "intitule": "L’hypothèse initiale prévoit une supériorité des mots positifs sur les mots neutres, essentiellement à neuf ans, car entre sept et neuf ans les enfants passeraient d’un traitement phonologique à un traitement sémantique des mots (Dewhurst & Robinson, 2004)."
+            },
+            {
+              "id": "EC41_C03_P06_05",
+              "intitule": "Deux tâches de mémoire sont utilisées : un rappel libre (Expérience 1) et une reconnaissance (Expérience 2), car l’effet de l’émotion peut dépendre de la tâche."
+            },
+            {
+              "id": "EC41_C03_P06_06",
+              "intitule": "Le plan est mixte : l’âge (7 versus 9 ans) est une variable inter-sujets invoquée et le type de mots (positifs versus neutres) une variable intra-sujet ; la VD est la proportion de mots rappelés ou reconnus."
+            },
+            {
+              "id": "EC41_C03_P06_07",
+              "intitule": "Le matériel est contrôlé : les mots, tous concrets, ont été évalués sur la valence et l’arousal par des enfants des âges étudiés (échelle SAM), puis appariés entre conditions sur la fréquence écrite, la valeur d’imagerie et la longueur, tandis que valence et arousal diffèrent entre mots positifs et neutres."
+            },
+            {
+              "id": "EC41_C03_P06_08",
+              "intitule": "Le contrôle de l’ordre passe par plusieurs ordres de présentation, la place des mots étant contrôlée, des mots tampons en début de liste, et dans l’Expérience 2 le contrebalancement du statut des blocs (cibles ou distracteurs)."
+            },
+            {
+              "id": "EC41_C03_P06_09",
+              "intitule": "Dans l’Expérience 1 (54 enfants, rappel libre de deux listes de huit mots), les enfants de neuf ans rappellent davantage de mots que ceux de sept ans et les mots positifs sont mieux rappelés que les mots neutres, sans interaction entre âge et type de mots."
+            },
+            {
+              "id": "EC41_C03_P06_10",
+              "intitule": "Le résultat inattendu de la facilitation dès sept ans suggère que les enfants de sept ans traitent déjà les caractéristiques sémantiques des mots émotionnels ; l’analyse des intrusions (peu nombreuses, aucune de valence négative) va dans ce sens."
+            },
+            {
+              "id": "EC41_C03_P06_11",
+              "intitule": "Dans l’Expérience 2 (62 enfants, reconnaissance « vu / pas vu » après une tâche distractive), les mots positifs conduisent à plus de bonnes réponses que les mots neutres, sans effet d’âge ni interaction."
+            },
+            {
+              "id": "EC41_C03_P06_12",
+              "intitule": "La reconnaissance est aussi évaluée par la théorie de détection du signal : d’ estime la capacité à discriminer cibles et distracteurs, et β le critère de décision (β > 1 critère libéral, β < 1 critère conservateur, β = 1 absence de biais)."
+            },
+            {
+              "id": "EC41_C03_P06_13",
+              "intitule": "Les enfants ne font pas plus de fausses reconnaissances pour les mots positifs que pour les neutres (ils en font même moins), ce qui ne confirme pas l’explication de l’EEM par la seule densité du réseau sémantique."
+            },
+            {
+              "id": "EC41_C03_P06_14",
+              "intitule": "La facilitation mnésique pour les mots positifs dès sept ans est robuste car elle apparaît dans les deux tâches ; elle atteste d’une « invariance développementale » qui permet de proposer un modèle unique de la mémoire des mots émotionnels chez l’enfant et chez l’adulte."
+            },
+            {
+              "id": "EC41_C03_P06_15",
+              "intitule": "Les auteurs maintiennent une explication sémantique de l’EEM : les items émotionnels auraient une représentation sémantique plus riche et seraient plus distinctifs (distinctivité absolue et relative) que les items neutres (Talmi et al., 2007)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC41_C04",
+      "titre": "Cours 4 — Méthodologies qualitatives",
+      "source": "Borst & Cachia (2022) ch. 1 Les méthodes descriptives ; Cours Méthodologie du cas unique (Labat) ; Pry (2007) ; Cours Méthodologie du questionnaire (Garcia)",
+      "parties": [
+        {
+          "titre": "1. Les méthodes descriptives et l’observation (Borst & Cachia, 2022)",
+          "connaissances": [
+            {
+              "id": "EC41_C04_P01_01",
+              "intitule": "Les méthodes descriptives (observation, enquête, entretien, étude de cas) servent à décrire et comprendre le fonctionnement mental et les comportements dans leur globalité, sans rendre compte de liens de causalité, et sont sujettes à des biais méthodologiques à contrôler."
+            },
+            {
+              "id": "EC41_C04_P01_02",
+              "intitule": "L’observation scientifique se distingue de l’observation quotidienne : elle s’opère dans des conditions définies, de façon systématique et objective, et les observations sont enregistrées et archivées pour être analysées ultérieurement (en raison du risque de faux souvenirs)."
+            },
+            {
+              "id": "EC41_C04_P01_03",
+              "intitule": "L’observation est parfois un préalable à des recherches prédictives et expérimentales : on relève les comportements, leur fréquence et leur ordre d’apparition avant d’étudier ce qu’ils prédisent et ce qui les cause."
+            },
+            {
+              "id": "EC41_C04_P01_04",
+              "intitule": "Les types d’observation varient selon le degré d’implication de l’observateur et le caractère naturel de la situation : naturaliste, participante ou structurée."
+            },
+            {
+              "id": "EC41_C04_P01_05",
+              "intitule": "L’observation naturaliste observe les individus dans leur milieu naturel, sans interaction ni modification de la situation, pour décrire et quantifier leurs comportements spontanés (observateur caché derrière une vitre sans tain ou caméra cachée) ; elle permet d’étudier des comportements incompatibles avec l’éthique expérimentale, comme le harcèlement scolaire (O’Connell, Pepler et Craig)."
+            },
+            {
+              "id": "EC41_C04_P01_06",
+              "intitule": "Dans l’observation participante, le chercheur a un rôle actif, parfois sans informer les individus observés pour préserver le naturel de leurs comportements, ce qui soulève des questions éthiques (vie privée, consentement éclairé, obtenu à la fin de l’étude)."
+            },
+            {
+              "id": "EC41_C04_P01_07",
+              "intitule": "L’étude de Festinger, Riecken et Schachter (1956) auprès d’une secte dont la prophétie de fin du monde ne s’est pas réalisée illustre l’observation participante et a contribué à valider la théorie de la dissonance cognitive."
+            },
+            {
+              "id": "EC41_C04_P01_08",
+              "intitule": "Dans l’observation structurée, le chercheur crée lui-même la situation, ce qui donne à tous les individus une chance égale de présenter le comportement étudié et permet un meilleur contrôle ; la tâche de gratification différée (guimauve, Mischel) en est un exemple."
+            },
+            {
+              "id": "EC41_C04_P01_09",
+              "intitule": "Le codage et la quantification des comportements observés (fréquence, durée) peuvent se faire pendant ou après l’observation, à partir d’une liste préalable de comportements d’intérêt issue d’observations antérieures."
+            },
+            {
+              "id": "EC41_C04_P01_10",
+              "intitule": "L’échantillonnage des événements consiste à coter le nombre d’occurrences d’un comportement particulier ; l’échantillonnage temporel divise l’observation en séquences de même durée et relève, pour chacune, l’apparition de comportements-cibles définis a priori."
+            },
+            {
+              "id": "EC41_C04_P01_11",
+              "intitule": "Les observations naturaliste et participante n’ont pas de contrôle des facteurs qui influencent les comportements : on ne peut conclure sur la causalité, mais elles font émerger des hypothèses et peuvent réfuter des théories."
+            },
+            {
+              "id": "EC41_C04_P01_12",
+              "intitule": "Le biais de l’observateur (attentes qui faussent les observations) se contrôle par une liste précise de comportements, une formation des observateurs et l’estimation de la fidélité inter-observateurs (proportion de codages identiques entre observateurs)."
+            },
+            {
+              "id": "EC41_C04_P01_13",
+              "intitule": "La réactivité du participant (comportement modifié parce qu’il se sait observé) se contrôle en évitant que les participants remarquent qu’ils sont observés."
+            }
+          ]
+        },
+        {
+          "titre": "2. Les enquêtes",
+          "connaissances": [
+            {
+              "id": "EC41_C04_P02_01",
+              "intitule": "L’enquête mesure les opinions, attitudes et croyances des individus en leur posant directement des questions, sur un échantillon représentatif de la population parente (face à face, téléphone, courrier, électronique ou Internet)."
+            },
+            {
+              "id": "EC41_C04_P02_02",
+              "intitule": "Une question ouverte ne propose aucun choix de réponse : elle ne contraint pas la réponse et fait émerger des réponses inattendues, mais sa cotation exige de définir des catégories (par exemple par analyse de contenu)."
+            },
+            {
+              "id": "EC41_C04_P02_03",
+              "intitule": "Une question fermée fait choisir parmi un nombre limité de réponses ; les enquêtes enchaînent souvent des questions ouvertes puis fermées pour obtenir des informations de plus en plus précises."
+            },
+            {
+              "id": "EC41_C04_P02_04",
+              "intitule": "L’échelle de Likert est une question à choix multiples dont les réponses sont ordonnées sur un continuum (de « très satisfait » à « très insatisfait ») ; chez l’enfant, les nombres peuvent être remplacés par des smileys."
+            },
+            {
+              "id": "EC41_C04_P02_05",
+              "intitule": "Dans les enquêtes, la représentativité de l’échantillon est critique, alors que dans la plupart des études expérimentales l’échantillon est de convenance (par exemple des étudiants de psychologie)."
+            },
+            {
+              "id": "EC41_C04_P02_06",
+              "intitule": "L’échantillonnage aléatoire simple tire au hasard n individus dans la population parente (chacun a une chance égale d’être sélectionné) ; ses limites sont l’absence possible de caractéristiques importantes dans l’échantillon et l’inadéquation aux très grandes populations."
+            },
+            {
+              "id": "EC41_C04_P02_07",
+              "intitule": "L’échantillonnage aléatoire stratifié reflète la proportion de chaque sous-groupe de la population parente (par exemple 90 femmes et 10 hommes pour une population féminine à 90 %) ; la difficulté est de choisir les strates pertinentes."
+            },
+            {
+              "id": "EC41_C04_P02_08",
+              "intitule": "L’échantillonnage en grappes sélectionne aléatoirement des groupes d’individus partageant des caractéristiques communes ; c’est la méthode la plus adaptée aux grandes populations et celle des instituts de sondage."
+            },
+            {
+              "id": "EC41_C04_P02_09",
+              "intitule": "Les biais des enquêtes sont la représentativité de l’échantillon, la désirabilité sociale (donner la réponse que l’on croit devoir fournir) et la formulation des questions (ambiguës, suggestives ou contradictoires), d’où un prétest sur un petit échantillon."
+            }
+          ]
+        },
+        {
+          "titre": "3. Les entretiens",
+          "connaissances": [
+            {
+              "id": "EC41_C04_P03_01",
+              "intitule": "L’entretien donne accès à des informations biographiques, aux événements de vie, croyances, représentations et émotions, surtout en psychologie clinique ; il existe trois grands types : directif, semi-directif et non directif."
+            },
+            {
+              "id": "EC41_C04_P03_02",
+              "intitule": "Dans l’entretien directif, l’ordre et la formulation des questions sont définis avant l’entretien (typique des enquêtes) ; il met en confiance et permet de reformuler, mais il est jugé peu informatif en recherche clinique psychanalytique car il limite le récit propre de l’individu."
+            },
+            {
+              "id": "EC41_C04_P03_03",
+              "intitule": "Dans l’entretien semi-directif, le chercheur dispose d’un guide de questions préparées mais décide de leur ordre et du moment de les poser ; en clinique, les questions servent de trame au récit de l’individu."
+            },
+            {
+              "id": "EC41_C04_P03_04",
+              "intitule": "La méthode clinique piagétienne utilise l’entretien semi-directif pour tester des hypothèses sur le développement intellectuel de l’enfant autour d’un problème, en s’adaptant au vocabulaire de l’enfant, en demandant de justifier ses réponses et en observant ses réactions aux contre-suggestions."
+            },
+            {
+              "id": "EC41_C04_P03_05",
+              "intitule": "Dans l’entretien non directif (principe de non-directivité de Rogers), le chercheur définit une problématique et une consigne, laisse l’individu développer son récit, respecte les silences et relance par reformulation ; il prépare quand même un guide comprenant la consigne et les axes thématiques."
+            },
+            {
+              "id": "EC41_C04_P03_06",
+              "intitule": "L’analyse de contenu vise à révéler le sens du discours en identifiant les catégories sémantiques présentes, à partir d’un enregistrement intégral de l’entretien."
+            },
+            {
+              "id": "EC41_C04_P03_07",
+              "intitule": "L’analyse de contenu thématique se fait en trois temps : déterminer des thèmes à partir d’une première lecture du corpus, construire une grille d’analyse en catégories et sous-catégories, puis coder chaque entretien avec cette grille."
+            },
+            {
+              "id": "EC41_C04_P03_08",
+              "intitule": "L’analyse lexicale et syntaxique complète l’analyse sémantique (fréquence de mots, de verbes, voix passive ou active) ; le discours des personnes alexithymiques présente par exemple plus de phrases passives et de « on » que de « je »."
+            },
+            {
+              "id": "EC41_C04_P03_09",
+              "intitule": "Les biais des entretiens sont l’influence du chercheur sur les réponses, l’omission d’informations par l’individu (désirabilité sociale, surtout si les caractéristiques de l’enquêteur diffèrent de celles de la personne), l’oubli de questions ou d’axes par le chercheur et l’insistance sur les thèmes conformes à son hypothèse ; la méthode exige donc une formation longue."
+            }
+          ]
+        },
+        {
+          "titre": "4. L’étude de cas (Borst & Cachia, 2022)",
+          "connaissances": [
+            {
+              "id": "EC41_C04_P04_01",
+              "intitule": "L’étude de cas est une description ou une analyse détaillée d’un cas (un individu, mais aussi un groupe, une institution ou un peuple), fondée sur l’observation ou une série d’entretiens, parfois complétée par une analyse quantitative (tests psychologiques)."
+            },
+            {
+              "id": "EC41_C04_P04_02",
+              "intitule": "L’étude de cas vise à rendre compte de la singularité et de la complexité du cas en présentant le plus de détails possibles ; elle est aussi utilisée en médecine, neurologie, psychiatrie et sociologie."
+            },
+            {
+              "id": "EC41_C04_P04_03",
+              "intitule": "Les études de cas ne renseignent pas sur la causalité, mais elles font émerger des hypothèses à tester par la méthode expérimentale, proposent de nouvelles approches thérapeutiques (Freud), décrivent des pathologies rares et peuvent réfuter ou valider un postulat théorique."
+            },
+            {
+              "id": "EC41_C04_P04_04",
+              "intitule": "La psychologie est une discipline avant tout nomothétique (recherche de lois générales) ; l’étude de cas la complète, dans une perspective clinique, en s’intéressant à la singularité de chaque individu."
+            },
+            {
+              "id": "EC41_C04_P04_05",
+              "intitule": "Parmi les études de cas célèbres figurent Anna O. et le petit Hans (Freud), l’homme qui prenait sa femme pour un chapeau (Sacks), l’homme dont le monde volait en éclats (Luria) et Phinéas Gage (Harlow)."
+            },
+            {
+              "id": "EC41_C04_P04_06",
+              "intitule": "Le cas de Phinéas Gage (barre de fer traversant le crâne en 1848, personnalité transformée) a conduit les Damasio à relier une lésion du cortex préfrontal ventromédian à des déficits de prise de décision et d’adaptation sociale, puis, avec des recherches expérimentales, à la théorie des marqueurs somatiques."
+            },
+            {
+              "id": "EC41_C04_P04_07",
+              "intitule": "Les deux biais de l’étude de cas sont l’ancrage théorique du chercheur, qui influence la description du cas, et l’altération possible des souvenirs du patient, dont le récit ne reflète que partiellement la réalité de son passé."
+            }
+          ]
+        },
+        {
+          "titre": "5. La méthodologie du cas unique (Labat ; Pry, 2007)",
+          "connaissances": [
+            {
+              "id": "EC41_C04_P05_01",
+              "intitule": "L’étude d’un cas unique peut prendre la forme d’une présentation biographique (souvent d’un sujet exceptionnel), d’une production de savoirs ou d’une prise en charge ; elle traverse toute l’histoire de la psychologie."
+            },
+            {
+              "id": "EC41_C04_P05_02",
+              "intitule": "Le cas unique cherche à dépasser le débat entre psychologie individuelle et psychologie expérimentale : on ne peut taire la variabilité intra-individuelle ni écraser l’évolution des performances par la normalisation de la mesure."
+            },
+            {
+              "id": "EC41_C04_P05_03",
+              "intitule": "Les performances moyennes d’un groupe traduisent le comportement d’un sujet « idéal » qui ne correspond à aucun des individus du groupe ; en psychopathologie, il est de plus difficile de réunir beaucoup de sujets comparables (Sidman ; Molenaar)."
+            },
+            {
+              "id": "EC41_C04_P05_04",
+              "intitule": "La psychologie différentielle étudie les différences entre individus (variabilité inter-individuelle), pour un même individu (variabilité intra-individuelle) et entre groupes relativement homogènes (variabilité inter-groupes)."
+            },
+            {
+              "id": "EC41_C04_P05_05",
+              "intitule": "Aujourd’hui, le cas unique s’appuie sur un plan quasi-expérimental, utilisé en pratique clinique (neuropsychologie cognitive, par exemple patients alexiques) et de plus en plus pour l’étude du développement atypique ; les SCED (Single Case Experimental Designs) pallient les biais liés à l’hétérogénéité des patients et à l’absence de groupe contrôle."
+            },
+            {
+              "id": "EC41_C04_P05_06",
+              "intitule": "Les biographies d’enfants (Héroard pour Louis XIII, Darwin, Preyer, Taine, Binet, Piaget sur ses trois enfants) sont un genre ancien ; chez les enfants « exceptionnels », cette démarche empirique et non formalisée est difficilement exploitable scientifiquement car biaisée par les représentations de l’observateur."
+            },
+            {
+              "id": "EC41_C04_P05_07",
+              "intitule": "Pry (2007) montre que des cas uniques ont ouvert des questions nouvelles (réaction d’orientation chez un bébé anencéphalique, conscience de soi chez des jumelles siamoises, cognition spatiale d’une enfant aveugle, acquisition de la marche, peur conditionnée du petit Albert de Watson), mais que leurs généralisations ont souvent été abusives."
+            },
+            {
+              "id": "EC41_C04_P05_08",
+              "intitule": "Le choix du cas se fait sur la base d’un profil cognitif cible ou d’une lésion cérébrale (fonctions atteintes et préservées)."
+            },
+            {
+              "id": "EC41_C04_P05_09",
+              "intitule": "Un plan d’intervention à cas unique respecte deux règles : n’introduire qu’une variable à la fois et établir un niveau de base du comportement à modifier (phase A) avant l’intervention (phase B, la VI)."
+            },
+            {
+              "id": "EC41_C04_P05_10",
+              "intitule": "Les principes du SCED sont : au moins 3 mesures avant l’intervention puis pendant, juste après et à distance, au moins 5 mesures par sujet, réplication de l’effet à au moins 3 moments, randomisation du moment d’introduction de l’intervention et de l’ordre des sujets ; la puissance vient du nombre de mesures répétées et non du nombre de sujets."
+            },
+            {
+              "id": "EC41_C04_P05_11",
+              "intitule": "Les statistiques inférentielles classiques ne sont pas pertinentes pour comparer les mesures d’un même sujet (elles dépendent les unes des autres) : le chercheur fixe des critères cliniques de changement significatif."
+            },
+            {
+              "id": "EC41_C04_P05_12",
+              "intitule": "Les avantages du cas unique sont d’offrir une alternative aux études de groupes, d’initier des questions de recherche, de fournir des données très précises, de décrire un comportement global, d’identifier les capacités préservées ou résiduelles et de mesurer le changement inter- et intra-individuel."
+            },
+            {
+              "id": "EC41_C04_P05_13",
+              "intitule": "Les limites du cas unique sont la difficulté de généralisation (malgré des techniques comme le bootstrap), des propositions théoriques trop générales, la difficulté de trouver des cas guidés par des hypothèses, de déterminer les causes et de cibler les variables contrôles."
+            },
+            {
+              "id": "EC41_C04_P05_14",
+              "intitule": "Le plan A-B mesure la différence entre niveau de base et intervention, mais ne permet pas d’attribuer la différence à B faute de contrôle de l’histoire ou du développement du sujet."
+            },
+            {
+              "id": "EC41_C04_P05_15",
+              "intitule": "Les plans avec retrait de l’intervention (A-B-A, A-A-B-A, A-B-A-B, A-B-A-B-B’-B’’-B’’’, A-B-C-B-C) permettent d’étudier la relation d’apprentissage et les effets combinés de plusieurs variables ; le retrait pose un problème éthique et la difficulté de distinguer développement et apprentissage."
+            },
+            {
+              "id": "EC41_C04_P05_16",
+              "intitule": "Les plans sans retrait sont le plan à niveaux de base multiples (comportement évalué dans différents contextes), le plan avec alternance d’interventions et le plan à changement de critère (introduction séquentielle de modules, chaque phase servant de niveau de base à la suivante)."
+            },
+            {
+              "id": "EC41_C04_P05_17",
+              "intitule": "Les comparaisons possibles en cas unique sont : groupe expérimental versus groupe contrôle (appariement en âge chronologique ou sur une compétence), sujet versus norme (étalonnage), sujet versus groupe contrôle restreint, sujet versus sujet contrôle (appariement strict sauf la VI) et sujet versus lui-même (impact d’une intervention)."
+            }
+          ]
+        },
+        {
+          "titre": "6. Construire un questionnaire (Garcia)",
+          "connaissances": [
+            {
+              "id": "EC41_C04_P06_01",
+              "intitule": "Le questionnaire est un instrument de mesure composé d’un ensemble organisé d’items visant à recueillir, de façon standardisée, des informations sur un ou plusieurs construits, c’est-à-dire des entités théoriques non directement observables inférées à partir d’indicateurs (anxiété, dépression, estime de soi, impulsivité, attachement, empathie)."
+            },
+            {
+              "id": "EC41_C04_P06_02",
+              "intitule": "Un questionnaire peut mesurer des traits, des états psychiques, des comportements, des processus, des symptômes, des attitudes et croyances, des expériences de vie, des intérêts vocationnels ou des ressentis ; il repose sur des jugements subjectifs médiés par le langage et des capacités de compréhension minimales."
+            },
+            {
+              "id": "EC41_C04_P06_03",
+              "intitule": "Le questionnaire n’est ni un test d’efficience cognitive (Wechsler), ni une épreuve projective (Rorschach, TAT) fondée sur la logique stimulus/réponse, ni une mesure de ce qui est directement observable, ni une appréciation des connaissances."
+            },
+            {
+              "id": "EC41_C04_P06_04",
+              "intitule": "L’auto-évaluation consiste à répondre soi-même sur soi ; l’hétéro-évaluation à faire répondre quelqu’un qui connaît bien la personne (par exemple un enseignant) ; de nombreux outils proposent les deux versions pour croiser les regards."
+            },
+            {
+              "id": "EC41_C04_P06_05",
+              "intitule": "La passation peut se faire en autonomie ou en entretien, avec supervision du chercheur, en classe, de manière ponctuelle ou longitudinale (mêmes questions, références temporelles ajustées)."
+            },
+            {
+              "id": "EC41_C04_P06_06",
+              "intitule": "Étape 1 — définir son objet : préciser ce que l’on mesure, auprès de qui, dans quel contexte, l’apport par rapport aux questionnaires existants et le modèle théorique de référence ; définir l’objet suppose aussi de distinguer trait ou état, stable ou transitoire, général ou contextualisé (anxiété-trait ≠ anxiété-état)."
+            },
+            {
+              "id": "EC41_C04_P06_07",
+              "intitule": "Avant de créer un questionnaire, on vérifie qu’il n’en existe pas déjà un validé ; définir son objet, c’est « réduire sans trahir », par une délimitation argumentée."
+            },
+            {
+              "id": "EC41_C04_P06_08",
+              "intitule": "Étape 2 — élaborer les items : on peut s’appuyer sur des enquêtes préalables décrivant des situations vécues, et respecter les principes de non-ambiguïté, d’unidimensionnalité (un seul construit, vocabulaire accessible, pas d’items doubles), d’économie (énoncés simples, négations minorées) et d’exactitude formelle."
+            },
+            {
+              "id": "EC41_C04_P06_09",
+              "intitule": "Il faut distinguer les questions de fait (cerner un comportement) des questions d’opinion (jugement) ; on ancre la question dans un cadre temporel précis (« hier soir ») et on évite « généralement », qui conduit à répondre par une représentation de soi."
+            },
+            {
+              "id": "EC41_C04_P06_10",
+              "intitule": "La formulation des questions influence les réponses (effet d’imposition de problématique) : les modalités de réponse ne doivent désavantager aucune réponse a priori, les mots ne sont jamais neutres (« interdire » versus « autoriser »), les mots introductifs changent le sens (« Pensez-vous que… » plutôt que « Est-ce que… ») et les négations et doubles négations sont à éviter (De Singly, 2020)."
+            },
+            {
+              "id": "EC41_C04_P06_11",
+              "intitule": "On prévoit idéalement des entretiens préalables pour recueillir les mots de la population visée et une catégorie « autres » pour les réponses imprévues."
+            },
+            {
+              "id": "EC41_C04_P06_12",
+              "intitule": "L’ordre des questions s’approche d’une conversation : des questions générales et peu sensibles vers les plus sensibles, les plus centrales assez tôt, les questions sociodémographiques souvent à la fin et des questions filtres pour rediriger les répondants."
+            },
+            {
+              "id": "EC41_C04_P06_13",
+              "intitule": "Un construit est rarement mesuré par un seul item : multiplier les items sous des formulations variées permet de l’approcher par plusieurs angles, de réduire la dépendance à une formulation, de contrôler les réponses automatiques, d’obtenir un score composite plus fiable et de tester la cohérence interne."
+            },
+            {
+              "id": "EC41_C04_P06_14",
+              "intitule": "Les modalités de réponse sont binaires (oui/non, vrai/faux : claires mais sans nuance) ou dimensionnelles (échelle de Likert en fréquence ou en intensité : nuancée mais plus délicate à coter)."
+            },
+            {
+              "id": "EC41_C04_P06_15",
+              "intitule": "Les questions ouvertes permettent de construire plusieurs variables, mais l’information est fragile (dépend du codeur), dispersée ou incodable."
+            },
+            {
+              "id": "EC41_C04_P06_16",
+              "intitule": "Étape 3 — formuler les consignes : elles expliquent ce qui est attendu, la période de référence et la manière de répondre, rassurent en garantissant anonymat et confidentialité, et doivent être suivies scrupuleusement (standardisation)."
+            },
+            {
+              "id": "EC41_C04_P06_17",
+              "intitule": "Étape 4 — le prétest, auprès d’un petit groupe de la population cible, repère les questions mal comprises ou jugées intrusives, vérifie le vocabulaire, mesure la durée de passation (à ne pas dépasser 35 minutes), observe l’effet de halo et recueille les remarques des répondants."
+            },
+            {
+              "id": "EC41_C04_P06_18",
+              "intitule": "Étape 5 — l’administration suit un principe de standardisation : les enquêteurs ne modifient, ne suppriment ni n’ajoutent de questions."
+            },
+            {
+              "id": "EC41_C04_P06_19",
+              "intitule": "Étape 6 — le traitement des données code les réponses (valeurs numériques, feuille de codage, codage a posteriori pour les questions ouvertes), calcule des scores globaux ou par dimension et les compare à des normes (étalonnages), à des grilles ou à des seuils ; on peut aussi découper l’échantillon en quartiles ou déciles."
+            },
+            {
+              "id": "EC41_C04_P06_20",
+              "intitule": "Points de vigilance : un score élevé n’est pas un trouble, un seuil n’est pas une entité clinique, un profil n’est pas une structure psychique, et le sujet répond dans un cadre imposé (items, modalités, langage proposés)."
+            },
+            {
+              "id": "EC41_C04_P06_21",
+              "intitule": "La tendance à l’acquiescement (préférer les réponses positives) se contourne par des items à choix multiples ou par la formulation négative de la moitié des items d’un même construit."
+            },
+            {
+              "id": "EC41_C04_P06_22",
+              "intitule": "La désirabilité sociale (se montrer sous son meilleur jour) se limite en évitant les items suggérant une réponse préférable, en présentant des paires d’items de désirabilité équivalente, en prévenant que la falsification sera détectée ou en intégrant une échelle de désirabilité sociale."
+            }
+          ]
+        },
+        {
+          "titre": "7. Qualités psychométriques, adaptation et limites du questionnaire",
+          "connaissances": [
+            {
+              "id": "EC41_C04_P07_01",
+              "intitule": "La fidélité d’un questionnaire s’apprécie par la fidélité test-retest, la fidélité par équivalence et la cohérence interne."
+            },
+            {
+              "id": "EC41_C04_P07_02",
+              "intitule": "La fidélité test-retest est la stabilité de la mesure : on administre le même questionnaire à deux moments rapprochés (par exemple une semaine) et on calcule un coefficient de corrélation, jamais égal à 1 à cause de l’erreur de mesure ; la fidélité est correcte à partir de 0,70, satisfaisante à partir de 0,80 et élevée au-dessus de 0,90."
+            },
+            {
+              "id": "EC41_C04_P07_03",
+              "intitule": "La fidélité par équivalence mesure la cohérence entre deux formes parallèles (même forme d’items, contenu différent) par un coefficient d’équivalence ; elle est coûteuse et deux formes ne sont jamais équivalentes à 100 %."
+            },
+            {
+              "id": "EC41_C04_P07_04",
+              "intitule": "La cohérence interne apprécie, pour chaque dimension, la parenté statistique (corrélation) des items ; elle se calcule par la méthode de bissection ou par la méthode des covariances."
+            },
+            {
+              "id": "EC41_C04_P07_05",
+              "intitule": "La méthode de bissection compare deux moitiés de l’instrument comme deux versions parallèles (la séparation pairs/impairs est préférable à première moitié/deuxième moitié) ; elle évite une double administration mais dépend de la façon de couper."
+            },
+            {
+              "id": "EC41_C04_P07_06",
+              "intitule": "La méthode des covariances considère chaque item comme une partie de l’instrument et estime la fidélité du score composite à partir de celle de ses items."
+            },
+            {
+              "id": "EC41_C04_P07_07",
+              "intitule": "Un test est valide s’il mesure bien ce qu’il est censé mesurer ; un questionnaire fidèle mais non valide n’a pas d’utilité ; on distingue validité de contenu, de construit, de critère et prédictive."
+            },
+            {
+              "id": "EC41_C04_P07_08",
+              "intitule": "La validité de contenu évalue si les items sont représentatifs du construit : ils couvrent toutes les facettes essentielles de manière proportionnelle et ne contiennent pas d’items non pertinents ; elle s’appuie sur des experts (coefficients d’accord inter-juges) et des analyses factorielles (règles de Haynes et al.)."
+            },
+            {
+              "id": "EC41_C04_P07_09",
+              "intitule": "La validité de construit vérifie que le questionnaire est congruent avec le modèle théorique qui le fonde (par exemple le NEO-3 et le Big Five), par corrélation avec une autre version (> 0,80), par corrélations convergentes et divergentes et par analyses factorielles exploratoires et confirmatoires."
+            },
+            {
+              "id": "EC41_C04_P07_10",
+              "intitule": "Une validité de construit faible tient soit à l’instrument (mauvaise mesure des construits), soit à la théorie (inadéquate) ; mesurer un construit améliore la compréhension qu’on en a, et inversement."
+            },
+            {
+              "id": "EC41_C04_P07_11",
+              "intitule": "La validité de critère (pragmatique) vérifie que les résultats sont associés à une variable critère (par exemple discriminer des enfants avec ou sans TDAH) ; elle est concomitante (données disponibles ou simultanées) ou prédictive (critère futur)."
+            },
+            {
+              "id": "EC41_C04_P07_12",
+              "intitule": "La validité différentielle exige d’établir la validité de l’instrument pour chaque groupe (âge, sexe, culture, dispositions psychiques), sans quoi l’évaluation pourrait être discriminatoire."
+            },
+            {
+              "id": "EC41_C04_P07_13",
+              "intitule": "La validité incrémentielle est l’apport supplémentaire d’un instrument par rapport aux autres sources d’information déjà disponibles."
+            },
+            {
+              "id": "EC41_C04_P07_14",
+              "intitule": "Pour un dépistage dichotomique, la sensibilité est la proportion de vrais positifs parmi les cas réels (problème : faux négatifs) et la spécificité la proportion de vrais négatifs parmi les non-cas (problème : faux positifs) ; elles sont comprises entre 0 et 1 et l’une ne garantit pas l’autre."
+            },
+            {
+              "id": "EC41_C04_P07_15",
+              "intitule": "Traduire un questionnaire n’est pas l’adapter : la démarche de Beaton et al. comprend traduction indépendante par au moins deux traducteurs, synthèse, traduction inverse (back-translation), examen par un comité d’experts, prétests et évaluation des qualités psychométriques de la version finale."
+            },
+            {
+              "id": "EC41_C04_P07_16",
+              "intitule": "Trois types de biais interculturels sont à surveiller : biais de construit (le construit n’a pas le même sens selon les cultures), biais de méthode (échantillonnage, familiarité avec le style de réponse) et biais d’items (propriétés statistiques différentes selon les cultures)."
+            },
+            {
+              "id": "EC41_C04_P07_17",
+              "intitule": "Les atouts du questionnaire sont sa rapidité pour sonder un large échantillon et sa flexibilité pour explorer des phénomènes non observables (intimité, opinion) ; en ligne, il offre aussi questions filtres automatisées, enregistrement instantané et affichage limitant la contamination entre items."
+            },
+            {
+              "id": "EC41_C04_P07_18",
+              "intitule": "Les limites du questionnaire sont la surreprésentation des personnes très scolarisées, la dépendance aux capacités linguistiques, la fatigue des répondants, les défenses psychiques, les données manquantes, les biais de réponse et l’effet de l’interviewer qui renforce la désirabilité sociale."
+            },
+            {
+              "id": "EC41_C04_P07_19",
+              "intitule": "Les questionnaires validés ont des auteurs : certains sont libres de droit, d’autres protégés (autorisation à demander), d’autres commercialisés par des éditeurs de tests (ECPA en France, Hogrefe, Pearson)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC41_C05",
+      "titre": "Cours 5 — Initiation à l’analyse descriptive des données",
+      "source": "Howell (2008) ch. 1 Concepts de base ; Howell ch. 3 La distribution normale ; Réponses Howell ; Cours Paramètres de position et de dispersion (Labat) ; Représentations graphiques (nominale, ordinale, continue, deux variables) ; Applications Excel et JAMOVI",
+      "parties": [
+        {
+          "titre": "1. Concepts de base (Howell, ch. 1)",
+          "connaissances": [
+            {
+              "id": "EC41_C05_P01_01",
+              "intitule": "Une population est l’ensemble des événements (scores, revenus, vitesses…) qui intéressent le chercheur ; elle peut être petite, très vaste mais finie, ou infinie."
+            },
+            {
+              "id": "EC41_C05_P01_02",
+              "intitule": "On ne mesure presque jamais une population entière : on prélève un échantillon d’observations pour inférer les caractéristiques de la population."
+            },
+            {
+              "id": "EC41_C05_P01_03",
+              "intitule": "Dans un échantillon aléatoire, chaque élément de la population a une chance égale d’être choisi."
+            },
+            {
+              "id": "EC41_C05_P01_04",
+              "intitule": "Un échantillon non aléatoire peut manquer de validité externe : ses estimations ne sont crédibles que s’il reflète la population visée, et il faut être prudent dans l’interprétation."
+            },
+            {
+              "id": "EC41_C05_P01_05",
+              "intitule": "Selon l’objectif du chercheur, un même ensemble de scores peut être un échantillon (pour l’un) ou une population (pour un autre) : la définition de la population dépend de ce qu’on souhaite étudier."
+            },
+            {
+              "id": "EC41_C05_P01_06",
+              "intitule": "La répartition aléatoire des sujets dans les groupes de traitement est essentielle à la validité interne de l’expérience ; en pratique, elle est généralement plus importante que le tirage aléatoire de l’échantillon."
+            },
+            {
+              "id": "EC41_C05_P01_07",
+              "intitule": "Une variable est une propriété d’un objet ou d’un événement qui peut prendre différentes valeurs (couleur des cheveux, confiance en soi, sexe…)."
+            },
+            {
+              "id": "EC41_C05_P01_08",
+              "intitule": "Les variables discrètes ne prennent qu’un nombre limité de valeurs (sexe, classe) ; les variables continues peuvent prendre, au moins en théorie, n’importe quelle valeur entre les bornes de l’échelle (âge, score d’autosatisfaction)."
+            },
+            {
+              "id": "EC41_C05_P01_09",
+              "intitule": "Les données de mesure (quantitatives) sont des résultats de mesure (points à un test, poids, scores sur une échelle)."
+            },
+            {
+              "id": "EC41_C05_P01_10",
+              "intitule": "Les données catégorielles (qualitatives) consistent en des fréquences par catégorie (par exemple 34 femmes et 26 hommes)."
+            },
+            {
+              "id": "EC41_C05_P01_11",
+              "intitule": "La variable indépendante est manipulée par l’expérimentateur (par exemple l’appartenance à un groupe) ; les variables dépendantes sont les données mesurées, généralement mais pas toujours quantitatives."
+            },
+            {
+              "id": "EC41_C05_P01_12",
+              "intitule": "La statistique descriptive vise à décrire un ensemble de données : tracer un graphique, calculer des moyennes et autres indices, repérer les scores extrêmes ou les distributions inhabituelles."
+            },
+            {
+              "id": "EC41_C05_P01_13",
+              "intitule": "L’analyse exploratoire de données (Tukey) insiste sur l’examen détaillé des données avant de recourir à des procédures plus élaborées."
+            },
+            {
+              "id": "EC41_C05_P01_14",
+              "intitule": "L’inférence statistique cherche à tirer des conclusions sur la population à partir des caractéristiques d’un échantillon."
+            },
+            {
+              "id": "EC41_C05_P01_15",
+              "intitule": "Un paramètre est une mesure qui se réfère à l’ensemble d’une population ; la même mesure calculée sur un échantillon s’appelle une statistique, et c’est une estimation du paramètre."
+            }
+          ]
+        },
+        {
+          "titre": "2. Les échelles de mesure (Howell, ch. 1)",
+          "connaissances": [
+            {
+              "id": "EC41_C05_P02_01",
+              "intitule": "L’échelle nominale ne classe pas selon une dimension : elle attribue des étiquettes de catégories (sexe, appartenance politique, numéros de dossard)."
+            },
+            {
+              "id": "EC41_C05_P02_02",
+              "intitule": "L’échelle ordinale classe les personnes, objets ou événements le long d’un continuum, sans supposer que les différences entre points de l’échelle soient égales (exemple : l’échelle de stress de vie de Holmes et Rahe)."
+            },
+            {
+              "id": "EC41_C05_P02_03",
+              "intitule": "L’échelle d’intervalles permet de parler de différences entre points de l’échelle (une différence de 5 degrés Celsius a la même signification partout), mais pas de rapports (20° n’est pas deux fois 10°)."
+            },
+            {
+              "id": "EC41_C05_P02_04",
+              "intitule": "L’échelle de rapports possède un vrai point zéro (absence de la chose mesurée) et permet de parler de rapports (longueur, volume, temps)."
+            },
+            {
+              "id": "EC41_C05_P02_05",
+              "intitule": "Le type d’échelle dépend de la variable sous-jacente que l’on mesure et non des nombres eux-mêmes : en degrés Celsius, la température est une échelle d’intervalles pour l’activité moléculaire mais pas pour le confort."
+            },
+            {
+              "id": "EC41_C05_P02_06",
+              "intitule": "En psychologie, le type d’échelle d’un questionnaire (par exemple d’angoisse) est rarement évident : un score peut être traité comme rapports, intervalles ou simplement ordinal, et c’est à l’utilisateur de décider quelle échelle convient le mieux."
+            },
+            {
+              "id": "EC41_C05_P02_07",
+              "intitule": "Pour Howell, les tests statistiques opèrent sur des nombres quelle que soit l’échelle ; le problème est méthodologique : il faut se demander si les résultats statistiques sont pertinents pour l’objet que l’on pense mesurer."
+            }
+          ]
+        },
+        {
+          "titre": "3. Les paramètres de position (Labat)",
+          "connaissances": [
+            {
+              "id": "EC41_C05_P03_01",
+              "intitule": "Il existe deux sortes de paramètres : de position ou de 1er ordre (moyenne, mode, médiane), qui donnent la valeur centrale et l’ordre de grandeur de la série, et de dispersion ou de 2d ordre (variance, écart-type, quantiles), qui précisent la dispersion autour de la valeur centrale."
+            },
+            {
+              "id": "EC41_C05_P03_02",
+              "intitule": "La moyenne est la somme des valeurs divisée par le nombre N de sujets ; pour des données regroupées par modalité, c’est la somme des ni·xi divisée par N (exemple : notes 12, 14, 6, 12 → moyenne 11)."
+            },
+            {
+              "id": "EC41_C05_P03_03",
+              "intitule": "Le mode est la valeur de la variable qui contient l’effectif le plus élevé ; la classe modale est la classe de plus grand effectif."
+            },
+            {
+              "id": "EC41_C05_P03_04",
+              "intitule": "Pour une classe d’intervalle, le mode est estimé par le centre de la classe modale (exemple : classe [8 ; 9] → mode 8,5)."
+            },
+            {
+              "id": "EC41_C05_P03_05",
+              "intitule": "La médiane est la valeur qui partage l’effectif en deux parties égales ; c’est un indicateur insensible aux valeurs extrêmes, contrairement à la moyenne ; la classe médiane est celle qui la contient."
+            },
+            {
+              "id": "EC41_C05_P03_06",
+              "intitule": "Pour une variable discrète, on classe les valeurs par ordre croissant ; si N est impair, la médiane est la valeur de rang (N+1)/2 (exemple : {0,1,2,3,6,7,19} → 3), et si N est pair, la médiane est le milieu entre les deux valeurs centrales (N/2 et N/2+1)."
+            },
+            {
+              "id": "EC41_C05_P03_07",
+              "intitule": "Pour une variable continue, on repère la classe où se situe N/2 grâce aux effectifs cumulés, avec l’hypothèse d’équi-répartition des valeurs à l’intérieur de la classe."
+            },
+            {
+              "id": "EC41_C05_P03_08",
+              "intitule": "Les positions relatives du mode, de la médiane et de la moyenne renseignent sur la distribution : si Mo = Med = Moyenne, la série est symétrique et unimodale ; si Moy < Med < Mo, la distribution est étalée vers la gauche ; si Moy > Med > Mo, elle est étalée vers la droite."
+            }
+          ]
+        },
+        {
+          "titre": "4. Les paramètres de dispersion (Labat)",
+          "connaissances": [
+            {
+              "id": "EC41_C05_P04_01",
+              "intitule": "L’étendue d’une série est la différence entre la plus grande et la plus petite valeur (Xmax − Xmin)."
+            },
+            {
+              "id": "EC41_C05_P04_02",
+              "intitule": "Une même moyenne peut être obtenue avec des dispersions différentes : la moyenne seule n’est pas un outil suffisant pour comprendre le phénomène étudié."
+            },
+            {
+              "id": "EC41_C05_P04_03",
+              "intitule": "La variance décrit la répartition des données autour de la moyenne ; elle est toujours positive ou nulle et se calcule comme la moyenne des carrés moins le carré de la moyenne."
+            },
+            {
+              "id": "EC41_C05_P04_04",
+              "intitule": "L’écart-type est la racine carrée de la variance (variance = écart-type²) ; il représente l’écart moyen par rapport à la moyenne et il est toujours positif ou nul."
+            },
+            {
+              "id": "EC41_C05_P04_05",
+              "intitule": "Pour des données en classes, on calcule les centres de classe, les produits ni·xi et ni·xi² avant de calculer la moyenne puis l’écart-type (exemple de la classe C : N = 40, moyenne 9,35, écart-type 2,93)."
+            },
+            {
+              "id": "EC41_C05_P04_06",
+              "intitule": "Les quantiles d’ordre α sont les modalités pour lesquelles l’effectif cumulé représente la proportion α de l’effectif total."
+            },
+            {
+              "id": "EC41_C05_P04_07",
+              "intitule": "Les quartiles partagent la série en quatre : Q1 = 25 % de l’effectif cumulé, Q2 = 50 % (la médiane), Q3 = 75 % ; les déciles correspondent à i/10 de N et les centiles à i/100 de N."
+            },
+            {
+              "id": "EC41_C05_P04_08",
+              "intitule": "L’intervalle interquartile (Q3 − Q1) regroupe 50 % de l’effectif total (exemple : 11 − 9 = 2)."
+            },
+            {
+              "id": "EC41_C05_P04_09",
+              "intitule": "Dans une distribution suivant la loi normale, moyenne, mode et médiane sont confondus."
+            }
+          ]
+        },
+        {
+          "titre": "5. Les représentations graphiques",
+          "connaissances": [
+            {
+              "id": "EC41_C05_P05_01",
+              "intitule": "Une représentation graphique doit rendre visible le phénomène étudié ; pour une seule variable on choisit un histogramme ou une courbe selon la variable, en respectant la proportionnalité des surfaces aux effectifs."
+            },
+            {
+              "id": "EC41_C05_P05_02",
+              "intitule": "Pour une variable nominale, on utilise un diagramme en barres, en tronçons ou circulaire (camembert) ; une courbe n’aurait pas de sens car les modalités sont indépendantes."
+            },
+            {
+              "id": "EC41_C05_P05_03",
+              "intitule": "Pour une variable nominale, on peut réduire le nombre de modalités en regroupant les données dans une catégorie plus englobante lorsque c’est pertinent."
+            },
+            {
+              "id": "EC41_C05_P05_04",
+              "intitule": "Pour une variable ordinale, on utilise la courbe des fréquences relatives et la courbe des fréquences relatives cumulées ; le diagramme circulaire n’est pas conseillé car il rend l’ordre des modalités peu visible."
+            },
+            {
+              "id": "EC41_C05_P05_05",
+              "intitule": "Pour la variable ordinale, il faut calculer la fréquence de chaque modalité et la fréquence cumulée ; ces deux courbes facilitent la recherche graphique d’indicateurs qui résument les données."
+            },
+            {
+              "id": "EC41_C05_P05_06",
+              "intitule": "Les échelles d’intervalles discrètes (entiers) concernent par exemple les scores de QCM, les jugements sur listes d’items, les battements de cœur ou les scores d’épreuves psychométriques ; les échelles continues concernent par exemple les temps de réaction, les distances ou les concentrations de neuromédiateurs."
+            },
+            {
+              "id": "EC41_C05_P05_07",
+              "intitule": "Pour une variable d’intervalles continue, on utilise l’histogramme, en regroupant les valeurs en classes : l’amplitude de la distribution (maximum − minimum) divisée par le nombre de classes donne l’intervalle de partition."
+            },
+            {
+              "id": "EC41_C05_P05_08",
+              "intitule": "L’histogramme se distingue du diagramme en barres car il représente les classes selon un continuum (barres collées, abscisse continue)."
+            },
+            {
+              "id": "EC41_C05_P05_09",
+              "intitule": "Il n’y a pas de règle impérative pour le nombre de classes ; certains logiciels utilisent 3,322 × log10 de l’effectif total, et si les intervalles ne sont pas d’égale amplitude, il faut représenter graphiquement ces inégalités."
+            },
+            {
+              "id": "EC41_C05_P05_10",
+              "intitule": "Pour représenter la relation entre deux variables d’intervalles ou ordinales, le nuage de points est le plus approprié ; pour deux variables nominales, un diagramme en barres est conseillé."
+            },
+            {
+              "id": "EC41_C05_P05_11",
+              "intitule": "Dans un nuage de points, des données qui varient dans le même sens et sont proches d’une courbe de tendance suggèrent une relation entre les variables, sans présupposer la cause et l’effet."
+            }
+          ]
+        },
+        {
+          "titre": "6. La distribution normale (Howell, ch. 3)",
+          "connaissances": [
+            {
+              "id": "EC41_C05_P06_01",
+              "intitule": "La distribution normale est supposée pour de nombreuses variables dépendantes dans la population ; elle permet certaines inférences, elle sous-tend la distribution d’échantillonnage de la moyenne et la plupart des procédures statistiques l’impliquent comme condition d’application."
+            },
+            {
+              "id": "EC41_C05_P06_02",
+              "intitule": "La distribution normale est aussi appelée distribution de Gauss ou loi normale de l’erreur ; Quételet l’a appliquée le premier à des données sociales et biologiques et Galton lui a donné un rôle central en psychologie."
+            },
+            {
+              "id": "EC41_C05_P06_03",
+              "intitule": "Les surfaces sous la courbe se traduisent directement en probabilités ; la surface située entre deux valeurs correspond à la probabilité qu’un score tiré au hasard tombe dans cet intervalle."
+            },
+            {
+              "id": "EC41_C05_P06_04",
+              "intitule": "Les tables ne donnent que la distribution normale réduite N(0, 1), de moyenne 0 et d’écart-type 1 ; on y ramène toute distribution normale par transformation."
+            },
+            {
+              "id": "EC41_C05_P06_05",
+              "intitule": "Le score z est z = (X − μ) / σ : il représente le nombre d’écarts-types qui séparent X de la moyenne (positif au-dessus, négatif en dessous)."
+            },
+            {
+              "id": "EC41_C05_P06_06",
+              "intitule": "Une transformation en z est linéaire : elle ne modifie pas la forme de la distribution, donc elle ne « normalise » pas des données non normales."
+            },
+            {
+              "id": "EC41_C05_P06_07",
+              "intitule": "La table de la normale réduite donne, pour chaque z positif, la surface entre la moyenne et z, la plus grande portion et la plus petite portion ; la distribution étant symétrique, la table ne contient pas de z négatifs (exemple : z = 1 → 0,3413 ; 0,8413 ; 0,1587)."
+            },
+            {
+              "id": "EC41_C05_P06_08",
+              "intitule": "La probabilité d’un écart supérieur à un écart-type de part et d’autre de la moyenne est 0,1587 + 0,1587 = 0,3174 ; la probabilité de se trouver entre z = −1 et z = +1 est 0,6826."
+            },
+            {
+              "id": "EC41_C05_P06_09",
+              "intitule": "Pour trouver la probabilité entre deux valeurs, on soustrait les surfaces correspondantes (exemple : 0,4772 − 0,3413 = 0,1359) ; il est utile de tracer un schéma de la surface recherchée."
+            },
+            {
+              "id": "EC41_C05_P06_10",
+              "intitule": "Pour fixer des limites contenant 95 % des scores, on utilise z = ±1,96, soit X = μ ± 1,96σ."
+            },
+            {
+              "id": "EC41_C05_P06_11",
+              "intitule": "Les scores standardisés ont une moyenne et un écart-type fixés : le QI (moyenne 100, écart-type 15), le SAT (500 ; 100) ou les scores T (50 ; 10), obtenus par nouveau score = nouvel écart-type × z + nouvelle moyenne."
+            },
+            {
+              "id": "EC41_C05_P06_12",
+              "intitule": "Le percentile indique le pourcentage de scores situés en dessous d’un score donné (un QI de 120 se situe environ au 91e percentile)."
+            }
+          ]
+        },
+        {
+          "titre": "7. Applications sur Excel et JAMOVI",
+          "connaissances": [
+            {
+              "id": "EC41_C05_P07_01",
+              "intitule": "Dans l’exemple « La musique adoucit le stress » (Brennan & Charnetski, 2000), 10 employés sont évalués sur 3 périodes de 30 minutes (sans musique, musique, sans musique) pour le stress perçu (échelle de 1 à 9) et le taux d’immunoglobuline A (IgA)."
+            },
+            {
+              "id": "EC41_C05_P07_02",
+              "intitule": "Dans cet exemple, la variable indépendante est la période d’évaluation (3 modalités, intra-sujet) et les deux variables dépendantes sont le score de stress (ordinale, échelle de Likert) et le taux d’IgA (intervalles)."
+            },
+            {
+              "id": "EC41_C05_P07_03",
+              "intitule": "Comme la VI est intra-sujet, on parle de groupes appariés puisque chaque sujet passe les trois évaluations ; dans le cas inverse, on parlerait de groupes indépendants."
+            },
+            {
+              "id": "EC41_C05_P07_04",
+              "intitule": "Dans Excel, le calcul des paramètres de position et de dispersion peut se faire par formules (moyenne, mode, médiane, minimum, maximum, écart-type, quartiles) ; le mode n’a pas de résultat (#N/A) quand il n’y a pas de valeur répétée."
+            },
+            {
+              "id": "EC41_C05_P07_05",
+              "intitule": "Dans l’exemple, la moyenne du stress passe de 6,3 (période 1) à 5,2 (période 2) puis 5,5 (période 3), et celle des IgA de 830 à 884 puis 916 : les moyennes vont dans le sens de l’hypothèse."
+            },
+            {
+              "id": "EC41_C05_P07_06",
+              "intitule": "Une analyse sujet par sujet est possible pour des distributions appariées, car une différence de moyennes peut provenir de changements extrêmes chez peu de sujets."
+            },
+            {
+              "id": "EC41_C05_P07_07",
+              "intitule": "Une analyse descriptive ne teste pas les hypothèses : il faut pour cela des analyses inférentielles."
+            },
+            {
+              "id": "EC41_C05_P07_08",
+              "intitule": "Dans JAMOVI, les décimales s’écrivent avec un point, et le tableau est préparé en transposant lignes et colonnes (une ligne par sujet, une colonne par variable)."
+            },
+            {
+              "id": "EC41_C05_P07_09",
+              "intitule": "Le coefficient d’asymétrie (skewness) évalue le degré d’asymétrie : proche de 0, la distribution est symétrique ; supérieur à 0, étalement vers la droite ; inférieur à 0, étalement vers la gauche."
+            },
+            {
+              "id": "EC41_C05_P07_10",
+              "intitule": "Le coefficient d’aplatissement (kurtosis) décrit la concentration des valeurs autour de la moyenne : proche de 0, il correspond à une distribution normale ; supérieur à 0, forte concentration ; inférieur à 0, valeurs peu concentrées."
+            },
+            {
+              "id": "EC41_C05_P07_11",
+              "intitule": "Le test de Shapiro-Wilk teste la normalité : l’hypothèse nulle est que la population est normalement distribuée ; si p est inférieur à alpha (par exemple 0,05), on rejette H0 et la distribution n’est pas normale."
+            },
+            {
+              "id": "EC41_C05_P07_12",
+              "intitule": "Le test de normalité est déterminant pour le choix des tests inférentiels ultérieurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC41_C06",
+      "titre": "Cours 6 — Initiation à l’analyse inférentielle des données",
+      "source": "Howell (2008) ch. 4 Distributions d'échantillonnage et tests d'hypothèse ; Borst & Cachia, Corrélations et mesures en psychologie (ch. II)",
+      "parties": [
+        {
+          "titre": "1. Distributions d’échantillonnage",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P01_01",
+              "intitule": "Face à une différence observée entre deux moyennes d’échantillons, deux explications sont possibles : les moyennes des populations sont identiques et la différence relève de l’erreur d’échantillonnage, ou les moyennes des populations sont réellement différentes."
+            },
+            {
+              "id": "EC41_C06_P01_02",
+              "intitule": "La question centrale est de savoir si la différence obtenue est trop grande pour être attribuée à la chance."
+            },
+            {
+              "id": "EC41_C06_P01_03",
+              "intitule": "La distribution d’échantillonnage d’une statistique indique quelles valeurs on peut attendre pour cette statistique sous un ensemble de conditions prédéfinies ; c’est le concept-clé de tous les tests statistiques."
+            },
+            {
+              "id": "EC41_C06_P01_04",
+              "intitule": "La distribution d’échantillonnage d’une statistique est la distribution des valeurs obtenues sur un échantillonnage répété ; elle est presque toujours dérivée mathématiquement."
+            },
+            {
+              "id": "EC41_C06_P01_05",
+              "intitule": "L’écart-type d’une distribution d’échantillonnage est l’erreur standard : il reflète la variabilité attendue de la statistique sur des essais répétés."
+            },
+            {
+              "id": "EC41_C06_P01_06",
+              "intitule": "Si les populations ont la même moyenne, la distribution d’échantillonnage de la différence entre moyennes est centrée sur 0 : une différence nulle est la plus courante, des petites différences sont fréquentes et de grandes différences sont rares."
+            }
+          ]
+        },
+        {
+          "titre": "2. La logique du test d’hypothèse",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P02_01",
+              "intitule": "Pour tester une hypothèse, on calcule la probabilité d’obtenir une différence au moins aussi extrême que celle observée si les échantillons provenaient de populations de mêmes moyennes."
+            },
+            {
+              "id": "EC41_C06_P02_02",
+              "intitule": "Si cette probabilité est assez élevée (par exemple 0,16), il n’y a pas de raison de douter que les échantillons proviennent de populations de mêmes moyennes ; si elle est très faible (par exemple 0,0008), on conclut raisonnablement que les populations ont des moyennes différentes."
+            },
+            {
+              "id": "EC41_C06_P02_03",
+              "intitule": "Les étapes du test sont : partir d’une hypothèse de recherche, formuler l’hypothèse nulle, tracer la distribution d’échantillonnage de la statistique en supposant H0 vraie, rassembler des données, comparer la statistique de l’échantillon à cette distribution, puis rejeter ou conserver H0 selon la probabilité, sous H0, d’obtenir une statistique aussi extrême."
+            },
+            {
+              "id": "EC41_C06_P02_04",
+              "intitule": "Le test fournit la probabilité de voir ces données si H0 est vraie, et non la probabilité que H0 soit vraie étant donné les données."
+            },
+            {
+              "id": "EC41_C06_P02_05",
+              "intitule": "Les statistiques de test (par exemple t) se comparent à leur distribution d’échantillonnage : on rejette H0 si la valeur obtenue ne ressemble pas à celles attendues quand H0 est vraie."
+            }
+          ]
+        },
+        {
+          "titre": "3. L’hypothèse nulle et ses conclusions",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P03_01",
+              "intitule": "L’hypothèse de recherche est l’hypothèse que le chercheur espère démontrer ; l’hypothèse nulle (H0) affirme l’absence de différence ou d’effet (par exemple μ1 − μ2 = 0), directement à l’encontre de l’hypothèse de recherche."
+            },
+            {
+              "id": "EC41_C06_P03_02",
+              "intitule": "Selon l’argument de Fisher, on ne peut jamais démontrer l’exactitude d’une hypothèse mais on peut démontrer son inexactitude."
+            },
+            {
+              "id": "EC41_C06_P03_03",
+              "intitule": "Sur le plan pratique, l’hypothèse nulle fournit un point de départ précis (par exemple μ = 100) qui permet de tracer la distribution d’échantillonnage dont on a besoin."
+            },
+            {
+              "id": "EC41_C06_P03_04",
+              "intitule": "Quand les données diffèrent sensiblement de ce qu’on attend sous H0, on rejette H0 ; l’interprétation est plus problématique quand H0 n’est pas rejetée."
+            },
+            {
+              "id": "EC41_C06_P03_05",
+              "intitule": "Tous les statisticiens s’accordent sur le fait qu’on ne peut jamais prétendre avoir « prouvé » l’hypothèse nulle : son non-rejet signifie souvent qu’on n’a pas rassemblé assez de données."
+            },
+            {
+              "id": "EC41_C06_P03_06",
+              "intitule": "Pour Fisher, un résultat non significatif n’est pas concluant : on suspend son jugement ; pour Neyman et Pearson, on « accepte » H0 au sens de faire comme si elle était vraie jusqu’à preuve du contraire, ce qui oriente une décision pratique."
+            },
+            {
+              "id": "EC41_C06_P03_07",
+              "intitule": "L’alternative H1 est l’hypothèse alternative, qui stipule par exemple que la moyenne de la population n’est pas égale à la valeur de H0."
+            }
+          ]
+        },
+        {
+          "titre": "4. Seuil de signification, surface de rejet et erreurs",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P04_01",
+              "intitule": "Le seuil de signification (ou seuil de rejet, alpha) est la probabilité sous H0 en dessous de laquelle on rejette H0 ; les valeurs usuelles sont 0,05 et 0,01."
+            },
+            {
+              "id": "EC41_C06_P04_02",
+              "intitule": "Dire qu’une différence est statistiquement significative au seuil 0,05 signifie qu’une différence aussi importante se produirait moins de 5 % du temps si H0 était vraie."
+            },
+            {
+              "id": "EC41_C06_P04_03",
+              "intitule": "La surface de rejet est l’ensemble des valeurs dont la probabilité sous H0 est inférieure ou égale au seuil ; la valeur critique est la limite de cette surface."
+            },
+            {
+              "id": "EC41_C06_P04_04",
+              "intitule": "Si p est supérieur au seuil fixé (exemple : p = 0,0668 > 0,05), on ne rejette pas H0 : il n’y a pas de raison de conclure que l’observation provient d’une autre population."
+            },
+            {
+              "id": "EC41_C06_P04_05",
+              "intitule": "Selon l’approche classique, p = 0,051 et p = 0,150 sont tout autant « non significatives », et p = 0,048 et p = 0,0003 tout autant « significatives »."
+            },
+            {
+              "id": "EC41_C06_P04_06",
+              "intitule": "Une erreur de type I consiste à rejeter H0 alors qu’elle est vraie ; sa probabilité conditionnelle est alpha, la taille de la surface de rejet."
+            },
+            {
+              "id": "EC41_C06_P04_07",
+              "intitule": "Alpha n’est pas la proportion d’hypothèses testées qui seront rejetées : c’est la probabilité de rejeter H0 dans les cas où H0 est vraie."
+            },
+            {
+              "id": "EC41_C06_P04_08",
+              "intitule": "Une erreur de type II consiste à ne pas rejeter H0 alors qu’elle est fausse (H1 vraie) ; sa probabilité est notée bêta."
+            },
+            {
+              "id": "EC41_C06_P04_09",
+              "intitule": "Réduire alpha (par exemple de 0,05 à 0,01) diminue le risque d’erreur de type I mais augmente le risque d’erreur de type II."
+            },
+            {
+              "id": "EC41_C06_P04_10",
+              "intitule": "La puissance d’un test est la probabilité de rejeter H0 lorsqu’elle est fausse : puissance = 1 − bêta."
+            },
+            {
+              "id": "EC41_C06_P04_11",
+              "intitule": "Rejeter H0 quand elle est vraie est une erreur de type I (probabilité alpha) ; ne pas rejeter H0 quand elle est vraie est une décision correcte (1 − alpha) ; rejeter H0 quand elle est fausse est correct (1 − bêta)."
+            }
+          ]
+        },
+        {
+          "titre": "5. Tests unilatéraux et bilatéraux",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P05_01",
+              "intitule": "Un test unilatéral (directionnel) place toute la surface de rejet dans une seule queue de la distribution, parce qu’on prédit la direction de l’écart."
+            },
+            {
+              "id": "EC41_C06_P05_02",
+              "intitule": "Un test bilatéral (non directionnel) répartit la surface de rejet dans les deux queues (2,5 % de chaque côté pour alpha = 0,05) ; un score qui tombe dans la surface de rejet unilatérale peut ne pas tomber dans celle du test bilatéral."
+            },
+            {
+              "id": "EC41_C06_P05_03",
+              "intitule": "Les tests bilatéraux sont beaucoup plus courants que les tests unilatéraux ; ils permettent de rejeter H0 pour des scores extrêmes dans chaque sens."
+            },
+            {
+              "id": "EC41_C06_P05_04",
+              "intitule": "Un test bilatéral à alpha = 0,05 est plus libéral qu’un test unilatéral à alpha = 0,01."
+            },
+            {
+              "id": "EC41_C06_P05_05",
+              "intitule": "Le choix entre test unilatéral et bilatéral doit se faire avant l’analyse et ne dépend pas de ce qui semble ressortir des données."
+            }
+          ]
+        },
+        {
+          "titre": "6. Interprétation d’un rejet, approche de Jones et Tukey, taille d’effet",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P06_01",
+              "intitule": "Il ne faut pas interpréter un rejet à p = 0,045 comme une probabilité de 0,045 que H0 soit vraie : cela signifie qu’un résultat aussi extrême n’a que 0,045 de probabilité d’apparaître si H0 est vraie."
+            },
+            {
+              "id": "EC41_C06_P06_02",
+              "intitule": "Strictement, l’hypothèse nulle n’est jamais exactement vraie : les moyennes de deux populations diffèrent toujours un peu."
+            },
+            {
+              "id": "EC41_C06_P06_03",
+              "intitule": "Dans l’approche de Jones et Tukey, on ne précise pas la direction avant l’analyse : on conclut que μ1 < μ2, que μ1 > μ2, ou que les données ne permettent pas de trancher, sans parler de « rejet »."
+            },
+            {
+              "id": "EC41_C06_P06_04",
+              "intitule": "Dans cette approche, la seule erreur possible est un « renversement » (conclure à la direction opposée à la réalité) ; avec 2,5 % par queue, sa probabilité est au plus de 0,025."
+            },
+            {
+              "id": "EC41_C06_P06_05",
+              "intitule": "Un test d’hypothèse seul ne suffit plus : il faut aussi indiquer la différence elle-même, ses intervalles de confiance et la puissance du test."
+            },
+            {
+              "id": "EC41_C06_P06_06",
+              "intitule": "La taille d’effet renseigne sur l’importance de l’effet : par exemple, une différence de 6,88 secondes avec un écart-type de 14,6 représente presque la moitié de l’écart-type."
+            },
+            {
+              "id": "EC41_C06_P06_07",
+              "intitule": "« Significatif » signifie « statistiquement significatif », c’est-à-dire que la différence, même minime, n’est pas due à la chance, et non qu’elle est importante."
+            },
+            {
+              "id": "EC41_C06_P06_08",
+              "intitule": "Un même score peut s’interpréter différemment selon la population de référence (exemple : un score GRE de 220 pour un étudiant non anglophone)."
+            }
+          ]
+        },
+        {
+          "titre": "7. La méthode corrélationnelle",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P07_01",
+              "intitule": "La méthode corrélationnelle étudie les relations entre comportements, processus cognitifs ou traits, ainsi que les différences interindividuelles, et permet d’établir des prédictions."
+            },
+            {
+              "id": "EC41_C06_P07_02",
+              "intitule": "La méthode corrélationnelle est complémentaire de la méthode expérimentale, qui cherche à dégager des lois générales en minimisant ou contrôlant les différences interindividuelles."
+            },
+            {
+              "id": "EC41_C06_P07_03",
+              "intitule": "La méthode des jumeaux compare, pour un même trait, la relation entre jumeaux monozygotes et dizygotes : une relation plus forte chez les monozygotes indique qu’une part de la variabilité du trait dépend de facteurs génétiques."
+            },
+            {
+              "id": "EC41_C06_P07_04",
+              "intitule": "La variable dépendante est le comportement mesuré par le chercheur ; les variables indépendantes provoquées sont manipulées dans la méthode expérimentale, alors que les variables indépendantes « invoquées » (âge, genre) sont des caractéristiques de l’individu dans la méthode corrélationnelle."
+            },
+            {
+              "id": "EC41_C06_P07_05",
+              "intitule": "Il existe une corrélation lorsque deux variables sont associées ; le coefficient de corrélation varie de −1 à +1, son signe indique le sens de la relation et sa valeur absolue (entre 0 et 1) en indique la force."
+            },
+            {
+              "id": "EC41_C06_P07_06",
+              "intitule": "La corrélation est positive quand un score élevé sur une variable tend à aller avec un score élevé sur l’autre, négative quand un score élevé sur l’une va avec un score faible sur l’autre."
+            },
+            {
+              "id": "EC41_C06_P07_07",
+              "intitule": "La corrélation suppose une relation linéaire : une relation en U inversé (comme entre stress et mémorisation) peut donner une corrélation proche de 0."
+            },
+            {
+              "id": "EC41_C06_P07_08",
+              "intitule": "Un coefficient nul signifie qu’il n’y a aucun lien ; un coefficient de valeur absolue 1 signifie que le classement des individus sur une variable prédit parfaitement leur classement sur l’autre."
+            },
+            {
+              "id": "EC41_C06_P07_09",
+              "intitule": "La corrélation reflète la similarité des classements des individus sur les deux variables, et non la similarité des scores d’un même individu."
+            },
+            {
+              "id": "EC41_C06_P07_10",
+              "intitule": "Dans un nuage de points, une orientation ascendante indique une corrélation positive, descendante une corrélation négative, et une forte dispersion une corrélation faible ; il permet aussi de repérer les individus extrêmes qui gonflent artificiellement la corrélation."
+            },
+            {
+              "id": "EC41_C06_P07_11",
+              "intitule": "L’analyse de régression définit la droite y = ax + b (a pente, b ordonnée à l’origine) qui rend compte du nuage de points et permet de prédire le score y d’après le score x ; la prédiction est d’autant plus fiable que la corrélation est forte."
+            }
+          ]
+        },
+        {
+          "titre": "8. Corrélation et causalité",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P08_01",
+              "intitule": "La corrélation n’implique pas de causalité : la méthode corrélationnelle ne permet pas d’inférence causale, contrairement à la méthode expérimentale."
+            },
+            {
+              "id": "EC41_C06_P08_02",
+              "intitule": "Le sens de la corrélation (signe du coefficient) se distingue de la direction de l’association : si A et B sont corrélées, la relation causale peut aller de A vers B, de B vers A, ou être due à une troisième variable."
+            },
+            {
+              "id": "EC41_C06_P08_03",
+              "intitule": "Pour estime de soi et résultats scolaires, une étude auprès de 1 900 lycéens (seconde puis terminale) a montré que les notes en seconde corrélaient avec l’estime de soi en terminale, mais pas l’inverse : ce sont plutôt les résultats scolaires qui améliorent l’estime de soi."
+            },
+            {
+              "id": "EC41_C06_P08_04",
+              "intitule": "La méthode « cross-lagged panel correlation » étudie à plusieurs reprises les corrélations entre variables sur un même groupe pour déterminer la direction de l’association."
+            },
+            {
+              "id": "EC41_C06_P08_05",
+              "intitule": "Une corrélation trompeuse (spurious) peut être induite par une troisième variable (par exemple café et cancer du poumon, via le tabac)."
+            },
+            {
+              "id": "EC41_C06_P08_06",
+              "intitule": "Le coefficient de corrélation partielle évalue le lien entre deux variables en tenant compte des liens de chacune avec une troisième (par exemple le QI)."
+            },
+            {
+              "id": "EC41_C06_P08_07",
+              "intitule": "Une analyse de médiation détermine si une troisième variable est un médiateur du lien entre deux variables (exemple : le lien entre âge et contrôle de soi est médié par l’épaisseur du cortex cingulaire antérieur)."
+            }
+          ]
+        },
+        {
+          "titre": "9. Analyses multivariées",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P09_01",
+              "intitule": "L’analyse factorielle simplifie une matrice de corrélations en faisant émerger des groupes de variables plus fortement corrélées entre elles ; elle détermine le nombre de facteurs et leur degré d’association."
+            },
+            {
+              "id": "EC41_C06_P09_02",
+              "intitule": "Spearman a introduit l’analyse factorielle et proposé un facteur général d’intelligence (facteur g) auquel s’ajoute pour chaque test un facteur spécifique (facteur s)."
+            },
+            {
+              "id": "EC41_C06_P09_03",
+              "intitule": "Thurstone a proposé un modèle sans facteur général, fondé sur des aptitudes mentales primaires (compréhension verbale, fluence verbale, aptitudes numériques, spatiales, mémoire, vitesse perceptive, raisonnement)."
+            },
+            {
+              "id": "EC41_C06_P09_04",
+              "intitule": "La modélisation par équations structurelles (SEM) étudie les relations entre variables manifestes (observées) et latentes (non observables) et teste simultanément les effets directs et indirects ; elle exige de définir a priori les relations et leur direction."
+            },
+            {
+              "id": "EC41_C06_P09_05",
+              "intitule": "L’analyse en réseaux, fondée sur la théorie des graphes, représente les variables par des nœuds et leurs associations (contrôlées pour les autres variables) par des arêtes ; le degré d’un nœud est son nombre de connexions et les hubs sont les nœuds les plus connectés."
+            },
+            {
+              "id": "EC41_C06_P09_06",
+              "intitule": "Les SEM supposent des causes communes non observées (variables latentes), alors que l’analyse en réseaux suppose des interactions mutuelles entre processus de base (exemple : insomnie, problèmes de concentration, inquiétude dans la dépression)."
+            }
+          ]
+        },
+        {
+          "titre": "10. Les mesures en psychologie (corrélations)",
+          "connaissances": [
+            {
+              "id": "EC41_C06_P10_01",
+              "intitule": "Les tests sont des situations standardisées (passation, cotation, contenu strictement définis) qui situent l’individu par rapport à sa population parente, ce qui nécessite un étalonnage."
+            },
+            {
+              "id": "EC41_C06_P10_02",
+              "intitule": "L’échelle de Likert est une échelle ordinale, bien que certains chercheurs l’utilisent comme échelle d’intervalle ; l’échelle proportionnelle comporte un zéro absolu (temps de réponse, pourcentage de bonnes réponses)."
+            },
+            {
+              "id": "EC41_C06_P10_03",
+              "intitule": "Les chercheurs en psychologie privilégient les échelles d’intervalles et proportionnelles car elles permettent des analyses statistiques plus complexes."
+            },
+            {
+              "id": "EC41_C06_P10_04",
+              "intitule": "Une mesure doit présenter trois propriétés : sensibilité, fidélité et validité."
+            },
+            {
+              "id": "EC41_C06_P10_05",
+              "intitule": "La sensibilité exige que la mesure différencie les individus : un test trop difficile produit un effet plancher et un test trop facile un effet plafond."
+            },
+            {
+              "id": "EC41_C06_P10_06",
+              "intitule": "Toute mesure comporte une erreur : le score observé est le score vrai plus une erreur de mesure, systématique (comme la désirabilité sociale, contrôlable) ou aléatoire (plus difficile à contrôler)."
+            },
+            {
+              "id": "EC41_C06_P10_07",
+              "intitule": "La fidélité test-retest varie selon le domaine, le type de test et l’intervalle ; elle est plus forte pour les tests d’intelligence que pour les échelles d’humeur (WISC-IV : 0,89 à un mois ; inventaire de dépression de Beck : 0,78 à trois semaines)."
+            },
+            {
+              "id": "EC41_C06_P10_08",
+              "intitule": "La fidélité inter-juges se calcule par (nombre d’observations identiques ÷ nombre d’observations) × 100 : plus ce pourcentage est élevé, moins les observations sont biaisées par la subjectivité de l’observateur."
+            },
+            {
+              "id": "EC41_C06_P10_09",
+              "intitule": "La validité de contenu évalue si les items couvrent l’ensemble des facettes du concept ; la validité conceptuelle (de construit) comprend la validité convergente et divergente ; la validité de critère est concurrente (critère recueilli au même moment) ou prédictive (critère futur)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
